@@ -1,0 +1,6 @@
+{
+  "name": "native-score-explorer",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node model.test.js" }
+}

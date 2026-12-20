@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the repository commit used."
+type: software
+title: "Explainable AI by Design: Computational Companion"
+authors:
+  - family-names: Tran
+    given-names: Kim Phuc
+    orcid: "https://orcid.org/0000-0002-6005-1497"
+version: 0.1.0
+date-released: 2026-12-20
+url: "https://github.com/kimphuctran/explainable-ai-by-design"
+repository-code: "https://github.com/kimphuctran/explainable-ai-by-design"
+license: MIT
+keywords:
+  - explainability by design
+  - additive models
+  - shape constraints
+  - statistical computing
+  - data geometry
+  - human-centered AI

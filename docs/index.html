@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive teaching companion to Explainable AI by Design by Kim Phuc Tran: native score components, missing measurements, signed remainders and deterministic measurement bounds.">
+  <meta name="color-scheme" content="light">
+  <title>Native Score Explorer · Explainable AI by Design</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to the explorer</a>
+  <header class="site-header">
+    <div class="page-width header-inner">
+      <a class="brand" href="https://github.com/kimphuctran/explainable-ai-by-design">
+        <span class="brand-mark" aria-hidden="true">ƒ</span>
+        <span>Explainable AI by Design<span class="brand-subtitle">Statistical and Geometric Foundations</span></span>
+      </a>
+      <a class="repository-link" href="https://github.com/kimphuctran/explainable-ai-by-design">Code &amp; examples <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="page-width">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Interactive teaching companion · Kim Phuc Tran</p>
+      <h1 id="page-title">Trace a score to its native terms.</h1>
+      <p class="hero-copy">Change measured inputs and inspect the complete calculation: an additive score, its logistic output, a selective display, and a measurement-error bound.</p>
+      <p class="construction-note"><span class="status-dot" aria-hidden="true"></span>Constructed industrial example. The coefficients are specified for teaching, not fitted to a benchmark or validated for operational use.</p>
+    </section>
+
+    <section class="summary" aria-label="Current model output">
+      <div class="summary-item">
+        <span class="metric-label">Additive score <i>z</i></span>
+        <output id="score" class="metric-number">−0.0750</output>
+        <span class="metric-description">Dimensionless score units</span>
+      </div>
+      <div class="summary-item">
+        <span class="metric-label">Logistic output <i>p</i></span>
+        <output id="probability" class="metric-number">48.13%</output>
+        <span class="metric-description">p = 1 / (1 + exp(−z))</span>
+      </div>
+      <div class="summary-item">
+        <span class="metric-label">Measurement bound <i>B</i></span>
+        <output id="bound" class="metric-number">±0.2125</output>
+        <span class="metric-description">Deterministic, at fixed missingness</span>
+      </div>
+    </section>
+    <p id="live-summary" class="visually-hidden" aria-live="polite" aria-atomic="true"></p>
+
+    <div id="workspace" class="workspace">
+      <section class="card inputs-card" aria-labelledby="input-title">
+        <div class="section-topline"><span class="section-number">01</span><h2 id="input-title">Measured inputs</h2></div>
+        <div class="presets" aria-label="Example records">
+          <button type="button" data-preset="reference" aria-pressed="false">Reference</button>
+          <button type="button" data-preset="measured" aria-pressed="true">Measured</button>
+          <button type="button" data-preset="missing" aria-pressed="false">Missing sensor</button>
+        </div>
+        <p id="input-error" class="input-error" role="alert" hidden></p>
+
+        <div class="measurement">
+          <div class="measurement-heading">
+            <label for="temperature-range">Temperature <span>°C</span></label>
+            <input id="temperature-value" type="number" min="30" max="90" step="0.5" value="70" aria-label="Temperature in degrees Celsius" aria-describedby="temperature-domain">
+          </div>
+          <input id="temperature-range" type="range" min="30" max="90" step="0.5" value="70" aria-describedby="temperature-domain">
+          <p id="temperature-domain" class="domain"><span>30 °C</span><span>90 °C</span></p>
+        </div>
+
+        <div class="measurement" id="vibration-measurement">
+          <div class="measurement-heading">
+            <label for="vibration-range">Vibration <span>mm/s RMS</span></label>
+            <input id="vibration-value" type="number" min="0" max="8" step="0.1" value="3" aria-label="Vibration in millimetres per second RMS" aria-describedby="vibration-domain">
+          </div>
+          <input id="vibration-range" type="range" min="0" max="8" step="0.1" value="3" aria-describedby="vibration-domain">
+          <p id="vibration-domain" class="domain"><span>0 mm/s</span><span>8 mm/s</span></p>
+        </div>
+
+        <div class="missingness-control">
+          <label class="checkbox-label" for="vibration-missing"><input id="vibration-missing" type="checkbox"><span>Vibration is unavailable</span></label>
+          <p id="missingness-explanation">An observed vibration enters the value component. The missingness term is zero.</p>
+        </div>
+
+        <div class="measurement">
+          <div class="measurement-heading">
+            <label for="load-range">Load <span>%</span></label>
+            <input id="load-value" type="number" min="20" max="100" step="1" value="40" aria-label="Load in percent" aria-describedby="load-domain">
+          </div>
+          <input id="load-range" type="range" min="20" max="100" step="1" value="40" aria-describedby="load-domain">
+          <p id="load-domain" class="domain"><span>20%</span><span>100%</span></p>
+        </div>
+        <button id="reset" type="button" class="text-button">Reset inputs and tolerances</button>
+      </section>
+
+      <div class="results-column">
+        <section class="card" aria-labelledby="components-title">
+          <div class="section-topline component-heading">
+            <div class="section-title-group"><span class="section-number">02</span><h2 id="components-title">Native score components</h2></div>
+            <label class="display-control" for="display-limit"><span>Display</span>
+              <select id="display-limit"><option value="1">Largest term</option><option value="2" selected>Largest two terms</option><option value="4">All four terms</option></select>
+            </label>
+          </div>
+          <p class="section-description">Select by absolute size; preserve the sign of every omitted term in the remainder.</p>
+          <table class="contributions">
+            <caption class="visually-hidden">Intercept, displayed native contributions and the signed remainder, in dimensionless score units.</caption>
+            <thead><tr><th scope="col">Component</th><th scope="col" class="plot-column">Negative <span aria-hidden="true">← 0 →</span> Positive</th><th scope="col" class="value-column">Value</th></tr></thead>
+            <tbody id="component-rows"></tbody>
+          </table>
+          <div class="reconstruction">
+            <span class="small-label">Exact accounting</span>
+            <p id="reconstruction-equation" class="numeric-equation"></p>
+            <p id="remainder-description" class="small-copy"></p>
+            <p id="reconstruction-residual" class="residual-status"></p>
+          </div>
+          <details class="all-terms">
+            <summary>Inspect all four native terms</summary>
+            <dl id="all-term-list" class="term-list"></dl>
+          </details>
+        </section>
+
+        <section class="card certificate-card" aria-labelledby="certificate-title">
+          <div class="section-topline"><span class="section-number">03</span><h2 id="certificate-title">Measurement tolerance</h2></div>
+          <p class="section-description">Specify absolute measurement errors. Derivative bounds enclose the score while the missingness pattern stays fixed.</p>
+          <div class="tolerances">
+            <label for="temperature-tolerance"><span>Temperature ±</span><div class="tolerance-input"><input id="temperature-tolerance" type="number" min="0" max="3" step="0.1" value="1"><span>°C</span></div></label>
+            <label for="vibration-tolerance"><span>Vibration ±</span><div class="tolerance-input"><input id="vibration-tolerance" type="number" min="0" max="0.5" step="0.05" value="0.2"><span>mm/s</span></div></label>
+            <label for="load-tolerance"><span>Load ±</span><div class="tolerance-input"><input id="load-tolerance" type="number" min="0" max="5" step="0.5" value="2"><span>pp</span></div></label>
+          </div>
+          <p id="bound-equation" class="bound-equation"></p>
+          <div class="interval-heading"><span>Logistic output enclosure</span><output id="probability-interval"></output></div>
+          <div class="interval-track" aria-hidden="true"><div id="interval-band"></div><div id="interval-point"></div></div>
+          <div class="interval-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+          <p id="bound-assumption" class="small-copy"></p>
+          <p class="small-copy">The enclosure is a deterministic calculation, not a statistical confidence interval. It does not account for coefficient estimation or model misspecification.</p>
+        </section>
+      </div>
+    </div>
+
+    <section class="model-section" aria-labelledby="model-title">
+      <details>
+        <summary id="model-title">Model specification and derivative bounds</summary>
+        <div class="model-detail-grid">
+          <div>
+            <h3>A complete additive computation</h3>
+            <p>Let <i>T</i> be temperature in °C, <i>V</i> vibration in mm/s RMS, and <i>L</i> load in percent. Let <i>m</i> equal 1 when vibration is missing and 0 otherwise. The effective vibration <i>V*</i> is 2 mm/s when missing and the observed value otherwise.</p>
+            <p class="formula">t = (T − 50) / 20<br>v = (V* − 2) / 2<br>l = (L − 60) / 40</p>
+            <p>These three normalized coordinates are dimensionless. The score is</p>
+            <p class="formula">z = −1.2 + (0.8t + 0.15t²)<br>+ (0.65v + 0.10v²) + 0.35l + 0.45m.</p>
+            <p>The reference record is 50 °C, 2 mm/s and 60% load with vibration observed. Every non-intercept term is then zero. Missingness changes the specified computation; its coefficient is not a measured physical effect.</p>
+          </div>
+          <div>
+            <h3>Why the tolerance bound holds</h3>
+            <p>On the declared domains, the absolute score derivatives are bounded by 0.07 per °C, 0.625 per mm/s, and 0.00875 per load percentage point. For example, ∂z/∂T = (0.8 + 0.3t)/20 and −1 ≤ t ≤ 2.</p>
+            <p>For absolute error limits ΔT, ΔV and ΔL, the mean-value bound is</p>
+            <p class="formula">B = 0.07ΔT + (1 − m)0.625ΔV<br>+ 0.00875ΔL.</p>
+            <p>Both the displayed and perturbed measurements must remain in their stated domains. The missingness flag and the imputation reference remain fixed. The score lies in [z − B, z + B]; the increasing logistic function maps these endpoints to the displayed output enclosure.</p>
+            <p>Load error is expressed in percentage points (pp), not as a relative percentage. Values on screen are rounded; reconstruction uses full numerical precision.</p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="adaptation" aria-labelledby="adapt-title">
+      <div><p class="eyebrow">From a teaching example to your data</p><h2 id="adapt-title">Keep the specification with the model.</h2><p>Declare measurements, units, missing-value treatment and the evaluation split before fitting a model to an application.</p></div>
+      <div class="adapt-links">
+        <a href="https://github.com/kimphuctran/explainable-ai-by-design/blob/master/APPLICATION_GUIDE.md">Read the application guide <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kimphuctran/explainable-ai-by-design/tree/master/code/examples">Explore CSV schemas and examples <span aria-hidden="true">↗</span></a>
+        <a href="./model.js">Inspect this score's implementation <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <noscript><p class="input-error">JavaScript is required for the interactive calculations. The model specification above remains available to read.</p></noscript>
+  </main>
+  <footer class="page-width site-footer"><span>Kim Phuc Tran · Explainable AI by Design</span><a href="https://github.com/kimphuctran/explainable-ai-by-design">Computational companion</a></footer>
+</body>
+</html>
