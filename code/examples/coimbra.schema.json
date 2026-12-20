@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "name": "coimbra_case_control",
+  "description": "Released case-control status. Units follow the primary paper's Table 1; input numbers are not converted. Probabilities are not prospective population risk.",
+  "row_id": "record_id",
+  "target": {
+    "name": "Classification",
+    "labels": [
+      "1",
+      "2"
+    ],
+    "class_names": {
+      "1": "healthy_control",
+      "2": "patient"
+    }
+  },
+  "features": [
+    {
+      "name": "Age",
+      "type": "numeric",
+      "unit": "year"
+    },
+    {
+      "name": "BMI",
+      "type": "numeric",
+      "unit": "kg/m^2"
+    },
+    {
+      "name": "Glucose",
+      "type": "numeric",
+      "unit": "mg/dL"
+    },
+    {
+      "name": "Insulin",
+      "type": "numeric",
+      "unit": "microU/mL"
+    },
+    {
+      "name": "HOMA",
+      "type": "numeric",
+      "unit": "recorded index"
+    },
+    {
+      "name": "Leptin",
+      "type": "numeric",
+      "unit": "ng/mL"
+    },
+    {
+      "name": "Adiponectin",
+      "type": "numeric",
+      "unit": "microg/mL"
+    },
+    {
+      "name": "Resistin",
+      "type": "numeric",
+      "unit": "ng/mL"
+    },
+    {
+      "name": "MCP.1",
+      "type": "numeric",
+      "unit": "pg/dL"
+    }
+  ],
+  "split": {
+    "strategy": "stratified",
+    "test_fraction": 0.2,
+    "seed": 42
+  },
+  "model": {
+    "basis": "spline",
+    "ridge": 0.001,
+    "smooth": 0.01,
+    "group": 0.0
+  },
+  "explanation": {
+    "class": "2",
+    "reference": "1"
+  }
+}

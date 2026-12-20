@@ -1,0 +1,46 @@
+{
+  "rows": 24,
+  "training_rows": 92,
+  "maximum_score_reconstruction_residual": 4.440892098500626e-16,
+  "contrast": {
+    "class": "2",
+    "reference": "1"
+  },
+  "contribution_scale": "log score contrast, not probability",
+  "reference": "Value bases centered on observed training values; missingness indicators centered on training fractions.",
+  "missing_value_policy": "Zero observed-value block plus a separate missingness block; no median value is displayed as observed.",
+  "unseen_category_policy": "reject",
+  "missing_states_not_observed_during_training": [],
+  "fit_diagnostics": {
+    "iterations": 50,
+    "stationarity_residual_inf": 1.5337664304839252e-06,
+    "converged": true,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "objective": 0.4121050557509928,
+    "fit_seconds": 0.01754916699428577,
+    "n_training_rows": 92,
+    "basis_columns": 72,
+    "max_training_block_mean": 5.49077691526572e-16,
+    "max_class_gauge_residual": 0.0
+  },
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "split": {
+    "strategy": "stratified",
+    "test_fraction": 0.2,
+    "seed": 42
+  },
+  "excluded_rows": 0,
+  "evaluation_partition": "held-out test",
+  "elapsed_seconds": 0.10595469899999443
+}

@@ -1,0 +1,495 @@
+{
+  "study": "fixed-design Gaussian contrast uncertainty and regularization bias",
+  "evidence_type": "synthetic Monte Carlo with analytically known distribution",
+  "source_file": "code/inference_check.py",
+  "source_sha256": "783e3d0124121c3e53967e2389fd7fcc4049d72f3973c6dfb3f733de5ced6528",
+  "chapter_result": "prop:inference-bias-interval",
+  "n": 200,
+  "repetitions": 5000,
+  "seed": 20261220,
+  "rho": 0.98,
+  "sigma_known": 1.0,
+  "alpha": 0.05,
+  "beta_star": [
+    1.0,
+    1.0
+  ],
+  "intercept": "fixed at zero; only the two slopes are estimated",
+  "penalty_matrix": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "roughness_beta_star_S_beta_star": 2.0,
+  "roughness_bound_R": 1.4142135623730951,
+  "lambdas_fixed_before_sampling": [
+    0.0,
+    0.05,
+    0.5
+  ],
+  "gaussian_model": "y = Z beta_star + xi; xi ~ N(0, sigma^2 I_n)",
+  "objective": "||y-Z beta||^2/(2n) + lambda beta^T S beta/2",
+  "estimator": "H^-1 Z^T y/n, H=Z^T Z/n+lambda S",
+  "contrast_sampling_variance": "sigma^2/n^2 c^T H^-1 Z^T Z H^-1 c",
+  "bias_bound_formula": "lambda R sqrt(c^T H^-1 S H^-1 c)",
+  "interval_formula": "c^T beta_hat +/- (normal_quantile * sd + bias_bound)",
+  "design_construction": "x1_i=sqrt(2)*cos(2*pi*(i+0.5)/n); u_i=sqrt(2)*sin(2*pi*(i+0.5)/n); x2_i=rho*x1_i+sqrt(1-rho^2)*u_i; i=0,...,n-1",
+  "fixed_design_gram": [
+    [
+      1.0000000000000004,
+      0.9799999999999998
+    ],
+    [
+      0.9799999999999998,
+      1.0000000000000002
+    ]
+  ],
+  "max_gram_construction_residual": 4.440892098500626e-16,
+  "max_centering_residual": 1.4654943925052067e-16,
+  "max_stationarity_residual": 7.549516567451064e-15,
+  "covariance_records": [
+    {
+      "lambda": 0.0,
+      "hessian": [
+        [
+          1.0000000000000004,
+          0.9799999999999998
+        ],
+        [
+          0.9799999999999998,
+          1.0000000000000002
+        ]
+      ],
+      "mean_beta_exact": [
+        0.9999999999999974,
+        1.0000000000000027
+      ],
+      "covariance_exact": [
+        [
+          0.12626262626262288,
+          -0.12373737373737038
+        ],
+        [
+          -0.1237373737373704,
+          0.12626262626262297
+        ]
+      ],
+      "covariance_empirical_ddof1": [
+        [
+          0.12728668513382063,
+          -0.12495201763757963
+        ],
+        [
+          -0.12495201763757963,
+          0.12761454969305477
+        ]
+      ],
+      "grouped_variance_minus_individual_variance_sum_exact": -0.24747474747474074,
+      "twice_within_group_covariance_exact": -0.24747474747474077
+    },
+    {
+      "lambda": 0.05,
+      "hessian": [
+        [
+          1.0500000000000005,
+          0.9799999999999998
+        ],
+        [
+          0.9799999999999998,
+          1.0500000000000003
+        ]
+      ],
+      "mean_beta_exact": [
+        0.9753694581280767,
+        0.9753694581280808
+      ],
+      "covariance_exact": [
+        [
+          0.011405275546603965,
+          -0.009002887718702304
+        ],
+        [
+          -0.009002887718702324,
+          0.011405275546604
+        ]
+      ],
+      "covariance_empirical_ddof1": [
+        [
+          0.011444980141791223,
+          -0.009113632443142432
+        ],
+        [
+          -0.009113632443142432,
+          0.011536348449642528
+        ]
+      ],
+      "grouped_variance_minus_individual_variance_sum_exact": -0.018005775437404628,
+      "twice_within_group_covariance_exact": -0.018005775437404607
+    },
+    {
+      "lambda": 0.5,
+      "hessian": [
+        [
+          1.5000000000000004,
+          0.9799999999999998
+        ],
+        [
+          0.9799999999999998,
+          1.5000000000000002
+        ]
+      ],
+      "mean_beta_exact": [
+        0.7983870967741935,
+        0.7983870967741935
+      ],
+      "covariance_exact": [
+        [
+          0.0009897369449968951,
+          0.000619914459789785
+        ],
+        [
+          0.0006199144597897848,
+          0.0009897369449968956
+        ]
+      ],
+      "covariance_empirical_ddof1": [
+        [
+          0.0009779856174524882,
+          0.0006096428390287244
+        ],
+        [
+          0.0006096428390287244,
+          0.000988053418744105
+        ]
+      ],
+      "grouped_variance_minus_individual_variance_sum_exact": 0.0012398289195795697,
+      "twice_within_group_covariance_exact": 0.00123982891957957
+    }
+  ],
+  "contrasts": {
+    "coefficient_1": [
+      1.0,
+      0.0
+    ],
+    "coefficient_2": [
+      0.0,
+      1.0
+    ],
+    "grouped_sum": [
+      1.0,
+      1.0
+    ],
+    "allocation_difference": [
+      1.0,
+      -1.0
+    ]
+  },
+  "interval_results": [
+    {
+      "lambda": 0.0,
+      "contrast": "coefficient_1",
+      "truth": 1.0,
+      "mean_exact": 0.9999999999999974,
+      "mean_empirical": 1.0018073988684881,
+      "bias_exact": -2.55351295663786e-15,
+      "variance_exact": 0.12626262626262288,
+      "variance_empirical_ddof1": 0.1272866851338206,
+      "standard_deviation_exact": 0.35533452725934594,
+      "bias_bound": 0.0,
+      "naive_half_width": 0.6964428758918841,
+      "bias_aware_half_width": 0.6964428758918841,
+      "naive_coverage_exact": 0.95,
+      "naive_coverage_count": 4761,
+      "naive_coverage_mc": 0.9522,
+      "naive_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "bias_aware_coverage_exact": 0.95,
+      "bias_aware_coverage_count": 4761,
+      "bias_aware_coverage_mc": 0.9522,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.0,
+      "contrast": "coefficient_2",
+      "truth": 1.0,
+      "mean_exact": 1.0000000000000027,
+      "mean_empirical": 0.9984792182183206,
+      "bias_exact": 2.6645352591003757e-15,
+      "variance_exact": 0.12626262626262297,
+      "variance_empirical_ddof1": 0.12761454969305475,
+      "standard_deviation_exact": 0.3553345272593461,
+      "bias_bound": 0.0,
+      "naive_half_width": 0.6964428758918845,
+      "bias_aware_half_width": 0.6964428758918845,
+      "naive_coverage_exact": 0.95,
+      "naive_coverage_count": 4752,
+      "naive_coverage_mc": 0.9504,
+      "naive_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "bias_aware_coverage_exact": 0.95,
+      "bias_aware_coverage_count": 4752,
+      "bias_aware_coverage_mc": 0.9504,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.0,
+      "contrast": "grouped_sum",
+      "truth": 2.0,
+      "mean_exact": 2.0,
+      "mean_empirical": 2.0002866170868088,
+      "bias_exact": 0.0,
+      "variance_exact": 0.005050505050505069,
+      "variance_empirical_ddof1": 0.004997199551716178,
+      "standard_deviation_exact": 0.07106690545187028,
+      "bias_bound": 0.0,
+      "naive_half_width": 0.13928857517837895,
+      "bias_aware_half_width": 0.13928857517837895,
+      "naive_coverage_exact": 0.95,
+      "naive_coverage_count": 4746,
+      "naive_coverage_mc": 0.9492,
+      "naive_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "bias_aware_coverage_exact": 0.95,
+      "bias_aware_coverage_count": 4746,
+      "bias_aware_coverage_mc": 0.9492,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.0,
+      "contrast": "allocation_difference",
+      "truth": 0.0,
+      "mean_exact": -5.218048215738236e-15,
+      "mean_empirical": 0.0033281806501673423,
+      "bias_exact": -5.218048215738236e-15,
+      "variance_exact": 0.4999999999999866,
+      "variance_empirical_ddof1": 0.5048052701020346,
+      "standard_deviation_exact": 0.707106781186538,
+      "bias_bound": 0.0,
+      "naive_half_width": 1.385903824349659,
+      "bias_aware_half_width": 1.385903824349659,
+      "naive_coverage_exact": 0.95,
+      "naive_coverage_count": 4757,
+      "naive_coverage_mc": 0.9514,
+      "naive_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "bias_aware_coverage_exact": 0.95,
+      "bias_aware_coverage_count": 4757,
+      "bias_aware_coverage_mc": 0.9514,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.05,
+      "contrast": "coefficient_1",
+      "truth": 1.0,
+      "mean_exact": 0.9753694581280767,
+      "mean_empirical": 0.9759846912829991,
+      "bias_exact": -0.02463054187192326,
+      "variance_exact": 0.011405275546603965,
+      "variance_empirical_ddof1": 0.011444980141791223,
+      "standard_deviation_exact": 0.10679548467329489,
+      "bias_bound": 0.7147102526377721,
+      "naive_half_width": 0.20931530367115733,
+      "bias_aware_half_width": 0.9240255563089295,
+      "naive_coverage_exact": 0.9438845886411891,
+      "naive_coverage_count": 4711,
+      "naive_coverage_mc": 0.9422,
+      "naive_coverage_mc_standard_error_theoretical": 0.0032547341509512684,
+      "bias_aware_coverage_exact": 1.0,
+      "bias_aware_coverage_count": 5000,
+      "bias_aware_coverage_mc": 1.0,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.05,
+      "contrast": "coefficient_2",
+      "truth": 1.0,
+      "mean_exact": 0.9753694581280808,
+      "mean_empirical": 0.9750337825258081,
+      "bias_exact": -0.024630541871919154,
+      "variance_exact": 0.011405275546604,
+      "variance_empirical_ddof1": 0.011536348449642526,
+      "standard_deviation_exact": 0.10679548467329505,
+      "bias_bound": 0.7147102526377722,
+      "naive_half_width": 0.20931530367115764,
+      "bias_aware_half_width": 0.9240255563089299,
+      "naive_coverage_exact": 0.9438845886411911,
+      "naive_coverage_count": 4714,
+      "naive_coverage_mc": 0.9428,
+      "naive_coverage_mc_standard_error_theoretical": 0.0032547341509512138,
+      "bias_aware_coverage_exact": 1.0,
+      "bias_aware_coverage_count": 5000,
+      "bias_aware_coverage_mc": 1.0,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.05,
+      "contrast": "grouped_sum",
+      "truth": 2.0,
+      "mean_exact": 1.9507389162561575,
+      "mean_empirical": 1.9510184738088072,
+      "bias_exact": -0.049261083743842526,
+      "variance_exact": 0.004804775655803336,
+      "variance_empirical_ddof1": 0.004754063705148886,
+      "standard_deviation_exact": 0.06931648906142994,
+      "bias_bound": 0.049261083743842346,
+      "naive_half_width": 0.1358578220951673,
+      "bias_aware_half_width": 0.18511890583900964,
+      "naive_coverage_exact": 0.8904359710267864,
+      "naive_coverage_count": 4485,
+      "naive_coverage_mc": 0.897,
+      "naive_coverage_mc_standard_error_theoretical": 0.004417233354224575,
+      "bias_aware_coverage_exact": 0.9746392840975304,
+      "bias_aware_coverage_count": 4860,
+      "bias_aware_coverage_mc": 0.972,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.002223400548321593,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.05,
+      "contrast": "allocation_difference",
+      "truth": 0.0,
+      "mean_exact": -4.107825191113079e-15,
+      "mean_empirical": 0.00095090875719116,
+      "bias_exact": -4.107825191113079e-15,
+      "variance_exact": 0.040816326530612596,
+      "variance_empirical_ddof1": 0.04120859347771861,
+      "standard_deviation_exact": 0.20203050891044302,
+      "bias_bound": 1.4285714285714155,
+      "naive_half_width": 0.39597252124276683,
+      "bias_aware_half_width": 1.8245439498141822,
+      "naive_coverage_exact": 0.95,
+      "naive_coverage_count": 4757,
+      "naive_coverage_mc": 0.9514,
+      "naive_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "bias_aware_coverage_exact": 1.0,
+      "bias_aware_coverage_count": 5000,
+      "bias_aware_coverage_mc": 1.0,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.5,
+      "contrast": "coefficient_1",
+      "truth": 1.0,
+      "mean_exact": 0.7983870967741935,
+      "mean_empirical": 0.7985655159401466,
+      "bias_exact": -0.2016129032258065,
+      "variance_exact": 0.0009897369449968951,
+      "variance_empirical_ddof1": 0.0009779856174524878,
+      "standard_deviation_exact": 0.03146008494897773,
+      "bias_bound": 0.9824479506645061,
+      "naive_half_width": 0.06166063345056697,
+      "bias_aware_half_width": 1.044108584115073,
+      "naive_coverage_exact": 4.32227083528376e-06,
+      "naive_coverage_count": 1,
+      "naive_coverage_mc": 0.0002,
+      "naive_coverage_mc_standard_error_theoretical": 2.9401537896030494e-05,
+      "bias_aware_coverage_exact": 1.0,
+      "bias_aware_coverage_count": 5000,
+      "bias_aware_coverage_mc": 1.0,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.5,
+      "contrast": "coefficient_2",
+      "truth": 1.0,
+      "mean_exact": 0.7983870967741935,
+      "mean_empirical": 0.7984375089920631,
+      "bias_exact": -0.2016129032258065,
+      "variance_exact": 0.0009897369449968956,
+      "variance_empirical_ddof1": 0.0009880534187441047,
+      "standard_deviation_exact": 0.031460084948977736,
+      "bias_bound": 0.9824479506645063,
+      "naive_half_width": 0.061660633450566986,
+      "bias_aware_half_width": 1.0441085841150732,
+      "naive_coverage_exact": 4.3222708352838e-06,
+      "naive_coverage_count": 0,
+      "naive_coverage_mc": 0.0,
+      "naive_coverage_mc_standard_error_theoretical": 2.9401537896030633e-05,
+      "bias_aware_coverage_exact": 1.0,
+      "bias_aware_coverage_count": 5000,
+      "bias_aware_coverage_mc": 1.0,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.5,
+      "contrast": "grouped_sum",
+      "truth": 2.0,
+      "mean_exact": 1.596774193548387,
+      "mean_empirical": 1.5970030249322098,
+      "bias_exact": -0.403225806451613,
+      "variance_exact": 0.0032193028095733604,
+      "variance_empirical_ddof1": 0.0031853247142540416,
+      "standard_deviation_exact": 0.05673890032044471,
+      "bias_bound": 0.40322580645161293,
+      "naive_half_width": 0.11120620115047976,
+      "bias_aware_half_width": 0.5144320076020927,
+      "naive_coverage_exact": 1.3253563663423566e-07,
+      "naive_coverage_count": 0,
+      "naive_coverage_mc": 0.0,
+      "naive_coverage_mc_standard_error_theoretical": 5.1485069499523975e-06,
+      "bias_aware_coverage_exact": 0.975,
+      "bias_aware_coverage_count": 4863,
+      "bias_aware_coverage_mc": 0.9726,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0022079402165819627,
+      "repetitions": 5000
+    },
+    {
+      "lambda": 0.5,
+      "contrast": "allocation_difference",
+      "truth": 0.0,
+      "mean_exact": 0.0,
+      "mean_empirical": 0.0001280069480834673,
+      "bias_exact": 0.0,
+      "variance_exact": 0.000739644970414221,
+      "variance_empirical_ddof1": 0.0007467533581391444,
+      "standard_deviation_exact": 0.027196414661021424,
+      "bias_bound": 1.9230769230769211,
+      "naive_half_width": 0.05330399324421909,
+      "bias_aware_half_width": 1.9763809163211403,
+      "naive_coverage_exact": 0.95,
+      "naive_coverage_count": 4757,
+      "naive_coverage_mc": 0.9514,
+      "naive_coverage_mc_standard_error_theoretical": 0.0030822070014844896,
+      "bias_aware_coverage_exact": 1.0,
+      "bias_aware_coverage_count": 5000,
+      "bias_aware_coverage_mc": 1.0,
+      "bias_aware_coverage_mc_standard_error_theoretical": 0.0,
+      "repetitions": 5000
+    }
+  ],
+  "scope": [
+    "All design choices and penalty strengths are fixed before response sampling.",
+    "The same 5000 noise vectors are reused across penalties for paired comparisons.",
+    "No hyperparameter selection, shape constraints, or estimated noise scale is present.",
+    "These intervals are not attached to the cross-validated real-data GAM fits.",
+    "Exact coverage is calculated from the known Gaussian distribution; Monte Carlo counts are separate.",
+    "Naive intervals ignore bias for the unpenalized target, although they are exact for the penalized mean."
+  ],
+  "primary_background": [
+    {
+      "citation": "Marra and Wood (2012)",
+      "reference": "Coverage Properties of Confidence Intervals for Generalized Additive Model Components. Scandinavian Journal of Statistics 39(1), 53-74.",
+      "url": "https://doi.org/10.1111/j.1467-9469.2011.00760.x",
+      "role": "Background on interval interpretation for smooth components; this synthetic study is independently specified."
+    }
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "artifacts": [
+    "contrast_intervals.csv",
+    "fixed_design.csv",
+    "experiment_report.json"
+  ]
+}

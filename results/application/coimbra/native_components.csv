@@ -1,0 +1,457 @@
+row_id,term,feature,kind,input_unit,input_missing,contribution
+coimbra_002,intercept,,intercept,,False,0.5913755112252366
+coimbra_002,Age:value,Age,value,year,False,-1.7282178102647765
+coimbra_002,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_002,BMI:value,BMI,value,kg/m^2,False,0.31702854470863256
+coimbra_002,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_002,Glucose:value,Glucose,value,mg/dL,False,-0.5839402874967143
+coimbra_002,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_002,Insulin:value,Insulin,value,microU/mL,False,-0.4768310543159985
+coimbra_002,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_002,HOMA:value,HOMA,value,recorded index,True,0.0
+coimbra_002,HOMA:missingness,HOMA,missingness,recorded index,True,-0.4614192824599744
+coimbra_002,Leptin:value,Leptin,value,ng/mL,False,0.37835762867701167
+coimbra_002,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_002,Adiponectin:value,Adiponectin,value,microg/mL,False,0.08550791478918945
+coimbra_002,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_002,Resistin:value,Resistin,value,ng/mL,True,0.0
+coimbra_002,Resistin:missingness,Resistin,missingness,ng/mL,True,-0.5561842396170036
+coimbra_002,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_002,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_005,intercept,,intercept,,False,0.5913755112252366
+coimbra_005,Age:value,Age,value,year,False,0.6907216305854476
+coimbra_005,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_005,BMI:value,BMI,value,kg/m^2,False,0.35577680781482096
+coimbra_005,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_005,Glucose:value,Glucose,value,mg/dL,False,-0.04213066058618539
+coimbra_005,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_005,Insulin:value,Insulin,value,microU/mL,False,0.8182297425873031
+coimbra_005,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_005,HOMA:value,HOMA,value,recorded index,True,0.0
+coimbra_005,HOMA:missingness,HOMA,missingness,recorded index,True,-0.4614192824599744
+coimbra_005,Leptin:value,Leptin,value,ng/mL,False,0.28107110134837526
+coimbra_005,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_005,Adiponectin:value,Adiponectin,value,microg/mL,False,0.09281165922677449
+coimbra_005,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_005,Resistin:value,Resistin,value,ng/mL,False,-0.18730539281262573
+coimbra_005,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_005,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_005,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_016,intercept,,intercept,,False,0.5913755112252366
+coimbra_016,Age:value,Age,value,year,False,0.6979389452253644
+coimbra_016,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_016,BMI:value,BMI,value,kg/m^2,False,0.4209762320888251
+coimbra_016,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_016,Glucose:value,Glucose,value,mg/dL,True,0.0
+coimbra_016,Glucose:missingness,Glucose,missingness,mg/dL,True,-0.8561028130169551
+coimbra_016,Insulin:value,Insulin,value,microU/mL,False,1.4466553647334557
+coimbra_016,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_016,HOMA:value,HOMA,value,recorded index,False,-1.5125873456861014
+coimbra_016,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_016,Leptin:value,Leptin,value,ng/mL,True,0.0
+coimbra_016,Leptin:missingness,Leptin,missingness,ng/mL,True,-0.2754089215896932
+coimbra_016,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_016,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_016,Resistin:value,Resistin,value,ng/mL,False,-1.3378720903333596
+coimbra_016,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_016,MCP.1:value,MCP.1,value,pg/dL,False,-0.13385440424231815
+coimbra_016,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_025,intercept,,intercept,,False,0.5913755112252366
+coimbra_025,Age:value,Age,value,year,True,0.0
+coimbra_025,Age:missingness,Age,missingness,year,True,-0.20253442357639523
+coimbra_025,BMI:value,BMI,value,kg/m^2,False,-0.7021760591835767
+coimbra_025,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_025,Glucose:value,Glucose,value,mg/dL,False,-0.9340204594814552
+coimbra_025,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_025,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_025,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_025,HOMA:value,HOMA,value,recorded index,True,0.0
+coimbra_025,HOMA:missingness,HOMA,missingness,recorded index,True,-0.4614192824599744
+coimbra_025,Leptin:value,Leptin,value,ng/mL,True,0.0
+coimbra_025,Leptin:missingness,Leptin,missingness,ng/mL,True,-0.2754089215896932
+coimbra_025,Adiponectin:value,Adiponectin,value,microg/mL,False,-0.06273863419669937
+coimbra_025,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_025,Resistin:value,Resistin,value,ng/mL,True,0.0
+coimbra_025,Resistin:missingness,Resistin,missingness,ng/mL,True,-0.5561842396170036
+coimbra_025,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_025,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_028,intercept,,intercept,,False,0.5913755112252366
+coimbra_028,Age:value,Age,value,year,True,0.0
+coimbra_028,Age:missingness,Age,missingness,year,True,-0.20253442357639523
+coimbra_028,BMI:value,BMI,value,kg/m^2,False,-0.6131472208345164
+coimbra_028,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_028,Glucose:value,Glucose,value,mg/dL,True,0.0
+coimbra_028,Glucose:missingness,Glucose,missingness,mg/dL,True,-0.8561028130169551
+coimbra_028,Insulin:value,Insulin,value,microU/mL,False,-0.26701453238846334
+coimbra_028,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_028,HOMA:value,HOMA,value,recorded index,False,-1.1766323951667104
+coimbra_028,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_028,Leptin:value,Leptin,value,ng/mL,False,-0.7105183078041328
+coimbra_028,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_028,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_028,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_028,Resistin:value,Resistin,value,ng/mL,False,0.7935088470407802
+coimbra_028,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_028,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_028,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_031,intercept,,intercept,,False,0.5913755112252366
+coimbra_031,Age:value,Age,value,year,False,0.702060450470317
+coimbra_031,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_031,BMI:value,BMI,value,kg/m^2,False,-0.724125036566445
+coimbra_031,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_031,Glucose:value,Glucose,value,mg/dL,False,0.3755765513164807
+coimbra_031,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_031,Insulin:value,Insulin,value,microU/mL,False,-0.6012477380412262
+coimbra_031,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_031,HOMA:value,HOMA,value,recorded index,False,0.7880846330889346
+coimbra_031,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_031,Leptin:value,Leptin,value,ng/mL,False,-0.022358563528253543
+coimbra_031,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_031,Adiponectin:value,Adiponectin,value,microg/mL,False,0.0776906311261643
+coimbra_031,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_031,Resistin:value,Resistin,value,ng/mL,True,0.0
+coimbra_031,Resistin:missingness,Resistin,missingness,ng/mL,True,-0.5561842396170036
+coimbra_031,MCP.1:value,MCP.1,value,pg/dL,False,0.11177683996319111
+coimbra_031,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_038,intercept,,intercept,,False,0.5913755112252366
+coimbra_038,Age:value,Age,value,year,False,0.41935760919610726
+coimbra_038,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_038,BMI:value,BMI,value,kg/m^2,False,0.10200165011540571
+coimbra_038,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_038,Glucose:value,Glucose,value,mg/dL,False,0.7502356492356225
+coimbra_038,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_038,Insulin:value,Insulin,value,microU/mL,False,-0.29762017695333143
+coimbra_038,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_038,HOMA:value,HOMA,value,recorded index,False,-0.9121345288425703
+coimbra_038,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_038,Leptin:value,Leptin,value,ng/mL,False,0.08913595128267503
+coimbra_038,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_038,Adiponectin:value,Adiponectin,value,microg/mL,False,0.49106423204699373
+coimbra_038,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_038,Resistin:value,Resistin,value,ng/mL,False,0.8148618931232746
+coimbra_038,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_038,MCP.1:value,MCP.1,value,pg/dL,False,-0.09650691044164639
+coimbra_038,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_039,intercept,,intercept,,False,0.5913755112252366
+coimbra_039,Age:value,Age,value,year,False,-1.1905040582746436
+coimbra_039,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_039,BMI:value,BMI,value,kg/m^2,False,-0.6391239022382798
+coimbra_039,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_039,Glucose:value,Glucose,value,mg/dL,True,0.0
+coimbra_039,Glucose:missingness,Glucose,missingness,mg/dL,True,-0.8561028130169551
+coimbra_039,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_039,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_039,HOMA:value,HOMA,value,recorded index,False,-1.3771167176449803
+coimbra_039,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_039,Leptin:value,Leptin,value,ng/mL,False,0.3701585785562986
+coimbra_039,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_039,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_039,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_039,Resistin:value,Resistin,value,ng/mL,False,0.5869612867351176
+coimbra_039,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_039,MCP.1:value,MCP.1,value,pg/dL,False,0.12006256836071885
+coimbra_039,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_041,intercept,,intercept,,False,0.5913755112252366
+coimbra_041,Age:value,Age,value,year,False,-0.8963081407566348
+coimbra_041,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_041,BMI:value,BMI,value,kg/m^2,True,0.0
+coimbra_041,BMI:missingness,BMI,missingness,kg/m^2,True,-1.1243532809743473
+coimbra_041,Glucose:value,Glucose,value,mg/dL,False,0.3252420910813099
+coimbra_041,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_041,Insulin:value,Insulin,value,microU/mL,False,-0.5215961041055317
+coimbra_041,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_041,HOMA:value,HOMA,value,recorded index,False,0.7611571608848683
+coimbra_041,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_041,Leptin:value,Leptin,value,ng/mL,False,-0.16588815240241284
+coimbra_041,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_041,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_041,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_041,Resistin:value,Resistin,value,ng/mL,True,0.0
+coimbra_041,Resistin:missingness,Resistin,missingness,ng/mL,True,-0.5561842396170036
+coimbra_041,MCP.1:value,MCP.1,value,pg/dL,False,0.12117736713674271
+coimbra_041,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_048,intercept,,intercept,,False,0.5913755112252366
+coimbra_048,Age:value,Age,value,year,False,-0.2653538466745214
+coimbra_048,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_048,BMI:value,BMI,value,kg/m^2,False,-0.19345209501708172
+coimbra_048,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_048,Glucose:value,Glucose,value,mg/dL,True,0.0
+coimbra_048,Glucose:missingness,Glucose,missingness,mg/dL,True,-0.8561028130169551
+coimbra_048,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_048,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_048,HOMA:value,HOMA,value,recorded index,False,0.5992645063083512
+coimbra_048,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_048,Leptin:value,Leptin,value,ng/mL,False,-0.6014952193518108
+coimbra_048,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_048,Adiponectin:value,Adiponectin,value,microg/mL,False,-0.012600556110861427
+coimbra_048,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_048,Resistin:value,Resistin,value,ng/mL,False,-1.3257185104104015
+coimbra_048,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_048,MCP.1:value,MCP.1,value,pg/dL,False,-0.12407166326978973
+coimbra_048,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_051,intercept,,intercept,,False,0.5913755112252366
+coimbra_051,Age:value,Age,value,year,False,-1.2426843367476155
+coimbra_051,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_051,BMI:value,BMI,value,kg/m^2,True,0.0
+coimbra_051,BMI:missingness,BMI,missingness,kg/m^2,True,-1.1243532809743473
+coimbra_051,Glucose:value,Glucose,value,mg/dL,False,-0.864151226596501
+coimbra_051,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_051,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_051,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_051,HOMA:value,HOMA,value,recorded index,False,-0.030085446511936016
+coimbra_051,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_051,Leptin:value,Leptin,value,ng/mL,False,0.3703305533592544
+coimbra_051,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_051,Adiponectin:value,Adiponectin,value,microg/mL,False,0.016255656689147562
+coimbra_051,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_051,Resistin:value,Resistin,value,ng/mL,False,0.40677104870613556
+coimbra_051,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_051,MCP.1:value,MCP.1,value,pg/dL,False,0.11145929173066176
+coimbra_051,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_054,intercept,,intercept,,False,0.5913755112252366
+coimbra_054,Age:value,Age,value,year,False,0.6971266711708558
+coimbra_054,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_054,BMI:value,BMI,value,kg/m^2,False,0.4788066157649886
+coimbra_054,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_054,Glucose:value,Glucose,value,mg/dL,False,0.16054456580688947
+coimbra_054,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_054,Insulin:value,Insulin,value,microU/mL,False,-0.5561691956584113
+coimbra_054,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_054,HOMA:value,HOMA,value,recorded index,False,0.46253959016480806
+coimbra_054,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_054,Leptin:value,Leptin,value,ng/mL,False,0.11782384946019005
+coimbra_054,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_054,Adiponectin:value,Adiponectin,value,microg/mL,False,-0.029640093575186478
+coimbra_054,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_054,Resistin:value,Resistin,value,ng/mL,False,0.9577043624051377
+coimbra_054,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_054,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_054,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_061,intercept,,intercept,,False,0.5913755112252366
+coimbra_061,Age:value,Age,value,year,False,0.06687325577976298
+coimbra_061,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_061,BMI:value,BMI,value,kg/m^2,False,0.4592153895625891
+coimbra_061,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_061,Glucose:value,Glucose,value,mg/dL,True,0.0
+coimbra_061,Glucose:missingness,Glucose,missingness,mg/dL,True,-0.8561028130169551
+coimbra_061,Insulin:value,Insulin,value,microU/mL,False,-0.6135279709083574
+coimbra_061,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_061,HOMA:value,HOMA,value,recorded index,False,0.674793432087538
+coimbra_061,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_061,Leptin:value,Leptin,value,ng/mL,False,-0.05676461504798106
+coimbra_061,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_061,Adiponectin:value,Adiponectin,value,microg/mL,False,-0.13379623744063315
+coimbra_061,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_061,Resistin:value,Resistin,value,ng/mL,False,0.5930246714886372
+coimbra_061,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_061,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_061,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_070,intercept,,intercept,,False,0.5913755112252366
+coimbra_070,Age:value,Age,value,year,False,0.6411103649992594
+coimbra_070,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_070,BMI:value,BMI,value,kg/m^2,False,0.43969348427572336
+coimbra_070,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_070,Glucose:value,Glucose,value,mg/dL,True,0.0
+coimbra_070,Glucose:missingness,Glucose,missingness,mg/dL,True,-0.8561028130169551
+coimbra_070,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_070,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_070,HOMA:value,HOMA,value,recorded index,False,-0.8608800566571411
+coimbra_070,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_070,Leptin:value,Leptin,value,ng/mL,True,0.0
+coimbra_070,Leptin:missingness,Leptin,missingness,ng/mL,True,-0.2754089215896932
+coimbra_070,Adiponectin:value,Adiponectin,value,microg/mL,False,0.10234302561166336
+coimbra_070,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_070,Resistin:value,Resistin,value,ng/mL,False,-0.6668076879859475
+coimbra_070,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_070,MCP.1:value,MCP.1,value,pg/dL,False,-0.16753203252095253
+coimbra_070,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_071,intercept,,intercept,,False,0.5913755112252366
+coimbra_071,Age:value,Age,value,year,True,0.0
+coimbra_071,Age:missingness,Age,missingness,year,True,-0.20253442357639523
+coimbra_071,BMI:value,BMI,value,kg/m^2,False,0.23011743158143566
+coimbra_071,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_071,Glucose:value,Glucose,value,mg/dL,False,0.6774987438688377
+coimbra_071,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_071,Insulin:value,Insulin,value,microU/mL,False,-0.09751285407579105
+coimbra_071,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_071,HOMA:value,HOMA,value,recorded index,False,2.109168587084415
+coimbra_071,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_071,Leptin:value,Leptin,value,ng/mL,True,0.0
+coimbra_071,Leptin:missingness,Leptin,missingness,ng/mL,True,-0.2754089215896932
+coimbra_071,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_071,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_071,Resistin:value,Resistin,value,ng/mL,False,-1.4803993775554183
+coimbra_071,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_071,MCP.1:value,MCP.1,value,pg/dL,False,-0.24506214578573368
+coimbra_071,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_074,intercept,,intercept,,False,0.5913755112252366
+coimbra_074,Age:value,Age,value,year,False,0.7018765301245384
+coimbra_074,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_074,BMI:value,BMI,value,kg/m^2,False,0.3672862327857114
+coimbra_074,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_074,Glucose:value,Glucose,value,mg/dL,False,-0.714627114228414
+coimbra_074,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_074,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_074,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_074,HOMA:value,HOMA,value,recorded index,False,1.4515392472303883
+coimbra_074,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_074,Leptin:value,Leptin,value,ng/mL,True,0.0
+coimbra_074,Leptin:missingness,Leptin,missingness,ng/mL,True,-0.2754089215896932
+coimbra_074,Adiponectin:value,Adiponectin,value,microg/mL,False,0.0017730172801632524
+coimbra_074,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_074,Resistin:value,Resistin,value,ng/mL,True,0.0
+coimbra_074,Resistin:missingness,Resistin,missingness,ng/mL,True,-0.5561842396170036
+coimbra_074,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_074,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_076,intercept,,intercept,,False,0.5913755112252366
+coimbra_076,Age:value,Age,value,year,True,0.0
+coimbra_076,Age:missingness,Age,missingness,year,True,-0.20253442357639523
+coimbra_076,BMI:value,BMI,value,kg/m^2,True,0.0
+coimbra_076,BMI:missingness,BMI,missingness,kg/m^2,True,-1.1243532809743473
+coimbra_076,Glucose:value,Glucose,value,mg/dL,False,-0.3424738788058592
+coimbra_076,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_076,Insulin:value,Insulin,value,microU/mL,False,-0.5431835930444431
+coimbra_076,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_076,HOMA:value,HOMA,value,recorded index,False,0.897784578761839
+coimbra_076,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_076,Leptin:value,Leptin,value,ng/mL,True,0.0
+coimbra_076,Leptin:missingness,Leptin,missingness,ng/mL,True,-0.2754089215896932
+coimbra_076,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_076,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_076,Resistin:value,Resistin,value,ng/mL,False,-1.0869379768851168
+coimbra_076,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_076,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_076,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_083,intercept,,intercept,,False,0.5913755112252366
+coimbra_083,Age:value,Age,value,year,False,-0.3234434921746325
+coimbra_083,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_083,BMI:value,BMI,value,kg/m^2,False,0.06290520630762896
+coimbra_083,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_083,Glucose:value,Glucose,value,mg/dL,False,0.9964789236375795
+coimbra_083,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_083,Insulin:value,Insulin,value,microU/mL,False,-0.6098776627347853
+coimbra_083,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_083,HOMA:value,HOMA,value,recorded index,True,0.0
+coimbra_083,HOMA:missingness,HOMA,missingness,recorded index,True,-0.4614192824599744
+coimbra_083,Leptin:value,Leptin,value,ng/mL,False,0.3841433950960912
+coimbra_083,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_083,Adiponectin:value,Adiponectin,value,microg/mL,False,-0.14797093776521542
+coimbra_083,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_083,Resistin:value,Resistin,value,ng/mL,True,0.0
+coimbra_083,Resistin:missingness,Resistin,missingness,ng/mL,True,-0.5561842396170036
+coimbra_083,MCP.1:value,MCP.1,value,pg/dL,False,0.11159529684531813
+coimbra_083,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_087,intercept,,intercept,,False,0.5913755112252366
+coimbra_087,Age:value,Age,value,year,False,-1.4156544020782702
+coimbra_087,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_087,BMI:value,BMI,value,kg/m^2,False,0.07289904668825922
+coimbra_087,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_087,Glucose:value,Glucose,value,mg/dL,False,2.895249719242615
+coimbra_087,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_087,Insulin:value,Insulin,value,microU/mL,False,-0.09751285407579105
+coimbra_087,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_087,HOMA:value,HOMA,value,recorded index,False,2.343920583244972
+coimbra_087,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_087,Leptin:value,Leptin,value,ng/mL,False,-1.5572185723747716
+coimbra_087,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_087,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_087,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_087,Resistin:value,Resistin,value,ng/mL,False,1.68127190892659
+coimbra_087,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_087,MCP.1:value,MCP.1,value,pg/dL,True,0.0
+coimbra_087,MCP.1:missingness,MCP.1,missingness,pg/dL,True,-0.9020672988802116
+coimbra_091,intercept,,intercept,,False,0.5913755112252366
+coimbra_091,Age:value,Age,value,year,True,0.0
+coimbra_091,Age:missingness,Age,missingness,year,True,-0.20253442357639523
+coimbra_091,BMI:value,BMI,value,kg/m^2,False,-0.32041670926066684
+coimbra_091,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_091,Glucose:value,Glucose,value,mg/dL,False,0.5025858271723174
+coimbra_091,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_091,Insulin:value,Insulin,value,microU/mL,False,-0.4961732629845398
+coimbra_091,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_091,HOMA:value,HOMA,value,recorded index,False,1.0939162396819884
+coimbra_091,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_091,Leptin:value,Leptin,value,ng/mL,False,-0.01717116833902293
+coimbra_091,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_091,Adiponectin:value,Adiponectin,value,microg/mL,False,0.06570392993699756
+coimbra_091,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_091,Resistin:value,Resistin,value,ng/mL,False,0.7349527011098806
+coimbra_091,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_091,MCP.1:value,MCP.1,value,pg/dL,False,0.1304589733160782
+coimbra_091,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_106,intercept,,intercept,,False,0.5913755112252366
+coimbra_106,Age:value,Age,value,year,False,0.6680944667086405
+coimbra_106,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_106,BMI:value,BMI,value,kg/m^2,True,0.0
+coimbra_106,BMI:missingness,BMI,missingness,kg/m^2,True,-1.1243532809743473
+coimbra_106,Glucose:value,Glucose,value,mg/dL,False,-0.4147495447659313
+coimbra_106,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_106,Insulin:value,Insulin,value,microU/mL,False,-0.12250342680605623
+coimbra_106,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_106,HOMA:value,HOMA,value,recorded index,False,0.10829359997556712
+coimbra_106,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_106,Leptin:value,Leptin,value,ng/mL,False,0.33207665435181477
+coimbra_106,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_106,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_106,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_106,Resistin:value,Resistin,value,ng/mL,False,0.7040639937440526
+coimbra_106,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_106,MCP.1:value,MCP.1,value,pg/dL,False,0.11647804645533108
+coimbra_106,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_110,intercept,,intercept,,False,0.5913755112252366
+coimbra_110,Age:value,Age,value,year,False,0.4985211438991649
+coimbra_110,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_110,BMI:value,BMI,value,kg/m^2,True,0.0
+coimbra_110,BMI:missingness,BMI,missingness,kg/m^2,True,-1.1243532809743473
+coimbra_110,Glucose:value,Glucose,value,mg/dL,False,1.2127444943710293
+coimbra_110,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_110,Insulin:value,Insulin,value,microU/mL,False,-0.5396566761613367
+coimbra_110,Insulin:missingness,Insulin,missingness,microU/mL,False,-0.06608997277240719
+coimbra_110,HOMA:value,HOMA,value,recorded index,True,0.0
+coimbra_110,HOMA:missingness,HOMA,missingness,recorded index,True,-0.4614192824599744
+coimbra_110,Leptin:value,Leptin,value,ng/mL,False,-1.9636724110434598
+coimbra_110,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_110,Adiponectin:value,Adiponectin,value,microg/mL,False,-0.09975261488270608
+coimbra_110,Adiponectin:missingness,Adiponectin,missingness,microg/mL,False,-0.295775861715865
+coimbra_110,Resistin:value,Resistin,value,ng/mL,False,-0.7604868948779452
+coimbra_110,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_110,MCP.1:value,MCP.1,value,pg/dL,False,-0.18731578358291434
+coimbra_110,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_113,intercept,,intercept,,False,0.5913755112252366
+coimbra_113,Age:value,Age,value,year,False,-0.16277925762435647
+coimbra_113,Age:missingness,Age,missingness,year,False,0.04926513005912316
+coimbra_113,BMI:value,BMI,value,kg/m^2,False,-0.38182657022815364
+coimbra_113,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_113,Glucose:value,Glucose,value,mg/dL,False,0.5020056081970592
+coimbra_113,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_113,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_113,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_113,HOMA:value,HOMA,value,recorded index,False,-0.38081678563338534
+coimbra_113,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_113,Leptin:value,Leptin,value,ng/mL,False,-1.2072765034286337
+coimbra_113,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_113,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_113,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_113,Resistin:value,Resistin,value,ng/mL,False,-0.5793849446284117
+coimbra_113,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_113,MCP.1:value,MCP.1,value,pg/dL,False,-0.11880106643840539
+coimbra_113,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077
+coimbra_115,intercept,,intercept,,False,0.5913755112252366
+coimbra_115,Age:value,Age,value,year,True,0.0
+coimbra_115,Age:missingness,Age,missingness,year,True,-0.20253442357639523
+coimbra_115,BMI:value,BMI,value,kg/m^2,False,-0.03020939797475592
+coimbra_115,BMI:missingness,BMI,missingness,kg/m^2,False,0.13711625377735945
+coimbra_115,Glucose:value,Glucose,value,mg/dL,False,1.8950188508076595
+coimbra_115,Glucose:missingness,Glucose,missingness,mg/dL,False,0.1940499709505098
+coimbra_115,Insulin:value,Insulin,value,microU/mL,True,0.0
+coimbra_115,Insulin:missingness,Insulin,missingness,microU/mL,True,0.4016236806938591
+coimbra_115,HOMA:value,HOMA,value,recorded index,False,1.2535316444637048
+coimbra_115,HOMA:missingness,HOMA,missingness,recorded index,False,0.1450174887731348
+coimbra_115,Leptin:value,Leptin,value,ng/mL,False,-1.9636724110434598
+coimbra_115,Leptin:missingness,Leptin,missingness,ng/mL,False,0.06242602222699712
+coimbra_115,Adiponectin:value,Adiponectin,value,microg/mL,True,0.0
+coimbra_115,Adiponectin:missingness,Adiponectin,missingness,microg/mL,True,1.9718390781057666
+coimbra_115,Resistin:value,Resistin,value,ng/mL,False,-1.43165640155887
+coimbra_115,Resistin:missingness,Resistin,missingness,ng/mL,False,0.1260684276465208
+coimbra_115,MCP.1:value,MCP.1,value,pg/dL,False,-0.40373314759923423
+coimbra_115,MCP.1:missingness,MCP.1,missingness,pg/dL,False,0.14844145424611077

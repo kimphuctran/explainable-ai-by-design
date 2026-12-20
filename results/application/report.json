@@ -1,0 +1,63 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "protocol": {
+    "outer_folds": 5,
+    "outer_seed": 20261220,
+    "fixed_model": {
+      "ridge": 0.001,
+      "smooth": 0.01,
+      "group": 0.0
+    },
+    "training_mask_rates": [
+      0.0,
+      0.15
+    ],
+    "test_mask_rates": [
+      0.0,
+      0.1,
+      0.3
+    ],
+    "noise_sd_fractions": [
+      0.0,
+      0.05,
+      0.15
+    ],
+    "train_mask_seed": "25000 + 100*dataset_index + fold",
+    "test_draw_seed": "26000 + 100*dataset_index + fold",
+    "dataset_order": [
+      "steel",
+      "coimbra"
+    ],
+    "masking": "Independent uniforms per row and feature, including the categorical steel grade; nested masks reuse the same uniforms.",
+    "noise": "Independent Gaussian perturbations of each numeric recorded column, SD equal to the specified fraction of complete outer-training SD; the same normal draws are reused across levels.",
+    "order": "Add numeric error, then mask; targets and metadata are unchanged.",
+    "dependence_limit": "Independent recorded-column errors can violate algebraic or physical relationships; this is a controlled stress test, not a model of real acquisition failures.",
+    "selection": "Penalties fixed in advance. No application-study test outcomes select a setting.",
+    "uncertainty": "Whiskers are sample SD across the five outer folds, not confidence intervals.",
+    "case_rule": "First outer fold, 15% training masks, 30% test masks, 0.15-SD noise; first test row with at least one generated missing entry."
+  },
+  "fits": 20,
+  "evaluation_records": 180,
+  "maximum_reconstruction_residual": 7.105427357601002e-15,
+  "maximum_json_reload_score_difference": 0.0,
+  "all_fits_converged": true,
+  "elapsed_seconds": 11.444112330995267
+}

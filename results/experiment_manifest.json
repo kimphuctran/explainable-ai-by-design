@@ -1,0 +1,816 @@
+{
+  "status": "executed and verified",
+  "scope": "Public computational companion: code, attributed input data, numeric results, PNG figures, and executed notebooks.",
+  "repository": "https://github.com/kimphuctran/explainable-ai-by-design",
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0",
+      "ipython": "9.19.1"
+    }
+  },
+  "artifact_counts": {
+    "real_outer_fits": 70,
+    "real_selection_and_outer_refit_fits": 1150,
+    "native_selection_and_outer_refit_fits": 760,
+    "stratified_bootstrap_refits": 1500,
+    "raw_bootstrap_component_values": 764100,
+    "local_surrogate_evaluation_records": 44800,
+    "clipping_sensitivity_records": 25600,
+    "shape_final_replicates": 30,
+    "geometric_final_replicates": 25,
+    "gaussian_noise_replicates": 5000,
+    "application_fits": 20,
+    "application_condition_records": 180,
+    "executed_notebooks": 4,
+    "notebook_code_cells": 23,
+    "embedded_notebook_pngs": 8,
+    "study_figures": 8,
+    "tracked_files": 125
+  },
+  "numerical_checks": {
+    "passed": true,
+    "versions": {
+      "python": "3.12.16",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "hardware": {
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+        "logical_cpus_reported": 9,
+        "memory_gib_reported": 9.733623504638672,
+        "container_memory_limit_gib": null,
+        "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+      },
+      "packages": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "scikit-learn": "1.8.0",
+        "matplotlib": "3.10.8",
+        "pandas": "2.2.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    "multinomial_objective_gradient_max_error": 1.462045085692809e-10,
+    "pairwise_objective_gradient_max_error": 2.7029785701349063e-10,
+    "binary_shape_objective_gradient_max_error": 9.104782086686442e-11,
+    "nearest_projection_jacobian_max_error": 1.5164311820137222e-10,
+    "truth_gradient_max_error": 2.6798696595164984e-10,
+    "real": {
+      "passed": true,
+      "selection_and_final_fits": 1150,
+      "native_selection_and_final_fits": 760,
+      "bootstrap_fits": 1500,
+      "raw_bootstrap_component_values_recomputed": 764100,
+      "local_audit_records": 44800,
+      "clipping_audit_records": 25600,
+      "saved_prediction_log_loss_max_discrepancy": 1.887379141862766e-15,
+      "saved_refit_dispersion_max_discrepancy": 4.440892098500626e-16,
+      "coimbra_original_class_counts": {
+        "healthy_control": 52,
+        "patient": 64
+      },
+      "coimbra_homa_arithmetic_check": {
+        "rows": 116,
+        "formula_checked": "Glucose*Insulin/405",
+        "max_absolute_error_over_405": 0.025075413950617284,
+        "over_405_rows_agreeing_at_recorded_precision": 2,
+        "observed_alternative": "Glucose*Insulin*0.0555/22.5 = 0.999*Glucose*Insulin/405",
+        "max_absolute_error_scaled_product": 0.0044568,
+        "scaled_product_rows_agreeing_at_recorded_precision": 116,
+        "rounding_rule": "At most half one unit in the last decimal place present in each original CSV HOMA cell.",
+        "scope": "Observed arithmetic dependence in the released file; no causal or clinical identity is assumed."
+      }
+    },
+    "application": {
+      "passed": true,
+      "application_fits": 20,
+      "condition_records": 180,
+      "exported_contrast_max_residual": 3.552713678800501e-15,
+      "json_scores_vs_exported_csv_max_difference": 6.661338147750939e-15,
+      "csv_workflow_tests_run": 4
+    },
+    "scope": "Numerical identities, saved-record consistency, declared split exclusions, and CSV interface behavior; no manuscript files required."
+  },
+  "notebook_execution_modes": [
+    {
+      "notebook": "01_Real_Data_Comparison.ipynb",
+      "execution_mode": "saved-result audit",
+      "code_cells": 5,
+      "elapsed_seconds": 1.4105377109954134
+    },
+    {
+      "notebook": "02_Shape_Constraints.ipynb",
+      "execution_mode": "study rerun",
+      "code_cells": 5,
+      "elapsed_seconds": 1.6038681250065565
+    },
+    {
+      "notebook": "03_Manifold_Design.ipynb",
+      "execution_mode": "study rerun",
+      "code_cells": 4,
+      "elapsed_seconds": 14.229043550993083
+    },
+    {
+      "notebook": "04_Transfer_Workflow.ipynb",
+      "execution_mode": "two fresh CSV fits and saved application-study audit",
+      "code_cells": 9,
+      "elapsed_seconds": 3.006535303007695
+    }
+  ],
+  "notebook_images_byte_equal_to_saved_pngs": true,
+  "all_python_modules_compile": true,
+  "data_sources": [
+    {
+      "citation": "Buscema et al. (2010)",
+      "doi": "10.24432/C5J88N",
+      "analysis_target": "seven recorded fault types; no fault-free class",
+      "rows": 1941,
+      "features": 27,
+      "sha256": "08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55",
+      "license": "CC BY 4.0"
+    },
+    {
+      "citation": "Patricio et al. (2018)",
+      "doi": "10.24432/C52P59",
+      "analysis_target": "Y=1 patient, Y=0 healthy control, from released Classification=2/1",
+      "rows": 116,
+      "features": 9,
+      "class_counts": {
+        "healthy_control": 52,
+        "patient": 64
+      },
+      "sha256": "68c56c7e7a38dfff1046a8b35e5b3afc17229eff7fb9d8dca7053442b1c37e7e",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "coimbra_homa_arithmetic_check": {
+    "rows": 116,
+    "formula_checked": "Glucose*Insulin/405",
+    "max_absolute_error_over_405": 0.025075413950617284,
+    "over_405_rows_agreeing_at_recorded_precision": 2,
+    "observed_alternative": "Glucose*Insulin*0.0555/22.5 = 0.999*Glucose*Insulin/405",
+    "max_absolute_error_scaled_product": 0.0044568,
+    "scaled_product_rows_agreeing_at_recorded_precision": 116,
+    "rounding_rule": "At most half one unit in the last decimal place present in each original CSV HOMA cell.",
+    "scope": "Observed arithmetic dependence in the released file; no causal or clinical identity is assumed."
+  },
+  "measured_wall_seconds": {
+    "real": 878.8754668170004,
+    "shape": 1.4538022130000172,
+    "geometry": 14.194029188991408,
+    "application": 11.444112330995267
+  },
+  "limits": [
+    "Predictive loss, native score accounting, local approximation error, and refit dispersion are distinct quantities.",
+    "Fold standard deviations and fifty-refit dispersions are descriptive, not confidence intervals.",
+    "No real-data shape signs, concept labels, clinical benefit, or human-study results are inferred from these experiments.",
+    "Coimbra uses selected case-control status; its fitted probabilities are not prospective population risk.",
+    "Empirical local queries use64/64 fitting/evaluation points for Steel and23/23 for Coimbra, with all five outer folds audited.",
+    "The three-family refit study omits the pairwise model; references and correlation groups are frozen within each fold.",
+    "The known paraboloid and symmetric sampling law make PCA a limited finite-sample chart example.",
+    "Forest directional quotients use declared finite steps and are not smooth derivatives.",
+    "Independent measurement errors and masks are constructed stress tests and can violate recorded dependencies.",
+    "The Gaussian interval experiment is fixed-design, not post-selection inference for the real-data models.",
+    "Notebook1 executes a saved-result audit by default; a switch explicitly enables the full benchmark refit.",
+    "Only code/results artifacts are tracked here; manuscript, solutions, PDFs, and development-review files are excluded."
+  ],
+  "files": [
+    {
+      "path": "code/01_Real_Data_Comparison.ipynb",
+      "bytes": 252593,
+      "sha256": "11082fdf068613ad3c929b1d54dd21ae8ee68e004f2b669c09a0444075496aec"
+    },
+    {
+      "path": "code/02_Shape_Constraints.ipynb",
+      "bytes": 223297,
+      "sha256": "898122df37ef27780e1a11935b36ef6361f5b9325a7f5eeaf765642ba8199a46"
+    },
+    {
+      "path": "code/03_Manifold_Design.ipynb",
+      "bytes": 239182,
+      "sha256": "d1e84025f4c9e9ac4ff2ad110f91313fe72a68df591ce3b05535a7f6c75702aa"
+    },
+    {
+      "path": "code/04_Transfer_Workflow.ipynb",
+      "bytes": 254729,
+      "sha256": "a801dbd9b18ed7f7205cc9a7af7157dfbba340352ae1d103e6248bc589844f3f"
+    },
+    {
+      "path": "code/APPLICATION_GUIDE.md",
+      "bytes": 10011,
+      "sha256": "8dc25d7443a9fbebb53ef880f4f65eb0952cc5b60f7b3ef36b8405f5e2ba325a"
+    },
+    {
+      "path": "code/README.md",
+      "bytes": 16152,
+      "sha256": "9a09c27703d0b78929a2efa874b1105feadb8a90561b86f8c0a7efc0732a29db"
+    },
+    {
+      "path": "code/application_study.py",
+      "bytes": 13187,
+      "sha256": "6780fa1c364bc090761eee75d816030710021534020d18f6fa7aa7835179d703"
+    },
+    {
+      "path": "code/comparative_benchmark.py",
+      "bytes": 32196,
+      "sha256": "963fa3e21724ef348a7ba16a932186441d99af241362df4acc7ad39a84760999"
+    },
+    {
+      "path": "code/csv_workflow.py",
+      "bytes": 26360,
+      "sha256": "7db997748b0e2cbeb56cd1cbe0e0d805451947ed05ee4f8a3db4a71cbe49787a"
+    },
+    {
+      "path": "code/data/coimbra/ATTRIBUTION.txt",
+      "bytes": 1999,
+      "sha256": "11e36ec967155d36b9647a39e9bb240fa5f1ec29ebed9f04def00347f8055d77"
+    },
+    {
+      "path": "code/data/coimbra/dataR2.csv",
+      "bytes": 7665,
+      "sha256": "68c56c7e7a38dfff1046a8b35e5b3afc17229eff7fb9d8dca7053442b1c37e7e"
+    },
+    {
+      "path": "code/data/steel_plates/ATTRIBUTION.txt",
+      "bytes": 834,
+      "sha256": "4f793bbffc8b71cd4d9ab9c1ef425fc69a4641d880a2fb4ba3871d60c63f36b1"
+    },
+    {
+      "path": "code/data/steel_plates/Faults.NNA",
+      "bytes": 299482,
+      "sha256": "08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55"
+    },
+    {
+      "path": "code/data/steel_plates/Faults27x7_var",
+      "bytes": 497,
+      "sha256": "887dbfa140b48877b706865ef277550dc0203699243c600e24bfe8b090a9a953"
+    },
+    {
+      "path": "code/data_audits.py",
+      "bytes": 4353,
+      "sha256": "bdb72e5e2051007302c73689f16a2ed8c0b8a25b1b23aa6a06c69c183d6fe3c2"
+    },
+    {
+      "path": "code/design_illustrations.py",
+      "bytes": 12409,
+      "sha256": "12792e1b6b47a64cc24b98981715327fb73e388e440b0906c7506841d25673f3"
+    },
+    {
+      "path": "code/design_models.py",
+      "bytes": 22087,
+      "sha256": "4e693dbb5276a47fb6fb82b39197e779a39a188d10fc699c4dd25b48c58511d4"
+    },
+    {
+      "path": "code/domain.schema.json",
+      "bytes": 2522,
+      "sha256": "c2bade2a0b2ad8ca497eee84ca1a142903286ca70ff7c3afa21edc07ebff32fd"
+    },
+    {
+      "path": "code/examples/coimbra.csv",
+      "bytes": 8958,
+      "sha256": "46be9994037bcb16cf569b8ba122d9550e1d0f330305a882881893d3add9a6b9"
+    },
+    {
+      "path": "code/examples/coimbra.schema.json",
+      "bytes": 1475,
+      "sha256": "68cbf9f38b420846970b703ba7e1d2c707c4c7a607a0c0680e756023ea8d67ea"
+    },
+    {
+      "path": "code/examples/steel.csv",
+      "bytes": 351907,
+      "sha256": "27cfdfac27da75df3422e9728b12aa57084e6da7e3607fe936189ba4433210ee"
+    },
+    {
+      "path": "code/examples/steel.schema.json",
+      "bytes": 4273,
+      "sha256": "95527040dcb319d9956288e4a5ebbefae7a811c70a93e9870b44ebcd2dab0e0d"
+    },
+    {
+      "path": "code/execute_notebooks.py",
+      "bytes": 15152,
+      "sha256": "7a89a6754cee3926376b35c255535e2353cdffbc69fa0ae4348a39f319adb021"
+    },
+    {
+      "path": "code/geometric_study.py",
+      "bytes": 15259,
+      "sha256": "1637cc05de676331c4c71469b468bc371931e10d48b48ede371d90a7981f4053"
+    },
+    {
+      "path": "code/inference_check.py",
+      "bytes": 10129,
+      "sha256": "783e3d0124121c3e53967e2389fd7fcc4049d72f3973c6dfb3f733de5ced6528"
+    },
+    {
+      "path": "code/notebook_manifest.json",
+      "bytes": 3830,
+      "sha256": "edc5d9869d3f08005a557a72c3e569aef7cb058928bc519673d5d1bd4aa68abe"
+    },
+    {
+      "path": "code/prepare_application_data.py",
+      "bytes": 3619,
+      "sha256": "96d37bda5e48f7846527f9a5ee454dc7eb3e49f0aa8f5beb4e0b7b883754a8ea"
+    },
+    {
+      "path": "code/refresh_figures.py",
+      "bytes": 1465,
+      "sha256": "4e3ff1b475921a2997fb38fa3dfd065089c058106f0637d64a0103b7551fd59a"
+    },
+    {
+      "path": "code/requirements.txt",
+      "bytes": 201,
+      "sha256": "180299a5de0f0c628db80fbea5b3e00cabcebcffa883d651ccc4718dacabbd94"
+    },
+    {
+      "path": "code/run_all.py",
+      "bytes": 1084,
+      "sha256": "6f0dfdf67febf3a1468fc2a023522f0616eb4ec163b80d02f187715493bbf273"
+    },
+    {
+      "path": "code/shape_study.py",
+      "bytes": 8444,
+      "sha256": "4ce28ed019e0fe22b96177f809bf3abd81df09c543f5ce60fe7019b743dc6fa8"
+    },
+    {
+      "path": "code/statistical_illustrations.py",
+      "bytes": 5296,
+      "sha256": "98f4d4b713d2f07189f66a9be53783d69f1bc32f05121d754a53d341d16f1172"
+    },
+    {
+      "path": "code/test_csv_workflow.py",
+      "bytes": 5760,
+      "sha256": "8ee794b71c74cdc1eff4735366a775daa560b1aee006f3f020fbdf67e31e09ba"
+    },
+    {
+      "path": "code/transfer_notebook_manifest.json",
+      "bytes": 4090,
+      "sha256": "a061b3fdcad94b03e92534cd4ecfb7ad4fc68f05fc4e28f83e49d63879c520e0"
+    },
+    {
+      "path": "code/verify_experiments.py",
+      "bytes": 13757,
+      "sha256": "f169969a2ba7175744d6c1a45f038e951e9adfd3fc066019687fd592bf56b329"
+    },
+    {
+      "path": "results/application/application_accounting.png",
+      "bytes": 56100,
+      "sha256": "11b005147596d7248533baa507c2718c5f594795cbd5c827c2fe584b85d76a81"
+    },
+    {
+      "path": "results/application/application_corruption.png",
+      "bytes": 99530,
+      "sha256": "c154b30d100ef98ff7356df69a89bd119e655405e014138d638edf4f1289b385"
+    },
+    {
+      "path": "results/application/case_measurements.csv",
+      "bytes": 2964,
+      "sha256": "ebb54f798a420d3ffe0181e9e9abd5a5a04b029dc8c5b503dbcb39b86618665c"
+    },
+    {
+      "path": "results/application/case_summary.csv",
+      "bytes": 337,
+      "sha256": "320d8039e7806ad78c7395ba0508aea96e8bdc741e6fdf58ef29911bcd8419f3"
+    },
+    {
+      "path": "results/application/coimbra/audit.json",
+      "bytes": 1629,
+      "sha256": "6755ceecc758c736e56f2e6c1824cee77f15a5bc4b534add8540e753789b5cb1"
+    },
+    {
+      "path": "results/application/coimbra/corrupted_test.csv",
+      "bytes": 3328,
+      "sha256": "dbbc3040f270bb96421dd7dab40fe4ffe8c5c1e45fd554e41210618a4208743f"
+    },
+    {
+      "path": "results/application/coimbra/feature_report.csv",
+      "bytes": 700,
+      "sha256": "51b1ccc4d00ad50b44ea8ab534cf59c4adb50ef7707c47486e437302320aef49"
+    },
+    {
+      "path": "results/application/coimbra/metrics.json",
+      "bytes": 565,
+      "sha256": "17fdb1894ad954c588134e934948646b25f50bde0e6aadd97b26094fba5c99b7"
+    },
+    {
+      "path": "results/application/coimbra/model.json",
+      "bytes": 20836,
+      "sha256": "52448265ebd0906379507d1e9b38cb264d98953c4bbb79dd09bae5bc6a7bac4f"
+    },
+    {
+      "path": "results/application/coimbra/native_components.csv",
+      "bytes": 33943,
+      "sha256": "21f3f7035026874c9c9b87792462c3a9fe57ea99ee7d9289eb622e1a73aa39cc"
+    },
+    {
+      "path": "results/application/coimbra/predictions.csv",
+      "bytes": 3041,
+      "sha256": "3034479d0af733b35535a5396b9ed9acca9bb2d9d4d93c07d0f6c4fc9afcf93f"
+    },
+    {
+      "path": "results/application/fit_diagnostics.csv",
+      "bytes": 3713,
+      "sha256": "1abeca789316985912adb8464830a189cc34ba1af23e350ba12c4d763bc3535d"
+    },
+    {
+      "path": "results/application/fold_metrics.csv",
+      "bytes": 27694,
+      "sha256": "d3c3ff5e3503819f95a68c6a7b06dfa98bc5ad2ddc441d219eff0f2a09f9740f"
+    },
+    {
+      "path": "results/application/heldout_predictions.csv",
+      "bytes": 6111544,
+      "sha256": "e93405e4b9e5d729493e36f893f56652b6dae91fe56743f146a07c72edab41cf"
+    },
+    {
+      "path": "results/application/model_summary.csv",
+      "bytes": 4291,
+      "sha256": "b6e7a71b20d8385c629203e50c7e049a629bfaec7dafee6ce6f1b40e0c4007ed"
+    },
+    {
+      "path": "results/application/report.json",
+      "bytes": 2345,
+      "sha256": "04db22fb55e76b7b6dfff27bb7092b0e17d3432d690c7f4d0976d36f6965aed5"
+    },
+    {
+      "path": "results/application/split_membership.csv",
+      "bytes": 187878,
+      "sha256": "7fc1366193bdf23a63e0f968e5365c674d709aca2bc7678a0c92ddbc981f0ff8"
+    },
+    {
+      "path": "results/application/steel/audit.json",
+      "bytes": 1654,
+      "sha256": "9b1d0310182f32aa7808acf7242e70f4c0561786b84a1699ad23e87e3ddcba1c"
+    },
+    {
+      "path": "results/application/steel/corrupted_test.csv",
+      "bytes": 138917,
+      "sha256": "295f2847095adc829e96e929194a4b06d034e8dd3171c23ffe9da25d22827944"
+    },
+    {
+      "path": "results/application/steel/feature_report.csv",
+      "bytes": 3046,
+      "sha256": "7691412a203d58bcc470627dbe0cb2832f46cf0145d2e14ff7ac7ab633464569"
+    },
+    {
+      "path": "results/application/steel/metrics.json",
+      "bytes": 615,
+      "sha256": "9427948f4d84b011b7f851f638c3b15ed37a8b2e20b9549183cc679049ad29c5"
+    },
+    {
+      "path": "results/application/steel/model.json",
+      "bytes": 87394,
+      "sha256": "88aa5fae17c86496cba1ba32b2da6f9fa5fcf61968c17d195318185953b50b1b"
+    },
+    {
+      "path": "results/application/steel/native_components.csv",
+      "bytes": 2620626,
+      "sha256": "00d0760837007c9d39f5580f3fc6209bbc6fea6800eb41cbc932b848675103c8"
+    },
+    {
+      "path": "results/application/steel/predictions.csv",
+      "bytes": 124993,
+      "sha256": "7429c854832f9db028ace873448b8758b40515e0dba9d1169b224bf1ec71ed41"
+    },
+    {
+      "path": "results/application_example/audit.json",
+      "bytes": 1476,
+      "sha256": "d7844e90dd7efe1bd4d8cd14ba1b922c5e1949b1963336e0158d138becf5a92e"
+    },
+    {
+      "path": "results/application_example/domain.json",
+      "bytes": 1475,
+      "sha256": "68cbf9f38b420846970b703ba7e1d2c707c4c7a607a0c0680e756023ea8d67ea"
+    },
+    {
+      "path": "results/application_example/feature_report.csv",
+      "bytes": 557,
+      "sha256": "dc966d04ca61185b168f0723b4086d68e9e993262acd2d9bdb15ec25fea7e060"
+    },
+    {
+      "path": "results/application_example/metrics.json",
+      "bytes": 563,
+      "sha256": "f1adc550d7ab5d094b8eb527d8d2028cc3526cb268365863fbfb05373cd19c30"
+    },
+    {
+      "path": "results/application_example/model.json",
+      "bytes": 20120,
+      "sha256": "84ea10fb0fedb986e071eb2eb1720bb78704c8ddde9c3b0b82d761b4dc86e5a9"
+    },
+    {
+      "path": "results/application_example/native_components.csv",
+      "bytes": 31663,
+      "sha256": "429370c0b168073a75b46e750e03b434425351dc76bc10053947da296541a9cc"
+    },
+    {
+      "path": "results/application_example/predictions.csv",
+      "bytes": 3053,
+      "sha256": "69db597e6be0764775feeb7b9d9db084d70eec0de7fdc95a6c9cf6fa12c831e2"
+    },
+    {
+      "path": "results/application_example/split_membership.csv",
+      "bytes": 2446,
+      "sha256": "2fd058c693d1b14b49f1a4a1e20591398007885d6bb255479e5bb946fa6853b5"
+    },
+    {
+      "path": "results/geometry/coordinate_audit.csv",
+      "bytes": 103489,
+      "sha256": "3351b0710864ef58c8baa1184496cc7dc838a894f5dde3a3b0321f40bb5837fc"
+    },
+    {
+      "path": "results/geometry/directional_step_audit.csv",
+      "bytes": 4180,
+      "sha256": "90ce9dfeaf933421d627085df98567d28ffaa1db08915ba3144646c5d65dc798"
+    },
+    {
+      "path": "results/geometry/extension_audit.csv",
+      "bytes": 460,
+      "sha256": "ec0a2e942cd04c4a95df6311cab8d64e39e5711da4e0bf37fd916ef1257c7ad7"
+    },
+    {
+      "path": "results/geometry/geometry_extension_and_metric.png",
+      "bytes": 86747,
+      "sha256": "e1cf029077e6097c6fd1327cce3d9ac08785d35c4895bdeefa3c2fac486e190d"
+    },
+    {
+      "path": "results/geometry/geometry_model_comparison.png",
+      "bytes": 79520,
+      "sha256": "f232255e447967a6ad2a1cc1ae9c07e15247bbba50f42a6e550797459fc72515"
+    },
+    {
+      "path": "results/geometry/model_summary.csv",
+      "bytes": 1387,
+      "sha256": "fc4a4e88d7963ec35ca76d6f81ca72d2f3c15c5c7af8a0844c670f096af5f5a4"
+    },
+    {
+      "path": "results/geometry/replicates.csv",
+      "bytes": 7182,
+      "sha256": "597785ac342e8c62714c2949a62b2029770d33cd6c15559cf0b7cf134d92f6f6"
+    },
+    {
+      "path": "results/geometry/report.json",
+      "bytes": 3496,
+      "sha256": "d291a1c17820539316b1b27479508e4ae668d5d6f667475c7b628cd3ed00c478"
+    },
+    {
+      "path": "results/geometry/validation_selection.csv",
+      "bytes": 4266,
+      "sha256": "da38bc6b40e0f2cea6cc4b365f40d0b4a0198c675b65779f2316d76abda07e40"
+    },
+    {
+      "path": "results/illustrations/ista_objectives.csv",
+      "bytes": 3110,
+      "sha256": "6a44cd6129a19a66a1c4486229a630b6baee07dc4cd4640cee8d67884824cdef"
+    },
+    {
+      "path": "results/illustrations/ista_specification.json",
+      "bytes": 7712,
+      "sha256": "e010ffa50732f1d462d461ab82d0e8a879c818dd21e255548c9506504e7f85df"
+    },
+    {
+      "path": "results/illustrations/posthoc_disagreement.json",
+      "bytes": 536,
+      "sha256": "cbf343b0870d2db9074302e174e02bbab3e18907411401a5409e8664d8e4d344"
+    },
+    {
+      "path": "results/inference/contrast_intervals.csv",
+      "bytes": 3704,
+      "sha256": "4cad47a0b44d27c518ba6c08b9b20a7e427c71c2164f7a2c22a973a8c520371e"
+    },
+    {
+      "path": "results/inference/experiment_report.json",
+      "bytes": 16738,
+      "sha256": "f39c444ccb137d70b2407e7b01fbe41cfe14a28f6851049dfd740dd6c9f41d0e"
+    },
+    {
+      "path": "results/inference/fixed_design.csv",
+      "bytes": 12558,
+      "sha256": "163596aa24e635cdf421293139f7bfdf1b171122533c09a3dc592e400fa556fb"
+    },
+    {
+      "path": "results/real/clipping_sensitivity.csv",
+      "bytes": 4674885,
+      "sha256": "668f606a999f3936b3405b3cf02ee8425d7e9636ccb96611c167822a265f6289"
+    },
+    {
+      "path": "results/real/clipping_summary.csv",
+      "bytes": 7122,
+      "sha256": "cc13cc6187bc4ea9d11c565c03a484883d8be2bb4093ae1509b464b707833dff"
+    },
+    {
+      "path": "results/real/coimbra_correlation_groups.csv",
+      "bytes": 888,
+      "sha256": "ee89c88fe4abff339262e84574b513bf5156d5e5be28792db75c1ce2f82bfa46"
+    },
+    {
+      "path": "results/real/coimbra_homa_check.csv",
+      "bytes": 13080,
+      "sha256": "ddaa55f8f7d95a3452d132dac3a274c06e46985fa7755020df1812df33a2ac6f"
+    },
+    {
+      "path": "results/real/coimbra_local_coefficients.csv",
+      "bytes": 3126173,
+      "sha256": "c22f7c94829c145fb67470d181310cb388b5a03b5ce67b090d4a59f4307807fe"
+    },
+    {
+      "path": "results/real/coimbra_native_case_components.csv",
+      "bytes": 2916,
+      "sha256": "2a7ba215abbb9c0fde6ed29b7947843508f0b64c86d6dffd6219d4003bbe9b7b"
+    },
+    {
+      "path": "results/real/coimbra_native_case_summary.csv",
+      "bytes": 711,
+      "sha256": "0683439f991fc4c5edbb5600238262a275f8f0d63feeed0c2cea7e24ffbd091d"
+    },
+    {
+      "path": "results/real/coimbra_refit_summary.csv",
+      "bytes": 1720,
+      "sha256": "1c3b53f39d413e760051c27bb381530b8870432bfa1f9613ea0a65e4ab2ec122"
+    },
+    {
+      "path": "results/real/coimbra_refit_terms.csv",
+      "bytes": 3447725,
+      "sha256": "001899e02796296e02daa7b0deaa469be97ea713b3570d2718a8099cb03f0f10"
+    },
+    {
+      "path": "results/real/heldout_predictions.csv",
+      "bytes": 2200227,
+      "sha256": "1bf0e5edda779b61441a57b98f1617d20ac489e02cfb5c47b86d5222615bd67a"
+    },
+    {
+      "path": "results/real/inner_membership.csv",
+      "bytes": 546300,
+      "sha256": "991194cee476270fdca398d81375c5beb18fc04a73f3c3523ec8124893eafbc3"
+    },
+    {
+      "path": "results/real/inner_selection.csv",
+      "bytes": 31040,
+      "sha256": "1c34df4bfc9f555d9812bf8be426eaa0b1b86fc30cd0354d9f57a7bc2ef2dd57"
+    },
+    {
+      "path": "results/real/local_fidelity.csv",
+      "bytes": 9167176,
+      "sha256": "889263ff3517d2ae7909ce720771811e5aefae315b07eecd0dd9ad848d7a6cbf"
+    },
+    {
+      "path": "results/real/local_fold_summary.csv",
+      "bytes": 51316,
+      "sha256": "378d6be3df57bae485f1ed5d7764296d3dfb521606d561a624d92e728dca3e3c"
+    },
+    {
+      "path": "results/real/local_stability.csv",
+      "bytes": 637379,
+      "sha256": "247206132a12183797c66d29339711d39e88f13ce0b245bc1d9d74df1aeac950"
+    },
+    {
+      "path": "results/real/local_summary.csv",
+      "bytes": 14788,
+      "sha256": "7e0fa30746d98fd85df0d4f29221f5a5b25b3064c8d31b1354c283df82763678"
+    },
+    {
+      "path": "results/real/model_summary.csv",
+      "bytes": 2421,
+      "sha256": "273e88ec174583ba6bddfe87150b87e00a1ab24ee846e12e119ea7afa6aaad5b"
+    },
+    {
+      "path": "results/real/outer_folds.csv",
+      "bytes": 20094,
+      "sha256": "eb93bd78c94524dd60155199e3b659947426df0228eb33a59dbd011fd7584298"
+    },
+    {
+      "path": "results/real/outer_membership.csv",
+      "bytes": 187871,
+      "sha256": "434bb2898e481e3e213908f1709be4af288dda27a0ea4f56ba9d701e6a6f017d"
+    },
+    {
+      "path": "results/real/query_relation_residuals.csv",
+      "bytes": 478182,
+      "sha256": "c0a2a8d3c0b23d2fe4ddac322b44e75f3dc94bd75e7e019857506011f22d0beb"
+    },
+    {
+      "path": "results/real/real_local_fidelity.png",
+      "bytes": 58381,
+      "sha256": "b444f8b112eee795d2f35d89a32269e95ba5b9c53fbf0aeaf513dabe36701b75"
+    },
+    {
+      "path": "results/real/real_predictive_comparison.png",
+      "bytes": 72651,
+      "sha256": "25a7f187d02661ccc3ac1e1954514abf971cda1c70e6c4583f9f071a3beeb836"
+    },
+    {
+      "path": "results/real/real_refit_sensitivity.png",
+      "bytes": 32172,
+      "sha256": "4fa9112064f2e26a4f03649eea148d527b16efae47045b4efceee821d771c6b6"
+    },
+    {
+      "path": "results/real/refit_diagnostics.csv",
+      "bytes": 273229,
+      "sha256": "1e1cfb4fadeafc8c5009b4c023671d17d51ab483510bcd7a6f7ad74eb8ad34f3"
+    },
+    {
+      "path": "results/real/refit_fold_summary.csv",
+      "bytes": 3266,
+      "sha256": "40f242b63a8e12272d8c8a242cd16363d0d0628b1d23bd6e93352f2a89ffd54e"
+    },
+    {
+      "path": "results/real/refit_summary.csv",
+      "bytes": 644,
+      "sha256": "5883df9c728747c5af130deedf25ef22060800b4fd24a7d38652f6004232fb50"
+    },
+    {
+      "path": "results/real/report.json",
+      "bytes": 19853,
+      "sha256": "6230464ab1e7b372ef278b8a3ff55323fc17a6a80dab0f4833756c86aeb25b58"
+    },
+    {
+      "path": "results/real/solver_diagnostics.csv",
+      "bytes": 186733,
+      "sha256": "fc1b604f16f136b46caafcc308cb6335cf8aac5bc022e0f7b294b9d789a60870"
+    },
+    {
+      "path": "results/real/steel_algebraic_audit.csv",
+      "bytes": 2236,
+      "sha256": "34ced122d6ed4b79ddbc55971170b4ad71dbc282594f392635a89036eda8e439"
+    },
+    {
+      "path": "results/real/steel_correlation_groups.csv",
+      "bytes": 3438,
+      "sha256": "f446d6d2fd7b72b1e81a3477673a6ba6fb5d8f6b91d2490378dcb08ef5df38e4"
+    },
+    {
+      "path": "results/real/steel_local_coefficients.csv",
+      "bytes": 9847887,
+      "sha256": "3d9bcdd86a9acdaf95894293792dcd8adbd147f1d739ad7d819dd9844d1aaf6b"
+    },
+    {
+      "path": "results/real/steel_native_case_components.csv",
+      "bytes": 9503,
+      "sha256": "3c49d6c02bc1baa5c66a151daca303079385635cf4c79fafa414d850ea47b162"
+    },
+    {
+      "path": "results/real/steel_native_case_summary.csv",
+      "bytes": 670,
+      "sha256": "b54c13bc1c6546b264ca1cc172c9d0438313c802b39bf336c7706e549852fc45"
+    },
+    {
+      "path": "results/real/steel_refit_summary.csv",
+      "bytes": 1686,
+      "sha256": "01f71398a45a6ca761df9a3688f4bfba17c52b833e035f005d6a16f2bb5e0e78"
+    },
+    {
+      "path": "results/real/steel_refit_terms.csv",
+      "bytes": 12632509,
+      "sha256": "4638d5f2df812db8106ed50959e57a9a5762949ee436cc7206018b02073d3140"
+    },
+    {
+      "path": "results/shape/first_effect_curves.csv",
+      "bytes": 66447,
+      "sha256": "1ec894b7e88b657eff067509d3abc394d43974fdf06041c2e687e55a12d10eae"
+    },
+    {
+      "path": "results/shape/model_summary.csv",
+      "bytes": 942,
+      "sha256": "ee9ade8545888a35b0d193262bcea3efbe61e654dfb679da7d6b51f11a64b516"
+    },
+    {
+      "path": "results/shape/replicates.csv",
+      "bytes": 8136,
+      "sha256": "31714bb25ef6ab4bbf88fc75b7abf27a64fef06a36b51cd8b0dfd7ee25c261e2"
+    },
+    {
+      "path": "results/shape/report.json",
+      "bytes": 1847,
+      "sha256": "88d29923dc3b444fb342a1a868f5d57a45d093564baea64e9daee20169d9c10c"
+    },
+    {
+      "path": "results/shape/shape_true_and_false.png",
+      "bytes": 138446,
+      "sha256": "ff51d54c73371f9ddc12907ab2800e7a2f2d232729ae143f6440853c9e1b81f1"
+    },
+    {
+      "path": "results/shape/solver_diagnostics.csv",
+      "bytes": 4631,
+      "sha256": "6c5f0657dd746874cc96541339166255de1f9f56174239d37f1a9f4487abb970"
+    },
+    {
+      "path": "results/shape/validation_selection.csv",
+      "bytes": 4492,
+      "sha256": "a5305196f5d8726ce28362c51a7954471e3a9b61090769fc108992cee3c1a5e3"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 2576,
+      "sha256": "5cee4f14cf61cab75e5ebca317641c29ef273efe0efb1cb104adfdd4ddaed609"
+    }
+  ]
+}

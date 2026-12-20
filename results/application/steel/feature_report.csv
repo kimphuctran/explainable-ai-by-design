@@ -1,0 +1,27 @@
+feature,type,unit,training_observed_rows,training_missing_fraction,prediction_rows,prediction_missing_rows,missing_state_unseen_in_training,outside_observed_numeric_range
+X_Minimum,numeric,recorded UCI units; physical unit not specified,1330,0.14304123711340205,389,126,False,24
+X_Maximum,numeric,recorded UCI units; physical unit not specified,1332,0.14175257731958762,389,116,False,7
+Y_Minimum,numeric,recorded UCI units; physical unit not specified,1322,0.1481958762886598,389,120,False,22
+Y_Maximum,numeric,recorded UCI units; physical unit not specified,1319,0.15012886597938144,389,118,False,26
+Pixels_Areas,numeric,recorded UCI units; physical unit not specified,1317,0.15141752577319587,389,103,False,105
+X_Perimeter,numeric,recorded UCI units; physical unit not specified,1294,0.16623711340206185,389,106,False,73
+Y_Perimeter,numeric,recorded UCI units; physical unit not specified,1314,0.15335051546391754,389,104,False,87
+Sum_of_Luminosity,numeric,recorded UCI units; physical unit not specified,1319,0.15012886597938144,389,112,False,83
+Minimum_of_Luminosity,numeric,recorded UCI units; physical unit not specified,1334,0.1404639175257732,389,119,False,2
+Maximum_of_Luminosity,numeric,recorded UCI units; physical unit not specified,1298,0.163659793814433,389,128,False,0
+Length_of_Conveyer,numeric,recorded UCI units; physical unit not specified,1304,0.15979381443298968,389,121,False,0
+Steel_Plate_Thickness,numeric,recorded UCI units; physical unit not specified,1318,0.15077319587628865,389,117,False,62
+Edges_Index,numeric,recorded UCI units; physical unit not specified,1343,0.13466494845360824,389,124,False,16
+Empty_Index,numeric,recorded UCI units; physical unit not specified,1330,0.14304123711340205,389,118,False,1
+Square_Index,numeric,recorded UCI units; physical unit not specified,1341,0.13595360824742267,389,119,False,6
+Outside_X_Index,numeric,recorded UCI units; physical unit not specified,1303,0.16043814432989692,389,127,False,44
+Edges_X_Index,numeric,recorded UCI units; physical unit not specified,1321,0.148840206185567,389,113,False,14
+Edges_Y_Index,numeric,recorded UCI units; physical unit not specified,1307,0.15786082474226804,389,125,False,54
+Outside_Global_Index,numeric,recorded UCI units; physical unit not specified,1311,0.15528350515463918,389,106,False,132
+LogOfAreas,numeric,recorded UCI units; physical unit not specified,1306,0.15850515463917525,389,118,False,0
+Log_X_Index,numeric,recorded UCI units; physical unit not specified,1316,0.15206185567010308,389,116,False,1
+Log_Y_Index,numeric,recorded UCI units; physical unit not specified,1307,0.15786082474226804,389,115,False,0
+Orientation_Index,numeric,recorded UCI units; physical unit not specified,1297,0.1643041237113402,389,124,False,5
+Luminosity_Index,numeric,recorded UCI units; physical unit not specified,1316,0.15206185567010308,389,121,False,0
+SigmoidOfAreas,numeric,recorded UCI units; physical unit not specified,1349,0.13079896907216496,389,111,False,55
+steel_grade,categorical,category,1311,0.15528350515463918,389,118,False,0

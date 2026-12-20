@@ -1,0 +1,45 @@
+{
+  "rows": 24,
+  "training_rows": 92,
+  "maximum_score_reconstruction_residual": 6.661338147750939e-16,
+  "contrast": {
+    "class": "2",
+    "reference": "1"
+  },
+  "contribution_scale": "log score contrast, not probability",
+  "reference": "Value bases centered on observed training values; missingness indicators centered on training fractions.",
+  "missing_value_policy": "Zero observed-value block plus a separate missingness block; no median value is displayed as observed.",
+  "unseen_category_policy": "reject",
+  "missing_states_not_observed_during_training": [],
+  "fit_diagnostics": {
+    "iterations": 51,
+    "stationarity_residual_inf": 1.2962433555238024e-06,
+    "converged": true,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "objective": 0.38790008677302756,
+    "fit_seconds": 0.0309336360078305,
+    "n_training_rows": 92,
+    "basis_columns": 72,
+    "max_training_block_mean": 1.242967081917295e-16,
+    "max_class_gauge_residual": 0.0
+  },
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  }
+}

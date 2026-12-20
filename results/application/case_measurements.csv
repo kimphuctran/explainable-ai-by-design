@@ -1,0 +1,36 @@
+dataset,source_row,feature,unit,original_value,provided_value,generated_missing
+steel,10,X_Minimum,recorded UCI units; physical unit not specified,106.0,,True
+steel,10,X_Maximum,recorded UCI units; physical unit not specified,118.0,180.21818199144073,False
+steel,10,Y_Minimum,recorded UCI units; physical unit not specified,813452.0,1333649.9955042545,False
+steel,10,Y_Maximum,recorded UCI units; physical unit not specified,813500.0,1468874.6098053805,False
+steel,10,Pixels_Areas,recorded UCI units; physical unit not specified,442.0,-115.76016069180423,False
+steel,10,X_Perimeter,recorded UCI units; physical unit not specified,13.0,-50.113087941189235,False
+steel,10,Y_Perimeter,recorded UCI units; physical unit not specified,48.0,130.17257086482454,False
+steel,10,Sum_of_Luminosity,recorded UCI units; physical unit not specified,50393.0,,True
+steel,10,Minimum_of_Luminosity,recorded UCI units; physical unit not specified,76.0,,True
+steel,10,Maximum_of_Luminosity,recorded UCI units; physical unit not specified,143.0,144.3198237097849,False
+steel,10,Length_of_Conveyer,recorded UCI units; physical unit not specified,1687.0,1661.8114646376805,False
+steel,10,Steel_Plate_Thickness,recorded UCI units; physical unit not specified,150.0,156.6789645032701,False
+steel,10,Edges_Index,recorded UCI units; physical unit not specified,0.1257,,True
+steel,10,Empty_Index,recorded UCI units; physical unit not specified,0.2326,,True
+steel,10,Square_Index,recorded UCI units; physical unit not specified,0.25,,True
+steel,10,Outside_X_Index,recorded UCI units; physical unit not specified,0.0071,,True
+steel,10,Edges_X_Index,recorded UCI units; physical unit not specified,0.9231,0.9125884763850733,False
+steel,10,Edges_Y_Index,recorded UCI units; physical unit not specified,1.0,0.9567926382467083,False
+steel,10,Outside_Global_Index,recorded UCI units; physical unit not specified,1.0,,True
+steel,10,LogOfAreas,recorded UCI units; physical unit not specified,2.6454,2.729416375998586,False
+steel,10,Log_X_Index,recorded UCI units; physical unit not specified,1.0792,1.029610351004684,False
+steel,10,Log_Y_Index,recorded UCI units; physical unit not specified,1.6812,,True
+steel,10,Orientation_Index,recorded UCI units; physical unit not specified,0.75,0.7083190429336721,False
+steel,10,Luminosity_Index,recorded UCI units; physical unit not specified,-0.1093,,True
+steel,10,SigmoidOfAreas,recorded UCI units; physical unit not specified,0.8612,0.8790727726336091,False
+steel,10,steel_grade,category,A400,,True
+coimbra,2,Age,year,82,84.50929875631282,False
+coimbra,2,BMI,kg/m^2,23.12467037,22.906454406504732,False
+coimbra,2,Glucose,mg/dL,91,87.68618841195361,False
+coimbra,2,Insulin,microU/mL,4.498,6.4729588588608635,False
+coimbra,2,HOMA,recorded index,1.009651067,,True
+coimbra,2,Leptin,ng/mL,17.9393,17.75635626970575,False
+coimbra,2,Adiponectin,microg/mL,22.43204,21.721944036982098,False
+coimbra,2,Resistin,ng/mL,9.27715,,True
+coimbra,2,MCP.1,pg/dL,554.697,,True

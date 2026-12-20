@@ -1,0 +1,29 @@
+{
+  "function": "x1**2*x2 - 0.8*x1*x2**2",
+  "input": [
+    1,
+    1
+  ],
+  "baseline": [
+    0,
+    0
+  ],
+  "coalition_game": "fixed-baseline replacement",
+  "coalition_values": {
+    "empty": 0.0,
+    "first": 0.0,
+    "second": 0.0,
+    "both": 0.19999999999999996
+  },
+  "baseline_shapley": [
+    0.09999999999999998,
+    0.09999999999999998
+  ],
+  "straight_path_integrated_gradients": [
+    0.4,
+    -0.20000000000000004
+  ],
+  "score_difference": 0.19999999999999996,
+  "both_complete": true,
+  "feature2_signs_disagree": true
+}

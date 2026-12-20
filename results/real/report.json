@@ -1,0 +1,747 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "protocol": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "outer_seed": 20261220,
+    "inner_seed_base": 810,
+    "selection_metric": "mean inner-fold log loss",
+    "class_weights": "none",
+    "probability_clipping": 1e-12,
+    "parallel_threads": 1,
+    "model_grids": {
+      "linear": [
+        {
+          "ridge": 0.0001
+        },
+        {
+          "ridge": 0.001
+        },
+        {
+          "ridge": 0.01
+        }
+      ],
+      "gam": [
+        {
+          "smooth": 0.0
+        },
+        {
+          "smooth": 0.001
+        },
+        {
+          "smooth": 0.01
+        }
+      ],
+      "sparse_gam": [
+        {
+          "smooth": 0.0,
+          "group": 0.0
+        },
+        {
+          "smooth": 0.0,
+          "group": 0.001
+        },
+        {
+          "smooth": 0.0,
+          "group": 0.01
+        },
+        {
+          "smooth": 0.0,
+          "group": 0.03
+        },
+        {
+          "smooth": 0.0,
+          "group": 0.1
+        },
+        {
+          "smooth": 0.001,
+          "group": 0.0
+        },
+        {
+          "smooth": 0.001,
+          "group": 0.001
+        },
+        {
+          "smooth": 0.001,
+          "group": 0.01
+        },
+        {
+          "smooth": 0.001,
+          "group": 0.03
+        },
+        {
+          "smooth": 0.001,
+          "group": 0.1
+        },
+        {
+          "smooth": 0.01,
+          "group": 0.0
+        },
+        {
+          "smooth": 0.01,
+          "group": 0.001
+        },
+        {
+          "smooth": 0.01,
+          "group": 0.01
+        },
+        {
+          "smooth": 0.01,
+          "group": 0.03
+        },
+        {
+          "smooth": 0.01,
+          "group": 0.1
+        }
+      ],
+      "pair_gam": [
+        {
+          "ridge": 0.001,
+          "smooth": 0.001
+        },
+        {
+          "ridge": 0.001,
+          "smooth": 0.01
+        },
+        {
+          "ridge": 0.01,
+          "smooth": 0.01
+        }
+      ],
+      "tree": [
+        {
+          "max_depth": 2,
+          "min_samples_leaf": 5
+        },
+        {
+          "max_depth": 2,
+          "min_samples_leaf": 15
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 5
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 15
+        }
+      ],
+      "forest": [
+        {
+          "max_depth": 6,
+          "min_samples_leaf": 3
+        },
+        {
+          "max_depth": 6,
+          "min_samples_leaf": 10
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 3
+        },
+        {
+          "max_depth": null,
+          "min_samples_leaf": 10
+        }
+      ],
+      "boosted": [
+        {
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 7
+        },
+        {
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 15
+        },
+        {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 7
+        },
+        {
+          "learning_rate": 0.1,
+          "max_leaf_nodes": 15
+        }
+      ]
+    },
+    "quick_pilot": false,
+    "explanation_audit": "Every outer fold; 16 prespecified anchors and five repetitions. Empirical pool is min(128,n_train,max(2*(d+2),floor(n_train/2))), rounded down to an even count.",
+    "query_counts": "Steel 64 fitting/64 evaluation; Coimbra 23 fitting/23 evaluation.",
+    "surrogate_targets": [
+      "native or clipped log score contrast",
+      "bounded probability contrast p_k-p_r"
+    ],
+    "clipping_sensitivity": [
+      0.01,
+      0.0001,
+      1e-06,
+      1e-12
+    ],
+    "refit_sensitivity": {
+      "outer_folds": "all five",
+      "bootstrap_repeats": 50,
+      "families": [
+        "linear",
+        "gam",
+        "sparse_gam"
+      ],
+      "anchors": "up to 30 per fold",
+      "reference": "original outer-training empirical distribution within each fold",
+      "groups": "fixed within fold at absolute correlation >=0.85",
+      "hyperparameters": "fixed at the inner-selected settings"
+    },
+    "inference": "Fold SD and bootstrap dispersion are descriptive, not confidence intervals."
+  },
+  "datasets": [
+    {
+      "name": "steel",
+      "features": [
+        "X_Minimum",
+        "X_Maximum",
+        "Y_Minimum",
+        "Y_Maximum",
+        "Pixels_Areas",
+        "X_Perimeter",
+        "Y_Perimeter",
+        "Sum_of_Luminosity",
+        "Minimum_of_Luminosity",
+        "Maximum_of_Luminosity",
+        "Length_of_Conveyer",
+        "TypeOfSteel_A300",
+        "TypeOfSteel_A400",
+        "Steel_Plate_Thickness",
+        "Edges_Index",
+        "Empty_Index",
+        "Square_Index",
+        "Outside_X_Index",
+        "Edges_X_Index",
+        "Edges_Y_Index",
+        "Outside_Global_Index",
+        "LogOfAreas",
+        "Log_X_Index",
+        "Log_Y_Index",
+        "Orientation_Index",
+        "Luminosity_Index",
+        "SigmoidOfAreas"
+      ],
+      "classes": [
+        "Pastry",
+        "Z_Scratch",
+        "K_Scatch",
+        "Stains",
+        "Dirtiness",
+        "Bumps",
+        "Other_Faults"
+      ],
+      "contrast": [
+        2,
+        6
+      ],
+      "source": "Buscema, Terzi and Tastle (2010), doi:10.24432/C5J88N",
+      "source_sha256": "08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55",
+      "endpoint": "Recorded fault type among seven types; no fault-free class.",
+      "interaction_pairs": [
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "interaction_names": [
+        [
+          "Pixels_Areas",
+          "Steel_Plate_Thickness"
+        ],
+        [
+          "X_Perimeter",
+          "Y_Perimeter"
+        ],
+        [
+          "Minimum_of_Luminosity",
+          "Maximum_of_Luminosity"
+        ]
+      ],
+      "rows": 1941,
+      "class_counts": [
+        158,
+        190,
+        391,
+        72,
+        55,
+        402,
+        673
+      ]
+    },
+    {
+      "name": "coimbra",
+      "features": [
+        "Age",
+        "BMI",
+        "Glucose",
+        "Insulin",
+        "HOMA",
+        "Leptin",
+        "Adiponectin",
+        "Resistin",
+        "MCP.1"
+      ],
+      "classes": [
+        "healthy_control",
+        "patient"
+      ],
+      "contrast": [
+        1,
+        0
+      ],
+      "source": "Patricio et al. (2018), doi:10.24432/C52P59",
+      "source_sha256": "68c56c7e7a38dfff1046a8b35e5b3afc17229eff7fb9d8dca7053442b1c37e7e",
+      "endpoint": "Released case-control status: breast-cancer patient versus healthy control; not prospective risk.",
+      "original_target_coding": "Classification1=healthy control,2=patient; analysisY1=patient,Y0=healthy control",
+      "homa_check": {
+        "rows": 116,
+        "formula_checked": "Glucose*Insulin/405",
+        "max_absolute_error_over_405": 0.025075413950617284,
+        "over_405_rows_agreeing_at_recorded_precision": 2,
+        "observed_alternative": "Glucose*Insulin*0.0555/22.5 = 0.999*Glucose*Insulin/405",
+        "max_absolute_error_scaled_product": 0.0044568,
+        "scaled_product_rows_agreeing_at_recorded_precision": 116,
+        "rounding_rule": "At most half one unit in the last decimal place present in each original CSV HOMA cell.",
+        "scope": "Observed arithmetic dependence in the released file; no causal or clinical identity is assumed."
+      },
+      "interaction_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "interaction_names": [
+        [
+          "Age",
+          "BMI"
+        ],
+        [
+          "Glucose",
+          "Insulin"
+        ],
+        [
+          "Leptin",
+          "Resistin"
+        ]
+      ],
+      "rows": 116,
+      "class_counts": [
+        52,
+        64
+      ]
+    }
+  ],
+  "elapsed_seconds": 878.8754668170004,
+  "solver_fits": 1150,
+  "nonconverged_fits": 0,
+  "bootstrap_fits": 1500,
+  "nonconverged_bootstrap_fits": 0,
+  "largest_reported_stationarity_residual": 1.9953799714165156e-06,
+  "largest_bootstrap_stationarity_residual": 1.9998399384045062e-06,
+  "maximum_reconstruction_error": 1.509903313490213e-14,
+  "zero_true_class_probabilities": 12,
+  "refit_sensitivity": [
+    {
+      "dataset": "steel",
+      "outer_fold": 0,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.8147882224790852,
+      "grouped_term_rms": 1.4338239385414646,
+      "intercept_sd": 0.5496096173089916,
+      "max_reconstruction_error": 7.105427357601002e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 0,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.0737654184246321,
+      "grouped_term_rms": 1.177517369297751,
+      "intercept_sd": 0.7013191756641036,
+      "max_reconstruction_error": 8.881784197001252e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 0,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.0737654184246321,
+      "grouped_term_rms": 1.177517369297751,
+      "intercept_sd": 0.7013191756641036,
+      "max_reconstruction_error": 8.881784197001252e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 1,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.9511730084939685,
+      "grouped_term_rms": 1.6220225179780567,
+      "intercept_sd": 0.4561666999715075,
+      "max_reconstruction_error": 7.105427357601002e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 1,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 0.9988853235384026,
+      "grouped_term_rms": 1.0903398412231788,
+      "intercept_sd": 0.677237862321235,
+      "max_reconstruction_error": 8.881784197001252e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 1,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 0.7792038879272766,
+      "grouped_term_rms": 0.756636313295058,
+      "intercept_sd": 0.2971261388866454,
+      "max_reconstruction_error": 1.0658141036401503e-14
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 2,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.5119956690389265,
+      "grouped_term_rms": 1.409929660628411,
+      "intercept_sd": 0.5023296629840444,
+      "max_reconstruction_error": 6.217248937900877e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 2,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.0181930364344842,
+      "grouped_term_rms": 1.0849807917946623,
+      "intercept_sd": 0.7165925420083927,
+      "max_reconstruction_error": 7.993605777301127e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 2,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.0181930364344842,
+      "grouped_term_rms": 1.0849807917946623,
+      "intercept_sd": 0.7165925420083927,
+      "max_reconstruction_error": 7.993605777301127e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 3,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.879872218612941,
+      "grouped_term_rms": 1.6155563804898299,
+      "intercept_sd": 0.501271631397144,
+      "max_reconstruction_error": 7.105427357601002e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 3,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.0236329566265918,
+      "grouped_term_rms": 1.1104568536686568,
+      "intercept_sd": 0.6793424025143725,
+      "max_reconstruction_error": 1.021405182655144e-14
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 3,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.0236329566265918,
+      "grouped_term_rms": 1.1104568536686568,
+      "intercept_sd": 0.6793424025143725,
+      "max_reconstruction_error": 1.021405182655144e-14
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 4,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 1.7254572773663648,
+      "grouped_term_rms": 1.5646460850150266,
+      "intercept_sd": 0.4805996480234273,
+      "max_reconstruction_error": 8.881784197001252e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 4,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 0.8385686891953088,
+      "grouped_term_rms": 0.8010989962965416,
+      "intercept_sd": 0.18662811183173822,
+      "max_reconstruction_error": 9.769962616701378e-15
+    },
+    {
+      "dataset": "steel",
+      "outer_fold": 4,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 30,
+      "feature_groups": 15,
+      "individual_term_rms": 0.8385686891953088,
+      "grouped_term_rms": 0.8010989962965416,
+      "intercept_sd": 0.18662811183173822,
+      "max_reconstruction_error": 9.769962616701378e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 0,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 24,
+      "feature_groups": 8,
+      "individual_term_rms": 1.7568476715790726,
+      "grouped_term_rms": 1.7796622570020588,
+      "intercept_sd": 0.301726305696556,
+      "max_reconstruction_error": 1.0658141036401503e-14
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 0,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 24,
+      "feature_groups": 8,
+      "individual_term_rms": 1.4914103827186955,
+      "grouped_term_rms": 1.3816084301038183,
+      "intercept_sd": 0.21700637455270325,
+      "max_reconstruction_error": 3.552713678800501e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 0,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 24,
+      "feature_groups": 8,
+      "individual_term_rms": 1.217544507332078,
+      "grouped_term_rms": 1.2491066237255226,
+      "intercept_sd": 0.19990202156224643,
+      "max_reconstruction_error": 2.220446049250313e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 1,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 0.9604175054296495,
+      "grouped_term_rms": 0.9898765540111203,
+      "intercept_sd": 0.3620237200327595,
+      "max_reconstruction_error": 1.7763568394002505e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 1,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 1.4330549695150725,
+      "grouped_term_rms": 1.2420169297663064,
+      "intercept_sd": 0.31087344019736485,
+      "max_reconstruction_error": 1.7763568394002505e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 1,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 0.5180678088951729,
+      "grouped_term_rms": 0.5175769556140448,
+      "intercept_sd": 0.11101457572985067,
+      "max_reconstruction_error": 8.881784197001252e-16
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 2,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 0.9259149275285234,
+      "grouped_term_rms": 0.9538582238381831,
+      "intercept_sd": 0.24748439661688335,
+      "max_reconstruction_error": 1.7763568394002505e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 2,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 1.448086309079041,
+      "grouped_term_rms": 1.3791416607136318,
+      "intercept_sd": 0.23380405788911274,
+      "max_reconstruction_error": 2.6645352591003757e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 2,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 0.9204497042659696,
+      "grouped_term_rms": 0.9653941941046789,
+      "intercept_sd": 0.15460236513924702,
+      "max_reconstruction_error": 1.7763568394002505e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 3,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 1.7416953552696635,
+      "grouped_term_rms": 1.7459293604162394,
+      "intercept_sd": 0.21802988694540795,
+      "max_reconstruction_error": 7.105427357601002e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 3,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 1.4973634003721725,
+      "grouped_term_rms": 1.3982792175122407,
+      "intercept_sd": 0.19576611741513505,
+      "max_reconstruction_error": 3.552713678800501e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 3,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 0.5298237180851046,
+      "grouped_term_rms": 0.5307548649383664,
+      "intercept_sd": 0.07643996700042194,
+      "max_reconstruction_error": 8.881784197001252e-16
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 4,
+      "model": "linear",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 1.2779556654385218,
+      "grouped_term_rms": 1.2985705929863505,
+      "intercept_sd": 0.46025210047191706,
+      "max_reconstruction_error": 1.7763568394002505e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 4,
+      "model": "gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 1.5513376883586594,
+      "grouped_term_rms": 1.4906739290516178,
+      "intercept_sd": 0.3400234774838301,
+      "max_reconstruction_error": 3.552713678800501e-15
+    },
+    {
+      "dataset": "coimbra",
+      "outer_fold": 4,
+      "model": "sparse_gam",
+      "bootstrap_refits": 50,
+      "anchors": 23,
+      "feature_groups": 8,
+      "individual_term_rms": 0.947155183236356,
+      "grouped_term_rms": 0.9617930659187938,
+      "intercept_sd": 0.21805504776666318,
+      "max_reconstruction_error": 2.220446049250313e-15
+    }
+  ],
+  "checks": {
+    "outer_test_disjoint_from_inner_and_outer_training": true,
+    "training_only_scaler_means_verified": true,
+    "sentinel_transform_did_not_refit": true,
+    "native_score_reconstruction_under_1e-9": true
+  }
+}

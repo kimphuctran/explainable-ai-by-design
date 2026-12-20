@@ -1,0 +1,14 @@
+column,candidate_formula,checked_rows,uncheckable_rows,maximum_absolute_error,root_mean_squared_error,rows_matching_recorded_precision,rounding_rule
+LogOfAreas,log10(Pixels_Areas),1941,0,5.499859321256295e-05,2.883775619961757e-05,1822,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Log_X_Index,log10(X_Perimeter),1941,0,1.8429747291778984,0.3436889326155121,229,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Log_Y_Index,log10(Y_Perimeter),1941,0,1.3152916894982538,0.1989318708473538,787,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Log_X_Index,log10(X_Maximum-X_Minimum),1941,0,5.360095282891386e-05,2.9487372263267223e-05,1830,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Log_Y_Index,log10(Y_Maximum-Y_Minimum),1941,0,5.386105575411193e-05,2.953010314521593e-05,1801,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Outside_X_Index,(X_Maximum-X_Minimum)/Length_of_Conveyer,1941,0,5.478645066273914e-05,2.899870891218004e-05,1871,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Edges_X_Index,(X_Maximum-X_Minimum)/X_Perimeter,1941,0,5.486725663716996e-05,2.6348366975831233e-05,1876,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Edges_Y_Index,(Y_Maximum-Y_Minimum)/Y_Perimeter,1941,0,5.480607082630762e-05,2.168708398328052e-05,1896,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Square_Index,"min(dx,dy)/max(dx,dy)",1941,0,5.496183206110672e-05,2.7222155649648977e-05,1869,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Orientation_Index,"(dy-dx)/max(dx,dy)",1941,0,5.4929577464779555e-05,2.718978433848805e-05,1872,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Empty_Index,1-Pixels_Areas/(dx*dy),1941,0,5.495544644484873e-05,2.8797375733285775e-05,1877,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+Outside_Global_Index,(sign(dy-dx)+1)/2,1941,0,0.0,0.0,1941,"half of the last recorded decimal unit, plus 1e-12 numerical tolerance"
+TypeOfSteel_A300 + TypeOfSteel_A400,"1, with each entry in {0,1}",1941,0,0.0,0.0,1941,exact binary arithmetic

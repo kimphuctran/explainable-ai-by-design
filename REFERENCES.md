@@ -1,0 +1,15 @@
+# Research references
+
+These primary studies motivate distinct application questions. They should not be read as evidence that the present tabular benchmark reproduces their experiments or establishes clinical benefit.
+
+| Study | Explanatory object and relevance |
+|---|---|
+| Raza, A., Tran, K. P., Koehl, L., and Li, S. (2022). Designing ECG monitoring healthcare system with federated transfer learning and explainable AI. *Knowledge-Based Systems*, 236, 107763. [DOI](https://doi.org/10.1016/j.knosys.2021.107763) · [Institutional record](https://kar.kent.ac.uk/92005/) | A time-series adaptation of Grad-CAM localizes class-related ECG regions. The localization is a post-hoc construction. |
+| Do, T. H., Nguyen, X. H., Nguyen, V. H., Nguyen, H. D., Truong, T. H., and Tran, K. P. (2022). Explainable Anomaly Detection for Industrial Control System Cybersecurity. *IFAC-PapersOnLine*, 55(10), 1183–1188. [DOI](https://doi.org/10.1016/j.ifacol.2022.09.550) · [Author preprint](https://arxiv.org/abs/2205.01930) | Gradient SHAP is applied through a modified autoencoder output. The explained quantity must be distinguished from the downstream one-class decision. |
+| Raza, A., Tran, K. P., Koehl, L., and Li, S. (2023). AnoFed: Adaptive anomaly detection for digital health using transformer-based federated learning and support vector data description. *Engineering Applications of Artificial Intelligence*, 121, 106051. [DOI](https://doi.org/10.1016/j.engappai.2023.106051) | The explanation module identifies ECG subsegments with large reconstruction loss. Residual localization and explanation of a final detector score are distinct tasks. |
+| Nguyen, T. T. V., Heuchenne, C., Tran, K. D., Tartare, G., and Tran, K. P. (2026). Explainable Transformer-Based Approach for ECG Anomaly Detection. *Responsible Artificial Intelligence and Data Science*, LNICST 673, 85–108. [DOI](https://doi.org/10.1007/978-3-032-14055-5_7) | SHAP operates on windowed reconstruction-error features. The window and the detector target matter to interpretation. |
+| Nguyen, L. H., Nguyen, Q.-T., Tran, K. D., Nguyen, H. D., Thomassey, S., Zeng, X., and Tran, K. P. (2026). Deep CNN for Remaining Useful Life Prediction: An XAI Approach Using SHAP for Model Interpretation. *Responsible Artificial Intelligence and Data Science*, LNICST 673, 165–175. [DOI](https://doi.org/10.1007/978-3-032-14055-5_12) | The publisher record describes deep convolutional remaining-life prediction, SHAP interpretation, and C-MAPSS evaluation. It motivates a maintenance question; its experimental protocol is not replicated here. |
+
+The software develops a complementary design question: which measured quantities, constraints, or representations should form the prediction itself? Exact native score accounting still requires separate statistical and semantic evaluation.
+
+Dataset references and licenses are supplied in the `ATTRIBUTION.txt` files under `code/data/`. The detailed numerical protocol and methodological references are in `code/README.md` and the individual notebooks.

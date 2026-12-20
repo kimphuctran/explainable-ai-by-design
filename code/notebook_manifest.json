@@ -1,0 +1,87 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "notebooks": [
+    {
+      "notebook": "01_Real_Data_Comparison.ipynb",
+      "study": "real",
+      "execution": {
+        "executed": true,
+        "code_cells": 5,
+        "elapsed_seconds": 1.4105377109954134,
+        "executor": "Python exec with actual stdout and rich-display capture"
+      },
+      "numerical_max_difference_from_previous_script_run": 0.0,
+      "sha256": "11082fdf068613ad3c929b1d54dd21ae8ee68e004f2b669c09a0444075496aec",
+      "script_sha256": "963fa3e21724ef348a7ba16a932186441d99af241362df4acc7ad39a84760999",
+      "shared_models_sha256": "4e693dbb5276a47fb6fb82b39197e779a39a188d10fc699c4dd25b48c58511d4"
+    },
+    {
+      "notebook": "02_Shape_Constraints.ipynb",
+      "study": "shape",
+      "execution": {
+        "executed": true,
+        "code_cells": 5,
+        "elapsed_seconds": 1.6038681250065565,
+        "executor": "Python exec with actual stdout and rich-display capture"
+      },
+      "numerical_max_difference_from_previous_script_run": 0.0,
+      "sha256": "898122df37ef27780e1a11935b36ef6361f5b9325a7f5eeaf765642ba8199a46",
+      "script_sha256": "4ce28ed019e0fe22b96177f809bf3abd81df09c543f5ce60fe7019b743dc6fa8",
+      "shared_models_sha256": "4e693dbb5276a47fb6fb82b39197e779a39a188d10fc699c4dd25b48c58511d4"
+    },
+    {
+      "notebook": "03_Manifold_Design.ipynb",
+      "study": "geometry",
+      "execution": {
+        "executed": true,
+        "code_cells": 4,
+        "elapsed_seconds": 14.229043550993083,
+        "executor": "Python exec with actual stdout and rich-display capture"
+      },
+      "numerical_max_difference_from_previous_script_run": 0.0,
+      "sha256": "d1e84025f4c9e9ac4ff2ad110f91313fe72a68df591ce3b05535a7f6c75702aa",
+      "script_sha256": "1637cc05de676331c4c71469b468bc371931e10d48b48ede371d90a7981f4053",
+      "shared_models_sha256": "4e693dbb5276a47fb6fb82b39197e779a39a188d10fc699c4dd25b48c58511d4"
+    },
+    {
+      "notebook": "04_Transfer_Workflow.ipynb",
+      "study": "application",
+      "execution": {
+        "executed": true,
+        "code_cells": 9,
+        "elapsed_seconds": 3.006535303007695,
+        "executor": "Python exec with actual stdout and rich-display capture"
+      },
+      "sha256": "a801dbd9b18ed7f7205cc9a7af7157dfbba340352ae1d103e6248bc589844f3f",
+      "source_sha256": {
+        "csv_workflow.py": "7db997748b0e2cbeb56cd1cbe0e0d805451947ed05ee4f8a3db4a71cbe49787a",
+        "domain.schema.json": "c2bade2a0b2ad8ca497eee84ca1a142903286ca70ff7c3afa21edc07ebff32fd",
+        "design_models.py": "4e693dbb5276a47fb6fb82b39197e779a39a188d10fc699c4dd25b48c58511d4",
+        "execute_notebooks.py": "7a89a6754cee3926376b35c255535e2353cdffbc69fa0ae4348a39f319adb021",
+        "examples/steel.csv": "27cfdfac27da75df3422e9728b12aa57084e6da7e3607fe936189ba4433210ee",
+        "examples/coimbra.csv": "46be9994037bcb16cf569b8ba122d9550e1d0f330305a882881893d3add9a6b9",
+        "examples/steel.schema.json": "95527040dcb319d9956288e4a5ebbefae7a811c70a93e9870b44ebcd2dab0e0d",
+        "examples/coimbra.schema.json": "68cbf9f38b420846970b703ba7e1d2c707c4c7a607a0c0680e756023ea8d67ea"
+      },
+      "mode": "two fresh CSV fits and saved application-study audit"
+    }
+  ]
+}

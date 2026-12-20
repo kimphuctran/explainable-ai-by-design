@@ -1,0 +1,17 @@
+Steel Plates Faults dataset
+
+Buscema, M., Terzi, S., and Tastle, W. (2010). Steel Plates Faults [Dataset].
+UCI Machine Learning Repository. https://doi.org/10.24432/C5J88N
+Official page: https://archive.ics.uci.edu/dataset/198/steel+plates+faults
+License stated by UCI: Creative Commons Attribution 4.0 International.
+License text: https://creativecommons.org/licenses/by/4.0/
+
+Files Faults.NNA and Faults27x7_var are redistributed without modification
+for reproducible educational analysis. The original label "K_Scatch" is
+preserved. No endorsement by the dataset creators or UCI is implied.
+
+Downloaded 31 October 2026 from the official UCI dataset download.
+Faults.NNA SHA256:
+08994f5b0185a8e6cc22afe9910fd36834990fb1ca30852ed79012a832fbff55
+Faults27x7_var SHA256:
+887dbfa140b48877b706865ef277550dc0203699243c600e24bfe8b090a9a953

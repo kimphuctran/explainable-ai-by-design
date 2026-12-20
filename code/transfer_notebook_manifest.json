@@ -1,0 +1,102 @@
+{
+  "notebook": "04_Transfer_Workflow.ipynb",
+  "study": "transfer_workflow",
+  "execution": {
+    "executed": true,
+    "code_cells": 9,
+    "elapsed_seconds": 3.006535303007695,
+    "executor": "Python exec with actual stdout and rich-display capture"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "sha256": "a801dbd9b18ed7f7205cc9a7af7157dfbba340352ae1d103e6248bc589844f3f",
+  "source_sha256": {
+    "csv_workflow.py": "7db997748b0e2cbeb56cd1cbe0e0d805451947ed05ee4f8a3db4a71cbe49787a",
+    "domain.schema.json": "c2bade2a0b2ad8ca497eee84ca1a142903286ca70ff7c3afa21edc07ebff32fd",
+    "design_models.py": "4e693dbb5276a47fb6fb82b39197e779a39a188d10fc699c4dd25b48c58511d4",
+    "execute_notebooks.py": "7a89a6754cee3926376b35c255535e2353cdffbc69fa0ae4348a39f319adb021",
+    "examples/steel.csv": "27cfdfac27da75df3422e9728b12aa57084e6da7e3607fe936189ba4433210ee",
+    "examples/coimbra.csv": "46be9994037bcb16cf569b8ba122d9550e1d0f330305a882881893d3add9a6b9",
+    "examples/steel.schema.json": "95527040dcb319d9956288e4a5ebbefae7a811c70a93e9870b44ebcd2dab0e0d",
+    "examples/coimbra.schema.json": "68cbf9f38b420846970b703ba7e1d2c707c4c7a607a0c0680e756023ea8d67ea"
+  },
+  "loaded_application_sha256": {
+    "report.json": "04db22fb55e76b7b6dfff27bb7092b0e17d3432d690c7f4d0976d36f6965aed5",
+    "model_summary.csv": "b6e7a71b20d8385c629203e50c7e049a629bfaec7dafee6ce6f1b40e0c4007ed",
+    "case_summary.csv": "320d8039e7806ad78c7395ba0508aea96e8bdc741e6fdf58ef29911bcd8419f3",
+    "application_corruption.png": "c154b30d100ef98ff7356df69a89bd119e655405e014138d638edf4f1289b385",
+    "application_accounting.png": "11b005147596d7248533baa507c2718c5f594795cbd5c827c2fe584b85d76a81",
+    "coimbra/model.json": "52448265ebd0906379507d1e9b38cb264d98953c4bbb79dd09bae5bc6a7bac4f",
+    "coimbra/corrupted_test.csv": "dbbc3040f270bb96421dd7dab40fe4ffe8c5c1e45fd554e41210618a4208743f"
+  },
+  "computational_checks": {
+    "demonstration_fits": 2,
+    "maximum_internal_score_residual": 3.552713678800501e-15,
+    "maximum_exported_contrast_residual": 2.886579864025407e-15,
+    "maximum_JSON_reload_difference": 0.0,
+    "maximum_CSV_roundtrip_difference": 0.0,
+    "missingness_normalization_difference": 0.0,
+    "unknown_category_rejected": true,
+    "partition_checks": [
+      {
+        "strategy": "group",
+        "training_rows": 36,
+        "test_rows": 12,
+        "excluded_rows": 0,
+        "shared_entities": 0,
+        "all_test_times_later": false
+      },
+      {
+        "strategy": "time",
+        "training_rows": 36,
+        "test_rows": 10,
+        "excluded_rows": 2,
+        "shared_entities": 10,
+        "all_test_times_later": true
+      }
+    ],
+    "application_study_rerun": false
+  },
+  "fit_results": [
+    {
+      "dataset": "steel",
+      "training_rows": 1552,
+      "test_rows": 389,
+      "test_log_loss": 0.7795923503294371,
+      "balanced_accuracy": 0.6892546925598305,
+      "internal_residual": 3.552713678800501e-15,
+      "exported_contrast_residual": 2.886579864025407e-15,
+      "JSON_reload_difference": 0.0,
+      "CSV_roundtrip_difference": 0.0
+    },
+    {
+      "dataset": "coimbra",
+      "training_rows": 92,
+      "test_rows": 24,
+      "test_log_loss": 0.5097581002306716,
+      "balanced_accuracy": 0.7937062937062938,
+      "internal_residual": 4.440892098500626e-16,
+      "exported_contrast_residual": 8.881784197001252e-16,
+      "JSON_reload_difference": 0.0,
+      "CSV_roundtrip_difference": 0.0
+    }
+  ],
+  "embedded_png_outputs": 2
+}

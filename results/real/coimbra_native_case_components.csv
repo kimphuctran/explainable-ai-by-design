@@ -1,0 +1,40 @@
+dataset,row,model,feature,raw_values,component_order,contribution
+coimbra,2,linear,Age,"{""Age"": 82.0}",1,-0.4721132442841404
+coimbra,2,linear,BMI,"{""BMI"": 23.12467037}",1,0.46710421004750285
+coimbra,2,linear,Glucose,"{""Glucose"": 91.0}",1,-0.4617198190413515
+coimbra,2,linear,Insulin,"{""Insulin"": 4.498}",1,-0.18150002345020247
+coimbra,2,linear,HOMA,"{""HOMA"": 1.009651067}",1,-0.049334434061431474
+coimbra,2,linear,Leptin,"{""Leptin"": 17.9393}",1,0.18609899127877638
+coimbra,2,linear,Adiponectin,"{""Adiponectin"": 22.43204}",1,0.009731669644905983
+coimbra,2,linear,Resistin,"{""Resistin"": 9.27715}",1,-0.3696197011734288
+coimbra,2,linear,MCP.1,"{""MCP.1"": 554.697}",1,0.0060660119563370266
+coimbra,2,gam,Age,"{""Age"": 82.0}",1,-1.5799876863826012
+coimbra,2,gam,BMI,"{""BMI"": 23.12467037}",1,0.9719055241079291
+coimbra,2,gam,Glucose,"{""Glucose"": 91.0}",1,-0.2838704567208153
+coimbra,2,gam,Insulin,"{""Insulin"": 4.498}",1,0.3280550156586045
+coimbra,2,gam,HOMA,"{""HOMA"": 1.009651067}",1,-0.4866704183120864
+coimbra,2,gam,Leptin,"{""Leptin"": 17.9393}",1,0.5401772029751694
+coimbra,2,gam,Adiponectin,"{""Adiponectin"": 22.43204}",1,0.6407103375926165
+coimbra,2,gam,Resistin,"{""Resistin"": 9.27715}",1,-0.48603305525457785
+coimbra,2,gam,MCP.1,"{""MCP.1"": 554.697}",1,0.2658334172496894
+coimbra,2,sparse_gam,Age,"{""Age"": 82.0}",1,-1.8462117527885142
+coimbra,2,sparse_gam,BMI,"{""BMI"": 23.12467037}",1,0.8261099337790445
+coimbra,2,sparse_gam,Glucose,"{""Glucose"": 91.0}",1,-0.34632929726602524
+coimbra,2,sparse_gam,Insulin,"{""Insulin"": 4.498}",1,-0.014112040255587745
+coimbra,2,sparse_gam,HOMA,"{""HOMA"": 1.009651067}",1,-0.07241488363257269
+coimbra,2,sparse_gam,Leptin,"{""Leptin"": 17.9393}",1,0.6349749894199497
+coimbra,2,sparse_gam,Adiponectin,"{""Adiponectin"": 22.43204}",1,0.9300717152753833
+coimbra,2,sparse_gam,Resistin,"{""Resistin"": 9.27715}",1,-1.0483219256732919
+coimbra,2,sparse_gam,MCP.1,"{""MCP.1"": 554.697}",1,0.21397276520186684
+coimbra,2,pair_gam,Age,"{""Age"": 82.0}",1,-1.657415725386202
+coimbra,2,pair_gam,BMI,"{""BMI"": 23.12467037}",1,0.7399352128221794
+coimbra,2,pair_gam,Glucose,"{""Glucose"": 91.0}",1,-0.247117200277259
+coimbra,2,pair_gam,Insulin,"{""Insulin"": 4.498}",1,0.07092164368704158
+coimbra,2,pair_gam,HOMA,"{""HOMA"": 1.009651067}",1,-0.3730590632353456
+coimbra,2,pair_gam,Leptin,"{""Leptin"": 17.9393}",1,0.5720408941880505
+coimbra,2,pair_gam,Adiponectin,"{""Adiponectin"": 22.43204}",1,0.9508741053543736
+coimbra,2,pair_gam,Resistin,"{""Resistin"": 9.27715}",1,-0.991803924170891
+coimbra,2,pair_gam,MCP.1,"{""MCP.1"": 554.697}",1,0.19899864759762467
+coimbra,2,pair_gam,Age × BMI,"{""Age"": 82.0, ""BMI"": 23.12467037}",2,-0.3024343211828624
+coimbra,2,pair_gam,Glucose × Insulin,"{""Glucose"": 91.0, ""Insulin"": 4.498}",2,0.12052859830369353
+coimbra,2,pair_gam,Leptin × Resistin,"{""Leptin"": 17.9393, ""Resistin"": 9.27715}",2,-0.03830254169278649

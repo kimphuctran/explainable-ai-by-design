@@ -1,0 +1,81 @@
+repetition,model,parameters,validation_log_loss
+0,linear,{'ridge': 0.0001},0.5873688555305836
+0,linear,{'ridge': 0.001},0.5873270036102579
+0,linear,{'ridge': 0.01},0.5870499968248065
+0,gam,{'smooth': 0.0},0.5864664217354215
+0,gam,{'smooth': 0.001},0.5859040430112726
+0,gam,{'smooth': 0.01},0.5859038874804043
+0,forest,"{'max_depth': 6, 'min_samples_leaf': 3}",0.586765807635636
+0,forest,"{'max_depth': 6, 'min_samples_leaf': 10}",0.5878159190696216
+0,forest,"{'max_depth': None, 'min_samples_leaf': 3}",0.6355598522141939
+0,forest,"{'max_depth': None, 'min_samples_leaf': 10}",0.5989380260379283
+0,oracle_chart,{'ridge': 0.0001},0.573046183253631
+0,oracle_chart,{'ridge': 0.001},0.5730241045166926
+0,oracle_chart,{'ridge': 0.01},0.572965900062698
+0,pca_chart,{'ridge': 0.0001},0.573049541408141
+0,pca_chart,{'ridge': 0.001},0.5730196397977687
+0,pca_chart,{'ridge': 0.01},0.5728678797873711
+1,linear,{'ridge': 0.0001},0.5471354330251529
+1,linear,{'ridge': 0.001},0.5471862877431303
+1,linear,{'ridge': 0.01},0.5477814589824267
+1,gam,{'smooth': 0.0},0.5481890277583578
+1,gam,{'smooth': 0.001},0.5451205643403688
+1,gam,{'smooth': 0.01},0.5449329832280714
+1,forest,"{'max_depth': 6, 'min_samples_leaf': 3}",0.5542160478191919
+1,forest,"{'max_depth': 6, 'min_samples_leaf': 10}",0.5531740920662744
+1,forest,"{'max_depth': None, 'min_samples_leaf': 3}",0.572663383000074
+1,forest,"{'max_depth': None, 'min_samples_leaf': 10}",0.5529910178644647
+1,oracle_chart,{'ridge': 0.0001},0.5398998274924992
+1,oracle_chart,{'ridge': 0.001},0.5399581769216738
+1,oracle_chart,{'ridge': 0.01},0.5406229524187175
+1,pca_chart,{'ridge': 0.0001},0.5399712183728242
+1,pca_chart,{'ridge': 0.001},0.5400349010968116
+1,pca_chart,{'ridge': 0.01},0.5407494779790178
+2,linear,{'ridge': 0.0001},0.5854976368968936
+2,linear,{'ridge': 0.001},0.5853959126284748
+2,linear,{'ridge': 0.01},0.5845764555062201
+2,gam,{'smooth': 0.0},0.582386853076297
+2,gam,{'smooth': 0.001},0.5828659014826396
+2,gam,{'smooth': 0.01},0.5836241663306739
+2,forest,"{'max_depth': 6, 'min_samples_leaf': 3}",0.5943480162766659
+2,forest,"{'max_depth': 6, 'min_samples_leaf': 10}",0.5918886711084016
+2,forest,"{'max_depth': None, 'min_samples_leaf': 3}",0.6369088111993182
+2,forest,"{'max_depth': None, 'min_samples_leaf': 10}",0.603853017713603
+2,oracle_chart,{'ridge': 0.0001},0.594319373081713
+2,oracle_chart,{'ridge': 0.001},0.5941288295301222
+2,oracle_chart,{'ridge': 0.01},0.5925485138984036
+2,pca_chart,{'ridge': 0.0001},0.5943323892329289
+2,pca_chart,{'ridge': 0.001},0.5941647870529576
+2,pca_chart,{'ridge': 0.01},0.5927553713781157
+3,linear,{'ridge': 0.0001},0.6112867996250728
+3,linear,{'ridge': 0.001},0.6111486309754832
+3,linear,{'ridge': 0.01},0.6099361835815508
+3,gam,{'smooth': 0.0},0.6067520316496225
+3,gam,{'smooth': 0.001},0.6038507285156058
+3,gam,{'smooth': 0.01},0.6058381358590716
+3,forest,"{'max_depth': 6, 'min_samples_leaf': 3}",0.5992586646447912
+3,forest,"{'max_depth': 6, 'min_samples_leaf': 10}",0.5950236418576701
+3,forest,"{'max_depth': None, 'min_samples_leaf': 3}",0.6205541352990462
+3,forest,"{'max_depth': None, 'min_samples_leaf': 10}",0.5962595591113431
+3,oracle_chart,{'ridge': 0.0001},0.5926874345093815
+3,oracle_chart,{'ridge': 0.001},0.5926032351304498
+3,oracle_chart,{'ridge': 0.01},0.5919022875835331
+3,pca_chart,{'ridge': 0.0001},0.5926251050012682
+3,pca_chart,{'ridge': 0.001},0.5925315766719492
+3,pca_chart,{'ridge': 0.01},0.591738854978054
+4,linear,{'ridge': 0.0001},0.5977911646639135
+4,linear,{'ridge': 0.001},0.5977105121353965
+4,linear,{'ridge': 0.01},0.5970451757801306
+4,gam,{'smooth': 0.0},0.6047902559534986
+4,gam,{'smooth': 0.001},0.6019886314821369
+4,gam,{'smooth': 0.01},0.5972903150757256
+4,forest,"{'max_depth': 6, 'min_samples_leaf': 3}",0.5890144276539128
+4,forest,"{'max_depth': 6, 'min_samples_leaf': 10}",0.590891124414527
+4,forest,"{'max_depth': None, 'min_samples_leaf': 3}",0.6235066564306492
+4,forest,"{'max_depth': None, 'min_samples_leaf': 10}",0.5950923434343598
+4,oracle_chart,{'ridge': 0.0001},0.5882613240247232
+4,oracle_chart,{'ridge': 0.001},0.5881065180243138
+4,oracle_chart,{'ridge': 0.01},0.5868517928713444
+4,pca_chart,{'ridge': 0.0001},0.588250768881778
+4,pca_chart,{'ridge': 0.001},0.5880984235482722
+4,pca_chart,{'ridge': 0.01},0.586852248361889

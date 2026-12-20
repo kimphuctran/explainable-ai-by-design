@@ -1,0 +1,104 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "protocol": {
+    "seeds": [
+      6000,
+      6001,
+      6002,
+      6003,
+      6004
+    ],
+    "training_rows": 1000,
+    "validation_rows": 400,
+    "test_rows": 4000,
+    "refit_rows_after_selection": 1400,
+    "independent_replicates": 5,
+    "sampling": "Uniform[-1,1]^2 mapped to the full smooth paraboloid.",
+    "truth": "q=.2+1.6u1-1.2u2+u1u2-.5u1^2+.25u2^2;Y~Bernoulli(sigmoid(q)).",
+    "primary_directional_step": 0.001,
+    "directional_probe_region": "[-.8,.8]^2",
+    "chart_scope": "Oracle geometry is supplied; PCA is a finite-sample proxy on this symmetric graph.",
+    "forest_scope": "Finite-step quotients are reported; the forest is not differentiable at split boundaries."
+  },
+  "elapsed_seconds": 14.194029188991408,
+  "mechanism_checks": {
+    "max_projection_coordinate_error_on_normal_tube": 2.220446049250313e-16,
+    "max_projection_stationarity_residual": 4.787836793695988e-16,
+    "max_metric_transport_error": 4.065599728786519e-15,
+    "max_naive_coordinate_transport_error": 304.276463762809,
+    "metric_condition_median": 1.4238222222222228,
+    "rescaled_metric_condition_median": 102.47854790323606,
+    "worked_point": {
+      "u": [
+        0.5,
+        -0.5
+      ],
+      "score": 1.2875,
+      "coordinate_gradient": [
+        0.6000000000000001,
+        -0.95
+      ],
+      "tangent_gradient": [
+        0.34166666666666673,
+        -0.6916666666666667,
+        0.5166666666666667
+      ]
+    },
+    "extensions": [
+      {
+        "extension_c": -10.0,
+        "max_on_manifold_score_difference": 0.0,
+        "normal_derivative_rms": 11.998504499489618,
+        "max_tangent_difference": 5.60415245948141e-15,
+        "max_intrinsic_formula_error": 5.925929145204076e-15
+      },
+      {
+        "extension_c": -2.0,
+        "max_on_manifold_score_difference": 0.0,
+        "normal_derivative_rms": 2.46858015913002,
+        "max_tangent_difference": 1.1957467920563633e-15,
+        "max_intrinsic_formula_error": 1.5100665727558131e-15
+      },
+      {
+        "extension_c": 0.0,
+        "max_on_manifold_score_difference": 0.0,
+        "normal_derivative_rms": 0.853554139300526,
+        "max_tangent_difference": 0.0,
+        "max_intrinsic_formula_error": 8.308148362110449e-16
+      },
+      {
+        "extension_c": 2.0,
+        "max_on_manifold_score_difference": 0.0,
+        "normal_derivative_rms": 2.6465279564502278,
+        "max_tangent_difference": 1.5895974606912448e-15,
+        "max_intrinsic_formula_error": 1.9484335006297032e-15
+      },
+      {
+        "extension_c": 10.0,
+        "max_on_manifold_score_difference": 0.0,
+        "normal_derivative_rms": 12.186682129906554,
+        "max_tangent_difference": 5.1670118309399696e-15,
+        "max_intrinsic_formula_error": 5.126297777653475e-15
+      }
+    ]
+  },
+  "native_maximum_reconstruction_error": 6.661338147750939e-16
+}

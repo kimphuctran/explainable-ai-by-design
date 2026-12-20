@@ -1,0 +1,10 @@
+feature,type,unit,training_observed_rows,training_missing_fraction,prediction_rows,prediction_missing_rows,missing_state_unseen_in_training,outside_observed_numeric_range
+Age,numeric,year,92,0.0,24,0,False,0
+BMI,numeric,kg/m^2,92,0.0,24,0,False,0
+Glucose,numeric,mg/dL,92,0.0,24,0,False,0
+Insulin,numeric,microU/mL,92,0.0,24,0,False,2
+HOMA,numeric,recorded index,92,0.0,24,0,False,1
+Leptin,numeric,ng/mL,92,0.0,24,0,False,1
+Adiponectin,numeric,microg/mL,92,0.0,24,0,False,1
+Resistin,numeric,ng/mL,92,0.0,24,0,False,0
+MCP.1,numeric,pg/dL,92,0.0,24,0,False,0

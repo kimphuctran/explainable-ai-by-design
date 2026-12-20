@@ -1,0 +1,3425 @@
+{
+  "format": "native-additive-json/v1",
+  "schema": {
+    "schema_version": 1,
+    "name": "steel_fault_type",
+    "description": "Seven recorded fault types. The two complementary material indicators are represented by one categorical column. No fault-free class.",
+    "row_id": "record_id",
+    "target": {
+      "name": "fault_type",
+      "labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "class_names": {
+        "0": "Pastry",
+        "1": "Z_Scratch",
+        "2": "K_Scatch",
+        "3": "Stains",
+        "4": "Dirtiness",
+        "5": "Bumps",
+        "6": "Other_Faults"
+      }
+    },
+    "features": [
+      {
+        "name": "X_Minimum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Maximum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Minimum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Maximum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Pixels_Areas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Perimeter",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Perimeter",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Sum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Minimum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Maximum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Length_of_Conveyer",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Steel_Plate_Thickness",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Empty_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Square_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Y_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_Global_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "LogOfAreas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_Y_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Orientation_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Luminosity_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "SigmoidOfAreas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "steel_grade",
+        "type": "categorical",
+        "unit": "category"
+      }
+    ],
+    "split": {
+      "strategy": "stratified",
+      "test_fraction": 0.2,
+      "seed": 42
+    },
+    "model": {
+      "basis": "spline",
+      "ridge": 0.001,
+      "smooth": 0.01,
+      "group": 0.0
+    },
+    "explanation": {
+      "class": "2",
+      "reference": "6"
+    }
+  },
+  "feature_map": {
+    "features": [
+      {
+        "name": "X_Minimum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Maximum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Minimum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Maximum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Pixels_Areas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Perimeter",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Perimeter",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Sum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Minimum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Maximum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Length_of_Conveyer",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Steel_Plate_Thickness",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Empty_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Square_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Y_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_Global_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "LogOfAreas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_Y_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Orientation_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Luminosity_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "SigmoidOfAreas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "steel_grade",
+        "type": "categorical",
+        "unit": "category"
+      }
+    ],
+    "kind": "spline",
+    "n_fit": 1552,
+    "states": [
+      {
+        "name": "X_Minimum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.14304123711340205,
+        "observed_training_rows": 1330,
+        "location": 572.0954887218045,
+        "scale": 520.2466252002794,
+        "minimum": 0.0,
+        "maximum": 1705.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -1.416819356469722,
+          -1.3111002660694207,
+          -1.2053811756691193,
+          -1.0996620852688181,
+          -0.9939429948685169,
+          -0.31061323782656935,
+          0.9205336240169393,
+          2.177629717140522,
+          3.434725810264105,
+          4.691821903387687,
+          5.948917996511271
+        ],
+        "domain": [
+          -1.0996620852688181,
+          2.177629717140522
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.00848610933795794,
+          0.24483537791938534,
+          0.21577084951381542,
+          0.18513995782437934,
+          0.2289356363996328,
+          0.10971694561151055,
+          0.007115123393317762
+        ]
+      },
+      {
+        "name": "X_Maximum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.14175257731958762,
+        "observed_training_rows": 1332,
+        "location": 618.5953453453453,
+        "scale": 497.11735619890607,
+        "minimum": 5.0,
+        "maximum": 1712.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -2.374882571738185,
+          -1.9946906559999273,
+          -1.6144987402616695,
+          -1.2343068245234114,
+          -0.8541149087851535,
+          -0.34618655574859214,
+          0.922628528123927,
+          2.1994900017475203,
+          3.4763514753711133,
+          4.753212948994706,
+          6.0300744226183
+        ],
+        "domain": [
+          -1.2343068245234114,
+          2.1994900017475203
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.01173557528971969,
+          0.15239616236383574,
+          0.30127898959953686,
+          0.19661779167228188,
+          0.2217394420164628,
+          0.10924704253909091,
+          0.006984996519072593
+        ]
+      },
+      {
+        "name": "Y_Minimum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.1481958762886598,
+        "observed_training_rows": 1322,
+        "location": 1696357.928139183,
+        "scale": 1897251.0333446946,
+        "minimum": 7003.0,
+        "maximum": 12987661.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -1.6021775056200065,
+          -1.364925823007155,
+          -1.1276741403943036,
+          -0.8904224577814522,
+          -0.6531707751686008,
+          -0.26059910863116437,
+          0.27857506074410643,
+          5.951401724607416,
+          11.624228388470724,
+          17.297055052334034,
+          22.969881716197342
+        ],
+        "domain": [
+          -0.8904224577814522,
+          5.951401724607416
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.011824445246629676,
+          0.15837845477908402,
+          0.2512214968560075,
+          0.4313994151379848,
+          0.124125883821176,
+          0.020826310102655014,
+          0.002223994056462483
+        ]
+      },
+      {
+        "name": "Y_Maximum",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15012886597938144,
+        "observed_training_rows": 1319,
+        "location": 1647403.9514783928,
+        "scale": 1821894.3622277973,
+        "minimum": 7020.0,
+        "maximum": 12917094.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -1.611795125095859,
+          -1.3746543177267103,
+          -1.1375135103575618,
+          -0.9003727029884131,
+          -0.6632318956192644,
+          -0.28003157705287546,
+          0.29360513957983514,
+          6.1856989527873205,
+          12.077792765994806,
+          17.969886579202292,
+          23.861980392409777
+        ],
+        "domain": [
+          -0.9003727029884131,
+          6.1856989527873205
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.01153236489107195,
+          0.15538409899788533,
+          0.2554455170504628,
+          0.4311315892410708,
+          0.12486362523776573,
+          0.01969606985016422,
+          0.0019467347315791272
+        ]
+      },
+      {
+        "name": "Pixels_Areas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15141752577319587,
+        "observed_training_rows": 1317,
+        "location": 1774.3029612756263,
+        "scale": 3700.5224979552254,
+        "minimum": 2.0,
+        "maximum": 24365.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -0.5462209626863572,
+          -0.523791697617475,
+          -0.5013624325485927,
+          -0.47893316747971043,
+          -0.45650390241082817,
+          -0.4313723162493095,
+          -0.2665307295984882,
+          6.1047317105103875,
+          12.475994150619263,
+          18.84725659072814,
+          25.218519030837015
+        ],
+        "domain": [
+          -0.47893316747971043,
+          6.1047317105103875
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.005448736734451774,
+          0.11350843546542039,
+          0.4196274736107755,
+          0.331376404994565,
+          0.10066470321480878,
+          0.027012821893741556,
+          0.0023614240862365084
+        ]
+      },
+      {
+        "name": "X_Perimeter",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.16623711340206185,
+        "observed_training_rows": 1294,
+        "location": 114.02627511591963,
+        "scale": 342.0909261915177,
+        "minimum": 2.0,
+        "maximum": 10449.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -0.44147992113467643,
+          -0.40347832856182336,
+          -0.3654767359889703,
+          -0.3274751434161172,
+          -0.28947355084326415,
+          -0.2543951576990921,
+          -0.09142678955012616,
+          30.21118928801433,
+          60.51380536557879,
+          90.81642144314324,
+          121.1190375207077
+        ],
+        "domain": [
+          -0.3274751434161172,
+          30.21118928801433
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0031939014772849575,
+          0.09772754024056109,
+          0.4046024936516223,
+          0.4718772064397498,
+          0.021530274564266958,
+          0.0009367780029721464,
+          0.00013180562354385246
+        ]
+      },
+      {
+        "name": "Y_Perimeter",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15335051546391754,
+        "observed_training_rows": 1314,
+        "location": 87.48173515981735,
+        "scale": 511.49920516165776,
+        "minimum": 1.0,
+        "maximum": 18152.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -0.24532146657033269,
+          -0.21990598230600936,
+          -0.19449049804168603,
+          -0.1690750137773627,
+          -0.14365952951303937,
+          -0.12019908249981782,
+          -0.008761959187015566,
+          35.3168061309713,
+          70.64237422112961,
+          105.96794231128793,
+          141.29351040144624
+        ],
+        "domain": [
+          -0.1690750137773627,
+          35.3168061309713
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.004123514215108606,
+          0.1023279311509843,
+          0.4036778191648519,
+          0.4812779689159665,
+          0.00796437096414037,
+          0.0005014489018545264,
+          0.00012694668709462101
+        ]
+      },
+      {
+        "name": "Sum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15012886597938144,
+        "observed_training_rows": 1319,
+        "location": 203103.3260045489,
+        "scale": 524921.0912633375,
+        "minimum": 250.0,
+        "maximum": 11591414.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -0.44058779472537046,
+          -0.4225403202426822,
+          -0.4044928457599939,
+          -0.3864453712773056,
+          -0.3683978967946173,
+          -0.3493712275175972,
+          -0.23694861584853225,
+          21.695281183286024,
+          43.62751098242058,
+          65.55974078155513,
+          87.4919705806897
+        ],
+        "domain": [
+          -0.3864453712773056,
+          21.695281183286024
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0056544598238418235,
+          0.11293277556662644,
+          0.40749130707681147,
+          0.4325150500086967,
+          0.0387643527475508,
+          0.0024833747157358465,
+          0.00015868006073663975
+        ]
+      },
+      {
+        "name": "Minimum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.1404639175257732,
+        "observed_training_rows": 1334,
+        "location": 84.92128935532234,
+        "scale": 32.20032796379943,
+        "minimum": 0.0,
+        "maximum": 196.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -8.506785696818767,
+          -6.5502838850724245,
+          -4.593782073326081,
+          -2.637280261579739,
+          -0.6807784498333964,
+          0.15772232662932173,
+          0.6546116756442658,
+          3.4496142638533263,
+          6.244616852062387,
+          9.039619440271446,
+          11.834622028480506
+        ],
+        "domain": [
+          -2.637280261579739,
+          3.4496142638533263
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0038118860640706303,
+          0.07065369963673183,
+          0.20522132357228862,
+          0.4819025048166842,
+          0.21141872306317833,
+          0.025046127724209534,
+          0.0019457351228363876
+        ]
+      },
+      {
+        "name": "Maximum_of_Luminosity",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.163659793814433,
+        "observed_training_rows": 1298,
+        "location": 130.02927580893683,
+        "scale": 19.116440046751997,
+        "minimum": 37.0,
+        "maximum": 253.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -18.51962368218703,
+          -13.968567115837386,
+          -9.41751054948774,
+          -4.866453983138094,
+          -0.3153974167884487,
+          -0.15846443174190916,
+          0.521578503459762,
+          6.43272094021275,
+          12.34386337696574,
+          18.255005813718725,
+          24.166148250471714
+        ],
+        "domain": [
+          -4.866453983138094,
+          6.43272094021275
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0008179552151167579,
+          0.014143392701172635,
+          0.14452951291296331,
+          0.7282008717413532,
+          0.09754097755850523,
+          0.013705690440168573,
+          0.001061599430725539
+        ]
+      },
+      {
+        "name": "Length_of_Conveyer",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15979381443298968,
+        "observed_training_rows": 1304,
+        "location": 1456.8627300613498,
+        "scale": 143.78354884234892,
+        "minimum": 1227.0,
+        "maximum": 1794.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -4.331947118263758,
+          -3.4208554039840213,
+          -2.5097636897042843,
+          -1.598671975424547,
+          -0.6875802611448099,
+          -0.6458508696510814,
+          1.3432501248833066,
+          2.3447555207327886,
+          3.3462609165822705,
+          4.3477663124317525,
+          5.349271708281234
+        ],
+        "domain": [
+          -1.598671975424547,
+          2.3447555207327886
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0004109970835614641,
+          0.0029940317318511156,
+          0.4611199950124587,
+          0.25633443195753497,
+          0.1501488820071551,
+          0.1280429273579651,
+          0.0009487348494757827
+        ]
+      },
+      {
+        "name": "Steel_Plate_Thickness",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15077319587628865,
+        "observed_training_rows": 1318,
+        "location": 78.98786039453718,
+        "scale": 55.61745971649431,
+        "minimum": 40.0,
+        "maximum": 300.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -2.319197263809653,
+          -1.7797983025316177,
+          -1.2403993412535823,
+          -0.7010003799755469,
+          -0.16160141869751155,
+          0.01819823506183353,
+          3.973790617767426,
+          7.929383000473019,
+          11.88497538317861,
+          15.840567765884202
+        ],
+        "domain": [
+          -0.7010003799755469,
+          3.973790617767426
+        ],
+        "q": 6,
+        "basis_mean": [
+          0.06470255156522225,
+          0.2734148160191378,
+          0.4685034709605467,
+          0.1443152478569658,
+          0.04285530229826776,
+          0.006208611299858221
+        ]
+      },
+      {
+        "name": "Edges_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.13466494845360824,
+        "observed_training_rows": 1343,
+        "location": 0.32329054355919584,
+        "scale": 0.2953690047338847,
+        "minimum": 0.0,
+        "maximum": 0.9905,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -1.7069852810502262,
+          -1.5028338669425483,
+          -1.2986824528348704,
+          -1.0945310387271923,
+          -0.8903796246195143,
+          -0.35376272352387655,
+          0.7929385029814391,
+          2.2589013936717306,
+          3.724864284362022,
+          5.190827175052314,
+          6.656790065742605
+        ],
+        "domain": [
+          -1.0945310387271923,
+          2.2589013936717306
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.009917741484182223,
+          0.1840254618322397,
+          0.2793252873700853,
+          0.20795545803422563,
+          0.19920759365183846,
+          0.10996655007417223,
+          0.009601907553256255
+        ]
+      },
+      {
+        "name": "Empty_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.14304123711340205,
+        "observed_training_rows": 1330,
+        "location": 0.4109245864661655,
+        "scale": 0.13291685287789629,
+        "minimum": 0.0,
+        "maximum": 0.9439,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -10.164057884422187,
+          -7.806569024165631,
+          -5.449080163909075,
+          -3.0915913036525193,
+          -0.7341024433959636,
+          -0.016736677238431745,
+          0.6592498365450422,
+          4.009840753778988,
+          7.360431671012934,
+          10.71102258824688,
+          14.061613505480826
+        ],
+        "domain": [
+          -3.0915913036525193,
+          4.009840753778988
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0013464109059950781,
+          0.03839935630935668,
+          0.22272449309835682,
+          0.5112403577600633,
+          0.19703839139549284,
+          0.028035763608521325,
+          0.0012152269222144353
+        ]
+      },
+      {
+        "name": "Square_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.13595360824742267,
+        "observed_training_rows": 1341,
+        "location": 0.5662467561521253,
+        "scale": 0.2701243179955292,
+        "minimum": 0.0083,
+        "maximum": 1.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -5.9970415406247755,
+          -4.686533835776599,
+          -3.3760261309284223,
+          -2.0655184260802457,
+          -0.755010721232069,
+          -0.07717467389393023,
+          0.9327306986557382,
+          1.6057541470777676,
+          2.278777595499797,
+          2.9518010439218263,
+          3.6248244923438557
+        ],
+        "domain": [
+          -2.0655184260802457,
+          1.6057541470777676
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.006336164844198736,
+          0.08319420140922824,
+          0.27178874995083957,
+          0.2621664984266574,
+          0.21205776929685435,
+          0.15122096685154268,
+          0.01323564922067892
+        ]
+      },
+      {
+        "name": "Outside_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.16043814432989692,
+        "observed_training_rows": 1303,
+        "location": 0.03201419800460476,
+        "scale": 0.052137053782135456,
+        "minimum": 0.0015,
+        "maximum": 0.5692,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -0.8787262547678287,
+          -0.7809071485845122,
+          -0.6830880424011956,
+          -0.5852689362178789,
+          -0.48744983003456227,
+          -0.4222370925790178,
+          -0.17577130543085723,
+          10.303340197168174,
+          20.782451699767204,
+          31.261563202366233,
+          41.740674704965265
+        ],
+        "domain": [
+          -0.5852689362178789,
+          10.303340197168174
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.002454785118021827,
+          0.07629609545074066,
+          0.3752718567645971,
+          0.45030018460220816,
+          0.08436044798961445,
+          0.010672644140489783,
+          0.000643985934327365
+        ]
+      },
+      {
+        "name": "Edges_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.148840206185567,
+        "observed_training_rows": 1321,
+        "location": 0.6095117335352006,
+        "scale": 0.24246576219143204,
+        "minimum": 0.0144,
+        "maximum": 1.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -7.476567896229184,
+          -5.802517109299799,
+          -4.128466322370413,
+          -2.454415535441028,
+          -0.7803647485116426,
+          0.110895106268944,
+          0.7856295451495736,
+          1.6104882723875065,
+          2.4353469996254393,
+          3.260205726863372,
+          4.085064454101305
+        ],
+        "domain": [
+          -2.454415535441028,
+          1.6104882723875065
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0040313571501701196,
+          0.07727647122758623,
+          0.22614180699009676,
+          0.3162692294695501,
+          0.24426459901558617,
+          0.11648613495429078,
+          0.015530401192720164
+        ]
+      },
+      {
+        "name": "Edges_Y_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15786082474226804,
+        "observed_training_rows": 1307,
+        "location": 0.8182036725325172,
+        "scale": 0.2321632210221675,
+        "minimum": 0.105,
+        "maximum": 1.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -9.791403059123937,
+          -7.551599537659401,
+          -5.311796016194865,
+          -3.07199249473033,
+          -0.8321889732657943,
+          0.578025782363992,
+          0.783053950867284,
+          0.988082119370576,
+          1.193110287873868,
+          1.39813845637716
+        ],
+        "domain": [
+          -3.07199249473033,
+          0.783053950867284
+        ],
+        "q": 6,
+        "basis_mean": [
+          0.0033077373303948207,
+          0.07687599174209668,
+          0.1893246819041213,
+          0.20342960326752152,
+          0.4536169464678176,
+          0.07344503928804445
+        ]
+      },
+      {
+        "name": "Outside_Global_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15528350515463918,
+        "observed_training_rows": 1311,
+        "location": 0.5808543096872616,
+        "scale": 0.4810913121517366,
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "basis": "linear",
+        "q": 1,
+        "basis_mean": [
+          1.653055182355687e-16
+        ]
+      },
+      {
+        "name": "LogOfAreas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15850515463917525,
+        "observed_training_rows": 1306,
+        "location": 2.492611638591118,
+        "scale": 0.7885666694948521,
+        "minimum": 0.301,
+        "maximum": 5.1837,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -8.979122390662166,
+          -6.9124930706023235,
+          -4.845863750542482,
+          -2.7792344304826404,
+          -0.712605110422799,
+          -0.30715429393722193,
+          0.5132265629082923,
+          3.4126326479570412,
+          6.3120387330057905,
+          9.211444818054538,
+          12.110850903103287
+        ],
+        "domain": [
+          -2.7792344304826404,
+          3.4126326479570412
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0010331362230379757,
+          0.02229402208359946,
+          0.23049892882331138,
+          0.4971827544603681,
+          0.1881822342196302,
+          0.05794947419857143,
+          0.0028594499914808597
+        ]
+      },
+      {
+        "name": "Log_X_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15206185567010308,
+        "observed_training_rows": 1316,
+        "location": 1.340204331306991,
+        "scale": 0.483046488733323,
+        "minimum": 0.301,
+        "maximum": 2.9335,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -6.492551761489784,
+          -5.045486072568279,
+          -3.5984203836467734,
+          -2.1513546947252684,
+          -0.7042890058037635,
+          -0.3397278215132386,
+          0.3691066447052497,
+          3.2984313225649484,
+          6.227756000424647,
+          9.157080678284347,
+          12.086405356144045
+        ],
+        "domain": [
+          -2.1513546947252684,
+          3.2984313225649484
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0009859031550298685,
+          0.029191476767740074,
+          0.25840489453864035,
+          0.45962730904067234,
+          0.18205315408583744,
+          0.06529431679242258,
+          0.004442945619659319
+        ]
+      },
+      {
+        "name": "Log_Y_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15786082474226804,
+        "observed_training_rows": 1307,
+        "location": 1.4048946442234125,
+        "scale": 0.45566617106280805,
+        "minimum": 0.0,
+        "maximum": 4.2587,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -10.188368018181233,
+          -7.819967490481657,
+          -5.451566962782081,
+          -3.0831664350825045,
+          -0.7147659073829281,
+          -0.18148076261736354,
+          0.7187396751720786,
+          6.2629300505681496,
+          11.807120425964222,
+          17.35131080136029,
+          22.895501176756362
+        ],
+        "domain": [
+          -3.0831664350825045,
+          6.2629300505681496
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.001281501807570501,
+          0.028507983851553693,
+          0.230856676526715,
+          0.5742473391154994,
+          0.15033006831678913,
+          0.01445501056467533,
+          0.00032141981719444133
+        ]
+      },
+      {
+        "name": "Orientation_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.1643041237113402,
+        "observed_training_rows": 1297,
+        "location": 0.08391218195836546,
+        "scale": 0.4959250627565662,
+        "minimum": -0.9706,
+        "maximum": 0.9607,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -6.07291788242757,
+          -4.75739654867267,
+          -3.441875214917771,
+          -2.126353881162872,
+          -0.810832547407973,
+          0.03244001815962171,
+          0.8390134907254703,
+          1.7679844877531863,
+          2.6969554847809025,
+          3.6259264818086185,
+          4.554897478836335
+        ],
+        "domain": [
+          -2.126353881162872,
+          1.7679844877531863
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.006052902242093693,
+          0.0931266864769512,
+          0.23374608910313008,
+          0.29784656637524926,
+          0.24901722158930484,
+          0.11209343522897386,
+          0.008117098984297157
+        ]
+      },
+      {
+        "name": "Luminosity_Index",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.15206185567010308,
+        "observed_training_rows": 1316,
+        "location": -0.1304672492401216,
+        "scale": 0.14930280872048393,
+        "minimum": -0.885,
+        "maximum": 0.5917,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -18.928195490619427,
+          -14.303366219706552,
+          -9.678536948793678,
+          -5.053707677880802,
+          -0.42887840696792784,
+          -0.003903146664637739,
+          0.4378166077404369,
+          4.836930098161257,
+          9.236043588582076,
+          13.635157079002894,
+          18.034270569423715
+        ],
+        "domain": [
+          -5.053707677880802,
+          4.836930098161257
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0008186706487979965,
+          0.015421745751123508,
+          0.14163663856819714,
+          0.6896329671692379,
+          0.13077350041836175,
+          0.01968673307157839,
+          0.0020297443727041575
+        ]
+      },
+      {
+        "name": "SigmoidOfAreas",
+        "type": "numeric",
+        "unit": "recorded UCI units; physical unit not specified",
+        "missing_fraction": 0.13079896907216496,
+        "observed_training_rows": 1349,
+        "location": 0.5884249814677539,
+        "scale": 0.3386506488886142,
+        "minimum": 0.119,
+        "maximum": 1.0,
+        "basis": "spline",
+        "degree": 3,
+        "knots": [
+          -2.530705268926381,
+          -2.149191161618424,
+          -1.7676770543104674,
+          -1.3861629470025105,
+          -1.0046488396945537,
+          -0.19850834979461363,
+          1.2147474687625706,
+          1.2153380478760503,
+          1.21592862698953,
+          1.2165192061030097,
+          1.2171097852164894
+        ],
+        "domain": [
+          -1.3861629470025105,
+          1.2153380478760503
+        ],
+        "q": 7,
+        "basis_mean": [
+          0.0068247215391289955,
+          0.17023583299947662,
+          0.27303639420890674,
+          0.12104125455944365,
+          0.08060757810759041,
+          0.30907396160497363,
+          0.03918025698047924
+        ]
+      },
+      {
+        "name": "steel_grade",
+        "type": "categorical",
+        "unit": "category",
+        "missing_fraction": 0.15528350515463918,
+        "observed_training_rows": 1311,
+        "basis": "one_hot",
+        "categories": [
+          "A300",
+          "A400"
+        ],
+        "q": 2,
+        "basis_mean": [
+          0.391304347826087,
+          0.6086956521739131
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "name": "X_Minimum:value",
+        "feature": "X_Minimum",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Minimum:missingness",
+        "feature": "X_Minimum",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Maximum:value",
+        "feature": "X_Maximum",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Maximum:missingness",
+        "feature": "X_Maximum",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Minimum:value",
+        "feature": "Y_Minimum",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Minimum:missingness",
+        "feature": "Y_Minimum",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Maximum:value",
+        "feature": "Y_Maximum",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Maximum:missingness",
+        "feature": "Y_Maximum",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Pixels_Areas:value",
+        "feature": "Pixels_Areas",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Pixels_Areas:missingness",
+        "feature": "Pixels_Areas",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Perimeter:value",
+        "feature": "X_Perimeter",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "X_Perimeter:missingness",
+        "feature": "X_Perimeter",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Perimeter:value",
+        "feature": "Y_Perimeter",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Y_Perimeter:missingness",
+        "feature": "Y_Perimeter",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Sum_of_Luminosity:value",
+        "feature": "Sum_of_Luminosity",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Sum_of_Luminosity:missingness",
+        "feature": "Sum_of_Luminosity",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Minimum_of_Luminosity:value",
+        "feature": "Minimum_of_Luminosity",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Minimum_of_Luminosity:missingness",
+        "feature": "Minimum_of_Luminosity",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Maximum_of_Luminosity:value",
+        "feature": "Maximum_of_Luminosity",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Maximum_of_Luminosity:missingness",
+        "feature": "Maximum_of_Luminosity",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Length_of_Conveyer:value",
+        "feature": "Length_of_Conveyer",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Length_of_Conveyer:missingness",
+        "feature": "Length_of_Conveyer",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Steel_Plate_Thickness:value",
+        "feature": "Steel_Plate_Thickness",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Steel_Plate_Thickness:missingness",
+        "feature": "Steel_Plate_Thickness",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Index:value",
+        "feature": "Edges_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Index:missingness",
+        "feature": "Edges_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Empty_Index:value",
+        "feature": "Empty_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Empty_Index:missingness",
+        "feature": "Empty_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Square_Index:value",
+        "feature": "Square_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Square_Index:missingness",
+        "feature": "Square_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_X_Index:value",
+        "feature": "Outside_X_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_X_Index:missingness",
+        "feature": "Outside_X_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_X_Index:value",
+        "feature": "Edges_X_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_X_Index:missingness",
+        "feature": "Edges_X_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Y_Index:value",
+        "feature": "Edges_Y_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Edges_Y_Index:missingness",
+        "feature": "Edges_Y_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_Global_Index:value",
+        "feature": "Outside_Global_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Outside_Global_Index:missingness",
+        "feature": "Outside_Global_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "LogOfAreas:value",
+        "feature": "LogOfAreas",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "LogOfAreas:missingness",
+        "feature": "LogOfAreas",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_X_Index:value",
+        "feature": "Log_X_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_X_Index:missingness",
+        "feature": "Log_X_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_Y_Index:value",
+        "feature": "Log_Y_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Log_Y_Index:missingness",
+        "feature": "Log_Y_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Orientation_Index:value",
+        "feature": "Orientation_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Orientation_Index:missingness",
+        "feature": "Orientation_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Luminosity_Index:value",
+        "feature": "Luminosity_Index",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "Luminosity_Index:missingness",
+        "feature": "Luminosity_Index",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "SigmoidOfAreas:value",
+        "feature": "SigmoidOfAreas",
+        "kind": "value",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "SigmoidOfAreas:missingness",
+        "feature": "SigmoidOfAreas",
+        "kind": "missingness",
+        "input_unit": "recorded UCI units; physical unit not specified"
+      },
+      {
+        "name": "steel_grade:value",
+        "feature": "steel_grade",
+        "kind": "value",
+        "input_unit": "category"
+      },
+      {
+        "name": "steel_grade:missingness",
+        "feature": "steel_grade",
+        "kind": "missingness",
+        "input_unit": "category"
+      }
+    ],
+    "p": 195
+  },
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "intercept": [
+    -0.3253804048031566,
+    -0.06784284317834072,
+    0.035716519329309374,
+    -2.3446090803397386,
+    -0.9417626823506746,
+    1.3489382434307673,
+    2.294940247911834
+  ],
+  "coefficients": [
+    [
+      -0.22866806018983044,
+      0.5893403553419104,
+      0.9738034197182658,
+      -0.3242935677605229,
+      -0.49607283917918626,
+      -0.46635211018656225,
+      -0.04775719774407443
+    ],
+    [
+      -0.19576758816832074,
+      0.4218324515112268,
+      0.6672111387668107,
+      -0.19818413220653547,
+      -0.3582650236858968,
+      -0.23118986852674384,
+      -0.10563697769054058
+    ],
+    [
+      -0.16742962430774408,
+      0.19884653570065738,
+      0.24115006735490718,
+      -0.04139126740072135,
+      -0.17267461987711963,
+      0.02555678066020449,
+      -0.08405787213018397
+    ],
+    [
+      -0.10440962221263803,
+      -0.08268462960379297,
+      -0.16206133422050195,
+      0.10041838949213416,
+      0.05468639216583049,
+      0.1763232331237109,
+      0.017727571255257427
+    ],
+    [
+      0.03972577547870589,
+      -0.28193534345116344,
+      -0.43271770331679016,
+      0.1565443831379,
+      0.22053617143502235,
+      0.22714944020018138,
+      0.070697276516144
+    ],
+    [
+      0.24048144859260784,
+      -0.3880226945158552,
+      -0.5951852697402167,
+      0.15996044656786945,
+      0.33846748548783107,
+      0.17146943930353703,
+      0.07282914430422643
+    ],
+    [
+      0.4160676708072199,
+      -0.45737667498298523,
+      -0.6922003185624729,
+      0.14694574816987457,
+      0.41332243365351945,
+      0.09704308542567712,
+      0.07619805548916707
+    ],
+    [
+      0.09023603822114346,
+      0.28063525894352154,
+      0.22827952091738862,
+      -0.21585396890452624,
+      -0.024927220935890112,
+      -0.03238476317815323,
+      -0.32598486506348406
+    ],
+    [
+      -0.060685375946278236,
+      1.1592820895697469,
+      -0.032838582781467444,
+      -0.34621987945956745,
+      -0.4901414106336076,
+      -0.4734591802105532,
+      0.24406233946172715
+    ],
+    [
+      -0.06263907975420555,
+      0.8544787149876166,
+      0.1151561112174353,
+      -0.20561732590552065,
+      -0.37204498980123113,
+      -0.3167615190518064,
+      -0.01257191169228826
+    ],
+    [
+      -0.06814505847639331,
+      0.4368067277577178,
+      0.22700780466753542,
+      -0.036541231477754024,
+      -0.2108507035516177,
+      -0.128198817583582,
+      -0.22007872133590622
+    ],
+    [
+      -0.06482664256610537,
+      -0.10314967179175644,
+      0.1411370182020099,
+      0.10650708216386184,
+      0.01312402661010677,
+      0.05671837738401524,
+      -0.14951019000213195
+    ],
+    [
+      -0.0228515686704973,
+      -0.5457941694334761,
+      -0.016021335680795057,
+      0.1616207365204542,
+      0.2073815515127236,
+      0.2221168760387163,
+      -0.006452090287125717
+    ],
+    [
+      0.08641357834887908,
+      -0.8120210782171291,
+      -0.16049056782896043,
+      0.16635046295671896,
+      0.3695691175259625,
+      0.29879508307042213,
+      0.05138340414410694
+    ],
+    [
+      0.19273414706459813,
+      -0.9896026128727172,
+      -0.2739504477957589,
+      0.15390015520180697,
+      0.4829624083376628,
+      0.3407891803527916,
+      0.09316716971161663
+    ],
+    [
+      0.06319005166756,
+      0.304629795843089,
+      0.18669603825906317,
+      -0.6110889135887357,
+      0.14401345615865582,
+      -0.02796390166633463,
+      -0.059476526673297676
+    ],
+    [
+      -0.2093023532026926,
+      0.2034245576058542,
+      0.4140620211662491,
+      -0.06427638925833579,
+      -0.2853103962558873,
+      -0.203221235964181,
+      0.14462379590899346
+    ],
+    [
+      -0.22593261903909237,
+      0.2647419349199556,
+      0.27499254546885876,
+      0.014079256060628577,
+      -0.21941481840475976,
+      -0.1972220316661889,
+      0.08875573266059804
+    ],
+    [
+      -0.21913680426740256,
+      0.3067214232115779,
+      0.10977829943245333,
+      0.0861727967189052,
+      -0.1118057485394877,
+      -0.16698470432649143,
+      -0.004745262229554734
+    ],
+    [
+      -0.14209796666023858,
+      0.19693780076412395,
+      -0.04041423342598791,
+      0.0878983334038374,
+      0.09636168130806229,
+      -0.04140588000366068,
+      -0.15727973538613646
+    ],
+    [
+      0.051527309283912415,
+      -0.10273041797375906,
+      -0.16409557957467444,
+      0.019549775952386963,
+      0.18755248845077618,
+      0.1722636005697359,
+      -0.1640671767083779
+    ],
+    [
+      0.27222343734131416,
+      -0.3397850638560492,
+      -0.26041046701106935,
+      -0.044006681929745356,
+      0.1812952437332126,
+      0.21742150831044138,
+      -0.026737976588104204
+    ],
+    [
+      0.47271899654419847,
+      -0.5293102346717002,
+      -0.33391258605582963,
+      -0.09941709094767621,
+      0.15132154970808254,
+      0.21914874308034477,
+      0.11945062234258035
+    ],
+    [
+      -0.10345914288254573,
+      -0.33889855682370545,
+      -0.24786558396551403,
+      0.22944099562883113,
+      0.33912929242471396,
+      0.3276539519503276,
+      -0.20600095633210752
+    ],
+    [
+      0.19769052920302943,
+      0.09008946912647793,
+      0.05838834841545549,
+      -0.12588011683279207,
+      -0.3243208427403277,
+      -0.12304875727435893,
+      0.2270813701025159
+    ],
+    [
+      0.035885448601076106,
+      0.16061232882537985,
+      0.051971477315812954,
+      -0.017361690753035126,
+      -0.2994373130647035,
+      -0.144473850063624,
+      0.21280359913909372
+    ],
+    [
+      -0.13292106992200514,
+      0.22417326003365157,
+      0.043405413223497856,
+      0.09031892528762656,
+      -0.22143002329485817,
+      -0.14264469798343593,
+      0.13909819265552334
+    ],
+    [
+      -0.21571247404695423,
+      0.17101013575177754,
+      0.043255928078585144,
+      0.11588451154941519,
+      0.013874707966169181,
+      -0.07489453102513231,
+      -0.05341827827386051
+    ],
+    [
+      -0.12162020834137897,
+      -0.05035374926822191,
+      -0.0005050968873245877,
+      0.045987592133141596,
+      0.2061993873396723,
+      0.11339803886750291,
+      -0.19310596384339132
+    ],
+    [
+      0.03825753493624959,
+      -0.2266721460095192,
+      -0.06697951849935567,
+      -0.023350950608529156,
+      0.29047711377516194,
+      0.17424721086991993,
+      -0.1859792444639274
+    ],
+    [
+      0.19842023956998453,
+      -0.36885929845954374,
+      -0.1295365516466713,
+      -0.08559827077582663,
+      0.33463697001888626,
+      0.19741658660912728,
+      -0.14647967531595646
+    ],
+    [
+      0.1703415182824062,
+      0.2558960337722299,
+      -0.013590433124634956,
+      -0.19518966113546965,
+      -0.09261446983987583,
+      -0.05782693283085146,
+      -0.0670160551238042
+    ],
+    [
+      -0.23277912838271408,
+      -0.01595916602413219,
+      -0.5483758926961106,
+      0.9749377420547743,
+      -0.10711033937314274,
+      -0.13234482949941126,
+      0.06163161392073651
+    ],
+    [
+      -0.1595557743032125,
+      0.023789901269096015,
+      -0.5472858574958281,
+      0.48440925423918213,
+      -0.05063172878032407,
+      0.06777869959118868,
+      0.18149550547989782
+    ],
+    [
+      -0.06711499737912395,
+      0.05983245202281139,
+      -0.48661207993094385,
+      -0.03297890270360026,
+      0.010512653786025797,
+      0.25600535762045407,
+      0.2603555165843769
+    ],
+    [
+      0.04425572284225935,
+      0.058731551472852285,
+      -0.20597308653149135,
+      -0.3177642715814575,
+      0.072908441368251,
+      0.1625025090653352,
+      0.18533913336425098
+    ],
+    [
+      0.11235765810052242,
+      0.005695915964188348,
+      0.27257538770689194,
+      -0.4001340690102868,
+      0.05435508426982553,
+      0.0011333534064527316,
+      -0.04598333043759414
+    ],
+    [
+      0.14356566386009303,
+      -0.0446021454013426,
+      0.6234495789373817,
+      -0.3804512896574535,
+      0.024740243476244452,
+      -0.12523979144134015,
+      -0.2414622597735829
+    ],
+    [
+      0.15927085526217438,
+      -0.08748850930347336,
+      0.8922219500101037,
+      -0.32801846334115864,
+      -0.00477435474688177,
+      -0.2298352987426772,
+      -0.40137617913808715
+    ],
+    [
+      -0.09553725800988276,
+      -0.005462690872627162,
+      0.1767724454128659,
+      0.07605623665487163,
+      0.223465912786276,
+      -0.03578836737378111,
+      -0.3395062785977225
+    ],
+    [
+      0.3145197688487209,
+      -0.15571101132064824,
+      0.09441336381087616,
+      0.6607657982254018,
+      -0.4142385971956903,
+      -0.19534834673030452,
+      -0.3044009756383559
+    ],
+    [
+      0.2315003797674292,
+      -0.0770838684694822,
+      -0.015467200984833914,
+      0.3581630758539925,
+      -0.2572459640078487,
+      -0.0909033574402872,
+      -0.14896306471896967
+    ],
+    [
+      0.11583524640183716,
+      0.012824448001331246,
+      -0.12619517816656955,
+      0.018060020431743675,
+      -0.06337183329300072,
+      0.021922909573969983,
+      0.02092438705068821
+    ],
+    [
+      -0.07462443039521757,
+      0.058547903384097606,
+      -0.10218269253285034,
+      -0.2146197696348696,
+      0.13437873489196347,
+      0.07249355275805448,
+      0.12600670152882196
+    ],
+    [
+      -0.167115386412971,
+      0.06427404617163024,
+      -0.01858286798782542,
+      -0.2879087716974599,
+      0.20123595079058612,
+      0.07741651286592069,
+      0.1306805162701192
+    ],
+    [
+      -0.20258866059478337,
+      0.05525153581111518,
+      0.05276657190895243,
+      -0.28253123478796865,
+      0.20671115414383187,
+      0.06559182448885406,
+      0.10479880902999845
+    ],
+    [
+      -0.21752691761501436,
+      0.04189694642195751,
+      0.11524800395224934,
+      -0.25192911839084015,
+      0.19253055467016064,
+      0.04882690448379174,
+      0.07095362647769526
+    ],
+    [
+      0.05971100642373526,
+      -0.08039903125442452,
+      -0.17621204340942656,
+      0.18618582604324008,
+      -0.11243160036913252,
+      0.29463697754794793,
+      -0.17149113498193963
+    ],
+    [
+      -0.1879724303849219,
+      0.023722372590053654,
+      -0.190956424589017,
+      0.6679403378367239,
+      -0.24774978979842707,
+      0.02408864260049296,
+      -0.08907270825490463
+    ],
+    [
+      -0.11764740809394238,
+      0.0312795554085096,
+      -0.17740030239822693,
+      0.34755925318921865,
+      -0.16263168603024847,
+      0.0852240035825197,
+      -0.006383415657830169
+    ],
+    [
+      -0.030798980385181852,
+      0.03347504691902122,
+      -0.13710280871446254,
+      -0.008368850413514256,
+      -0.05688212584383525,
+      0.1230503125669781,
+      0.07662740587099456
+    ],
+    [
+      0.065598840709144,
+      -0.0034016669224779966,
+      0.01793936612123324,
+      -0.2214150283449875,
+      0.07689550898016376,
+      0.011365569543539464,
+      0.053017409913385015
+    ],
+    [
+      0.09572294899703554,
+      -0.021013364712102786,
+      0.1147343168835698,
+      -0.2824335014252322,
+      0.12638925153143737,
+      -0.05150674517854208,
+      0.018107093903834384
+    ],
+    [
+      0.09341719502711918,
+      -0.02946580038477517,
+      0.1684358947220358,
+      -0.26970818647298644,
+      0.13455725253295983,
+      -0.08479813670036508,
+      -0.012438218723988105
+    ],
+    [
+      0.08167983413074867,
+      -0.03459614289822975,
+      0.20434995797486893,
+      -0.23357402436922162,
+      0.12942158862795092,
+      -0.10742364641462111,
+      -0.039857567051496026
+    ],
+    [
+      0.2790594546166781,
+      -0.3503131303292874,
+      0.007672597034086502,
+      0.2956036122740433,
+      -0.15408149147827974,
+      0.1527648860259745,
+      -0.2307059281432152
+    ],
+    [
+      -0.5644319462131151,
+      0.16799983560392032,
+      -0.5007182359601394,
+      1.0345823065340614,
+      -0.12126173775901282,
+      -0.39527792555313773,
+      0.3791077033474235
+    ],
+    [
+      -0.3654490069343994,
+      0.11361701119069838,
+      -0.38337277784841245,
+      0.5203252904695905,
+      -0.06577103673771828,
+      -0.14464726750452228,
+      0.3252977873647635
+    ],
+    [
+      -0.11385286500613456,
+      0.040518401455226005,
+      -0.20846322096329165,
+      -0.031054832275813796,
+      -0.003687593176900642,
+      0.1211412940506291,
+      0.19539881591628555
+    ],
+    [
+      0.1697663588079002,
+      -0.0365699149606749,
+      0.03857112344680628,
+      -0.34285243155730943,
+      0.05192635943708117,
+      0.1660281365201676,
+      -0.046869631693970924
+    ],
+    [
+      0.2825350396474506,
+      -0.0819032827755383,
+      0.2524422533250977,
+      -0.4289863839646629,
+      0.05683325328259899,
+      0.13423260844603355,
+      -0.21515348796097958
+    ],
+    [
+      0.3013960979948279,
+      -0.09863211833518448,
+      0.3649466299238,
+      -0.40524108460977615,
+      0.04753568412768918,
+      0.08539405016690826,
+      -0.29539925926826477
+    ],
+    [
+      0.29003632170346993,
+      -0.10502993217844667,
+      0.4365942280761378,
+      -0.34677286459609014,
+      0.034425070826262165,
+      0.03312910387392125,
+      -0.3423819277052543
+    ],
+    [
+      0.3903410631473426,
+      -0.05556283246589118,
+      0.19296137670623947,
+      0.20867268154271737,
+      0.1663524830461938,
+      -0.4285643542602096,
+      -0.47420041771639243
+    ],
+    [
+      0.7221377239154716,
+      -0.5523104332721128,
+      0.8810970368579041,
+      -0.1353887926174037,
+      -0.40290471713129133,
+      -0.221700011378405,
+      -0.290930806374163
+    ],
+    [
+      0.6000873371418813,
+      -0.3465138345649709,
+      0.45270432351258777,
+      -0.10208516844015804,
+      -0.2890073961596029,
+      -0.04195446377567985,
+      -0.27323079771405734
+    ],
+    [
+      0.40883482192979315,
+      -0.09862867511724088,
+      -0.06133208386626697,
+      -0.05546417532834669,
+      -0.1374199519033993,
+      0.15415994397841085,
+      -0.21014987969295015
+    ],
+    [
+      0.06061131706971839,
+      0.18117366431246665,
+      -0.5798393659534224,
+      0.021431380643218288,
+      0.08044903635219144,
+      0.2735981691562495,
+      -0.03742420158042186
+    ],
+    [
+      -0.36008751187325494,
+      0.2867395732650355,
+      -0.5690740602339853,
+      0.10143051999150283,
+      0.22806656731529537,
+      0.13923779528488844,
+      0.17368711625051805
+    ],
+    [
+      -0.6227819956126335,
+      0.28110005684032024,
+      -0.239714965018131,
+      0.09682887004410318,
+      0.2600046349135874,
+      -0.0593715536622704,
+      0.28393495249502404
+    ],
+    [
+      -0.8088016925709728,
+      0.248439648536503,
+      0.11615911470131147,
+      0.07324736570708412,
+      0.2608118266132181,
+      -0.24396987960319103,
+      0.3541136166160472
+    ],
+    [
+      -0.19999709072609181,
+      0.32342055666471203,
+      0.18211365233906668,
+      0.16060770966647187,
+      -0.16405481661164148,
+      -0.19044776103959704,
+      -0.11164225029292019
+    ],
+    [
+      -0.18749888017080468,
+      0.5341959699404576,
+      -0.37669626964145686,
+      -0.10926576852611336,
+      -0.2110497753143714,
+      -0.25233331957370764,
+      0.6026480432859963
+    ],
+    [
+      -0.11545878330006694,
+      0.4392290053367321,
+      -0.39857867235199906,
+      -0.07263897014346594,
+      -0.13833555712469564,
+      -0.0796855115372141,
+      0.3654684891207095
+    ],
+    [
+      -0.02694840801158896,
+      0.28620379251692935,
+      -0.38260268898229377,
+      -0.025133372708015286,
+      -0.04533071404693331,
+      0.11397240496623506,
+      0.07983898626566689
+    ],
+    [
+      0.07028654682772638,
+      -0.005495187103949953,
+      -0.24063194655688405,
+      0.047470981736737326,
+      0.08214442194565538,
+      0.2949266390927529,
+      -0.248701455942038
+    ],
+    [
+      0.09951239983134358,
+      -0.2806281442925398,
+      0.13781297564862668,
+      0.0771709744245756,
+      0.12210828393177783,
+      0.17506999346275837,
+      -0.3310464830065422
+    ],
+    [
+      0.0895109653373209,
+      -0.4354062531429853,
+      0.48828503652811234,
+      0.05526541357132563,
+      0.10772796361465749,
+      -0.027986063117800497,
+      -0.2773970627906306
+    ],
+    [
+      0.07059615948607036,
+      -0.5380991832546415,
+      0.7724115653558947,
+      0.027130741644957424,
+      0.08273537699390641,
+      -0.2239641432930258,
+      -0.19081051693316173
+    ],
+    [
+      0.14587022237341404,
+      -0.1193741087962956,
+      0.016322640143534635,
+      0.4426240767070354,
+      -0.3465501986731117,
+      0.030821178472500283,
+      -0.16971381022707707
+    ],
+    [
+      -0.9985663030015359,
+      1.3888004169889832,
+      -0.12358848935335445,
+      0.33598297895090273,
+      0.0019117470205581915,
+      0.02265316062044215,
+      -0.6271935112259958
+    ],
+    [
+      -0.8630900509528081,
+      1.2198871947333183,
+      -0.01870342241826572,
+      0.300682448492385,
+      0.01260843481144599,
+      -0.12476503988291343,
+      -0.5266195647831621
+    ],
+    [
+      -0.631626079913415,
+      0.9110047097561051,
+      0.08860200668867749,
+      0.23087482294515313,
+      0.022151527205004788,
+      -0.254603287677618,
+      -0.36640369900390757
+    ],
+    [
+      -0.14326239582516337,
+      0.19792046646716224,
+      0.16096465636485605,
+      0.05635054783848404,
+      0.022628110263306984,
+      -0.2402701083878485,
+      -0.05433127672079736
+    ],
+    [
+      0.44989826045932074,
+      -0.6411425623679943,
+      0.0785941251659554,
+      -0.15540290276345206,
+      0.011835512282237773,
+      -0.04266955565711795,
+      0.29888712288105035
+    ],
+    [
+      0.9206500620926297,
+      -1.29799234823822,
+      -0.040422554329822134,
+      -0.3226760219583545,
+      -0.021014168520463655,
+      0.21136206810664826,
+      0.5500929628475824
+    ],
+    [
+      1.2659965071409727,
+      -1.7784778773393526,
+      -0.1454463221180479,
+      -0.4458118735051189,
+      -0.05012116306209159,
+      0.42829276287840673,
+      0.7255679660052317
+    ],
+    [
+      0.19198166842219083,
+      -0.006813789557276274,
+      -0.013964796291965346,
+      -0.3073288273710093,
+      0.30562788685585235,
+      -0.11173313523901297,
+      -0.057769006818779264
+    ],
+    [
+      -0.37741295237586825,
+      -0.4904418535942393,
+      1.8238770634149861,
+      0.31901061553312227,
+      -0.5487694240892412,
+      0.05294904450311936,
+      -0.7792124933918788
+    ],
+    [
+      -0.17181161715844784,
+      -0.11284971714912823,
+      0.9473126573914852,
+      0.24652704060520952,
+      -0.24038854732464246,
+      0.08871531768976294,
+      -0.7575051340542391
+    ],
+    [
+      0.040273347865523286,
+      0.23468681507790776,
+      0.03202748248776171,
+      0.10164857470574784,
+      0.07634411229423448,
+      0.09604525840660821,
+      -0.5810255908377832
+    ],
+    [
+      0.16877384402516452,
+      0.2390680810586607,
+      -0.6062774562882989,
+      -0.09046077669618904,
+      0.23564117251843653,
+      0.036431772357059175,
+      0.016823363025167064
+    ],
+    [
+      0.17971215727088322,
+      0.12877517908333502,
+      -0.973194784507327,
+      -0.23261515692724463,
+      0.24812240456325266,
+      -0.07737848525882368,
+      0.7265786857759243
+    ],
+    [
+      0.16046522037274746,
+      0.0007614955234597927,
+      -1.2237449624986085,
+      -0.3441102972206439,
+      0.22905028203796038,
+      -0.19676290769772037,
+      1.3743411694828054
+    ],
+    [
+      -0.02098422893366567,
+      0.13593947228684528,
+      0.13115492616585836,
+      -0.2156474286023392,
+      0.27391832011430295,
+      -0.29176357853197893,
+      -0.012617482499022798
+    ],
+    [
+      -0.3057566803744678,
+      0.25483912273301296,
+      0.45706922180923215,
+      -0.3117795428455922,
+      0.17360699385187528,
+      -0.6552609200767412,
+      0.3872818049026807
+    ],
+    [
+      -0.05418751010889325,
+      0.27397743530661617,
+      0.336088665201553,
+      -0.22599169883822043,
+      -0.037779917103941775,
+      -0.3565077896455083,
+      0.06440081518839469
+    ],
+    [
+      0.17597448258401432,
+      0.270258171057835,
+      0.14961089829033306,
+      -0.1127447876662207,
+      -0.2642320343171537,
+      -0.031056290823803543,
+      -0.18781043912500445
+    ],
+    [
+      0.1857857435589465,
+      0.1482678337600575,
+      -0.11284730874644862,
+      0.015736299398837476,
+      -0.3620301065003912,
+      0.23397985005203278,
+      -0.10889231152303451
+    ],
+    [
+      0.09134685463324477,
+      -0.0955225542403028,
+      -0.2438277480958955,
+      0.13262403758836463,
+      -0.2041845633205511,
+      0.30856018454025536,
+      0.011003788894884622
+    ],
+    [
+      -0.003545268086193442,
+      -0.32839498816731816,
+      -0.28422456593114287,
+      0.218730400606012,
+      0.1638115917498298,
+      0.27674919485499916,
+      -0.04312636502618657
+    ],
+    [
+      -0.08961762220665052,
+      -0.5234250204499,
+      -0.30186916252763474,
+      0.2834252917568177,
+      0.5308080356403319,
+      0.2235357710987713,
+      -0.1228572933117354
+    ],
+    [
+      -0.37062973698263807,
+      -0.08435027615374134,
+      -0.132096324757207,
+      0.11640913644032613,
+      0.1675710258756133,
+      0.034962978801562954,
+      0.268133196776084
+    ],
+    [
+      0.7938767110560937,
+      -0.8470903851612066,
+      0.621789498534615,
+      -0.5807865009275968,
+      -0.048388886800513405,
+      0.296153176659431,
+      -0.23555361336082273
+    ],
+    [
+      0.63550149547576,
+      -0.604445962302598,
+      0.3848980631831015,
+      -0.39258591419030864,
+      -0.010336059020944088,
+      0.20734068639168127,
+      -0.22037230953669196
+    ],
+    [
+      0.3968585195755633,
+      -0.279479320717669,
+      0.10985079795049502,
+      -0.16425483874833,
+      0.03149006247554649,
+      0.08701797838834198,
+      -0.1814831989239477
+    ],
+    [
+      -0.014438259680155678,
+      0.17293259697110364,
+      -0.12708306261554367,
+      0.09492212104294334,
+      0.062434772732799855,
+      -0.13106802363032807,
+      -0.057700144820819414
+    ],
+    [
+      -0.4061171313021142,
+      0.44159321910567567,
+      -0.27269210484934814,
+      0.2794059407771737,
+      0.028293688121534467,
+      -0.20528918740126562,
+      0.13480557554834413
+    ],
+    [
+      -0.6290323665819103,
+      0.538604809784315,
+      -0.3423770185432752,
+      0.36095447051942714,
+      -0.013091819480074996,
+      -0.15824387346367583,
+      0.24318579776519422
+    ],
+    [
+      -0.7766489685432362,
+      0.5778850423203785,
+      -0.3743861736600443,
+      0.4023447215266925,
+      -0.05040175802834654,
+      -0.09591075694418655,
+      0.31711789332874263
+    ],
+    [
+      -0.3391436444574327,
+      0.07472147874608293,
+      -0.16581563734839633,
+      0.18514786617274542,
+      0.5080199177330081,
+      -0.17364692720647035,
+      -0.08928305363953709
+    ],
+    [
+      0.9260080379493634,
+      -0.3782870702482453,
+      -0.8974183017716304,
+      -0.3237361726730473,
+      1.1916205480972646,
+      -1.000327251659366,
+      0.4821402103056609
+    ],
+    [
+      0.7377923030352298,
+      -0.2433815761412468,
+      -0.5498193385511677,
+      -0.2563807134444451,
+      0.8156664751733084,
+      -0.6620681447759488,
+      0.1581909947042701
+    ],
+    [
+      0.45900005454527204,
+      -0.07980931906760187,
+      -0.14798619974132127,
+      -0.1593609057352436,
+      0.34038268952668205,
+      -0.24773050325975257,
+      -0.16449581626803475
+    ],
+    [
+      -0.0007782652123843739,
+      0.09024825617020699,
+      0.1616482124297516,
+      -0.015581684583317,
+      -0.171753978958015,
+      0.20947005745436525,
+      -0.27325259730060747
+    ],
+    [
+      -0.4427252751029002,
+      0.19145307867068392,
+      0.36526040154561895,
+      0.1235703680436184,
+      -0.5383829008296024,
+      0.5126252914117243,
+      -0.21180096373914303
+    ],
+    [
+      -0.7366375795375587,
+      0.21004802536167366,
+      0.49882090690392633,
+      0.25534402309411547,
+      -0.7523355182321364,
+      0.5922388988423808,
+      -0.06747875643240107
+    ],
+    [
+      -0.9426592756770256,
+      0.20972860525453077,
+      0.5694943191848242,
+      0.37614508529832075,
+      -0.8851973147775015,
+      0.5957916519865956,
+      0.07669692873025594
+    ],
+    [
+      -0.4973299573213343,
+      0.26015325775432846,
+      -0.04635363836979468,
+      -0.00016198308904464458,
+      0.43288327588220915,
+      -0.25956552531105487,
+      0.11037457045469097
+    ],
+    [
+      0.49966984015136023,
+      -0.5411761366091932,
+      -0.28712660703976667,
+      0.6328722559271703,
+      0.2558132839530313,
+      -0.14047473607947591,
+      -0.41957790030312614
+    ],
+    [
+      0.3707208222559453,
+      -0.3084351568810638,
+      -0.31202820115364344,
+      0.39405791213716435,
+      0.17450454504818397,
+      -0.05297614449746846,
+      -0.26584377690911803
+    ],
+    [
+      0.18879039908230724,
+      -0.02940687891471119,
+      -0.2929396938210341,
+      0.0941741322753917,
+      0.06798138800752065,
+      0.04332572510965152,
+      -0.07192507173912584
+    ],
+    [
+      -0.11470746171808985,
+      0.21638757887277618,
+      -0.1288129347812905,
+      -0.18975340456760983,
+      -0.05947402840715224,
+      0.11657457901775731,
+      0.1597856715836089
+    ],
+    [
+      -0.27018406211475593,
+      0.2580063116249896,
+      0.16779388818523086,
+      -0.3017167644928862,
+      -0.12721628871956592,
+      0.0727309422393262,
+      0.20058597327766137
+    ],
+    [
+      -0.32639928002159474,
+      0.22712979506216083,
+      0.35693901402342765,
+      -0.3207409078217202,
+      -0.15151800317753056,
+      0.010300863815649028,
+      0.20428851811960802
+    ],
+    [
+      -0.347890257635163,
+      0.17749448684504043,
+      0.49617453458707733,
+      -0.30889322345751485,
+      -0.16009089670449028,
+      -0.04948122960543956,
+      0.19268658597049002
+    ],
+    [
+      -0.3320620022317463,
+      0.20664885377981446,
+      -0.22633388886741057,
+      0.14181157589792198,
+      0.3550140171457133,
+      0.015052848887310665,
+      -0.16013140461160352
+    ],
+    [
+      -0.017922820286149915,
+      0.5192166204785437,
+      -0.43742219963996104,
+      -0.3109473897486791,
+      0.9322007854259495,
+      -0.43053996786806475,
+      -0.2545850283616385
+    ],
+    [
+      0.05500298393042387,
+      0.4701227360545159,
+      -0.40147171854719343,
+      -0.29745132615671627,
+      0.5967081554592472,
+      -0.19637877711120214,
+      -0.22653205362907508
+    ],
+    [
+      0.12710422015242337,
+      0.37208469710446396,
+      -0.3257588523980939,
+      -0.2532667643048909,
+      0.19033421474184348,
+      0.06809916626761438,
+      -0.17859668156336037
+    ],
+    [
+      0.14724092165953387,
+      0.12825224768511662,
+      -0.1244138638703943,
+      -0.13078403764940486,
+      -0.20481749746669656,
+      0.3040361385821383,
+      -0.11951390894029308
+    ],
+    [
+      0.042554329389344114,
+      -0.2368578959109912,
+      0.16986640384310508,
+      0.08393223512486572,
+      -0.43382504285051976,
+      0.3044251874925879,
+      0.06990478291160819
+    ],
+    [
+      -0.10779279700866794,
+      -0.5165359036339978,
+      0.44284628465489084,
+      0.33793051174883265,
+      -0.5226050758800622,
+      0.09616511397588627,
+      0.2699918661431182
+    ],
+    [
+      -0.24618683783690476,
+      -0.7362825017776523,
+      0.6763539459576471,
+      0.5705867709859933,
+      -0.5579955394297614,
+      -0.145806861338958,
+      0.4393310234396361
+    ],
+    [
+      -0.08222507622113549,
+      -0.08425229424452382,
+      -0.15075208712485783,
+      -0.2570847226715677,
+      0.5879613121318588,
+      -0.08107852427641199,
+      0.06743139240663808
+    ],
+    [
+      -0.6388264969306271,
+      -0.10757088923722839,
+      0.703672937454934,
+      -0.09200815976201722,
+      -0.1199065338986203,
+      -0.2618737588385589,
+      0.516512901212118
+    ],
+    [
+      -0.5269225726843269,
+      0.03096651815891211,
+      0.533212173205842,
+      -0.05174951296422421,
+      -0.09796178127592065,
+      -0.2518490018813796,
+      0.36430417744109717
+    ],
+    [
+      -0.35190950306534363,
+      0.1737237492977446,
+      0.2722155874707495,
+      -0.0032887523202312055,
+      -0.0667297055145827,
+      -0.2119150544670827,
+      0.18790367859874613
+    ],
+    [
+      -0.02013143544989549,
+      0.22385952739017578,
+      -0.1544402171460058,
+      0.043125395075963066,
+      -0.014770118939277597,
+      -0.06348921488841647,
+      -0.014153936042543459
+    ],
+    [
+      0.5041615299359916,
+      -0.0022379274903846598,
+      -0.5317594875155693,
+      0.05099359528306132,
+      0.09124168435614821,
+      0.2386393089712085,
+      -0.3510387035404555
+    ],
+    [
+      1.0336284781942089,
+      -0.31874097811922053,
+      -0.8229009934699519,
+      0.052927434687446824,
+      0.2081264552722526,
+      0.5504877211042281,
+      -0.7035281176689641
+    ],
+    [
+      0.26724109083080483,
+      -0.06553383291144693,
+      -0.2170506534603564,
+      0.20813721013030667,
+      -0.0903546711791902,
+      0.15712629204113462,
+      -0.25956543545125255
+    ],
+    [
+      0.6527778382667759,
+      0.05925768598937993,
+      0.05722545623364267,
+      -0.9473709889432224,
+      0.14236066280144327,
+      0.0349426534255831,
+      0.0008066922263974778
+    ],
+    [
+      0.4777298923908181,
+      0.0054502500170956585,
+      -0.07741982405296675,
+      0.2985389680629809,
+      -0.31358215034263703,
+      -0.1823221781846629,
+      -0.20839495789062795
+    ],
+    [
+      -0.1751599219797279,
+      0.05136671574813918,
+      -0.2176427190519648,
+      0.7302965439491405,
+      0.10608350211142357,
+      -0.16670485381810374,
+      -0.32823926695890676
+    ],
+    [
+      -0.12344667747194975,
+      0.06109772357077313,
+      -0.33330455193696296,
+      0.47626435170469217,
+      0.1102075129861368,
+      -0.04323408811660459,
+      -0.1475842707360848
+    ],
+    [
+      -0.0555288538854699,
+      0.06482978085090241,
+      -0.41002886765739316,
+      0.1487425820303805,
+      0.10232355394704398,
+      0.09169019600828035,
+      0.05797160870625585
+    ],
+    [
+      0.044224293834374415,
+      0.039843926396336805,
+      -0.33841158638743424,
+      -0.2027908849563227,
+      0.046643404833971946,
+      0.1785106631224944,
+      0.23198018315657942
+    ],
+    [
+      0.09291803294750686,
+      -0.019369660961464318,
+      0.05454439885088645,
+      -0.3570151997344808,
+      -0.04663333185795186,
+      0.08479392554723401,
+      0.19076183520826964
+    ],
+    [
+      0.10717727125961223,
+      -0.07590570401274573,
+      0.45559958461772876,
+      -0.39736287106578067,
+      -0.12760941047918767,
+      -0.02353857205912854,
+      0.06163970173950164
+    ],
+    [
+      0.10981585529565381,
+      -0.12186278159194248,
+      0.7892437415651402,
+      -0.3981345219276274,
+      -0.19101523154143743,
+      -0.12151727068417278,
+      -0.06652979111561386
+    ],
+    [
+      -0.16366141640320728,
+      0.18571025819947812,
+      -0.29492824389604966,
+      -0.04824162253004444,
+      -0.03920125380431022,
+      0.30248854450899293,
+      0.05783373392514059
+    ],
+    [
+      0.3592838056481955,
+      -0.07744277810493362,
+      -0.34136107581212544,
+      0.59011191893255,
+      0.25786666213202614,
+      -0.15799921232731245,
+      -0.6304593204684003
+    ],
+    [
+      0.31548409509111575,
+      -0.0008174103833456438,
+      -0.44981569382601155,
+      0.4114262275890812,
+      0.19969007514865794,
+      -0.063295323596757,
+      -0.41267197002274064
+    ],
+    [
+      0.2326698147493908,
+      0.08173064369175925,
+      -0.5062802702854204,
+      0.168234238108409,
+      0.1159104356659096,
+      0.04328622055313696,
+      -0.13555108248318526
+    ],
+    [
+      0.02151679179022959,
+      0.1482487660838031,
+      -0.36397238624529676,
+      -0.1363607711230589,
+      -0.014365291141837194,
+      0.13510575330300495,
+      0.20982713733315522
+    ],
+    [
+      -0.1951129426359715,
+      0.06325506155726615,
+      0.11861899857962302,
+      -0.29848985318548754,
+      -0.12570448572021134,
+      0.09467883746826929,
+      0.34275438393651186
+    ],
+    [
+      -0.32301404403569883,
+      -0.054341673959058756,
+      0.5828768970933035,
+      -0.35695647298706845,
+      -0.1938566897434909,
+      0.012672659228240589,
+      0.3326193244037729
+    ],
+    [
+      -0.41082752060726024,
+      -0.160632608885491,
+      0.959933530495924,
+      -0.37796528733442586,
+      -0.23954070634105393,
+      -0.06444893462858009,
+      0.2934815273008871
+    ],
+    [
+      -0.06870028701868712,
+      -0.2624858229655709,
+      -0.32727456226993934,
+      0.23947262943543643,
+      0.15721764821076387,
+      0.1703349167050356,
+      0.09143547790296147
+    ],
+    [
+      -0.1060960247404333,
+      -0.08358647713939689,
+      -0.2314637158706124,
+      0.4504353401003749,
+      -0.0021359564165050193,
+      -0.07095989184844308,
+      0.04380672591501582
+    ],
+    [
+      -0.08751792533457206,
+      -0.044246109699950194,
+      -0.24344561333748696,
+      0.30185969636693216,
+      -0.013224837575420659,
+      0.03956569801620934,
+      0.04700909156428838
+    ],
+    [
+      -0.05960733948554381,
+      0.0005790975709390422,
+      -0.21762714994477464,
+      0.10086610753612629,
+      -0.02400500796713071,
+      0.1493685622259472,
+      0.05042573006443662
+    ],
+    [
+      -0.009482070675427067,
+      0.02961411788676906,
+      -0.08847922210140531,
+      -0.13070967678041945,
+      -0.017876771343862525,
+      0.1512447528750106,
+      0.0656888701393347
+    ],
+    [
+      0.051183558995801966,
+      0.03245548888289864,
+      0.13388863774955145,
+      -0.22682147054461257,
+      0.010071707544715204,
+      0.01807074298827676,
+      -0.01884866561663144
+    ],
+    [
+      0.09160716649467004,
+      0.033551534853706697,
+      0.2721603457219563,
+      -0.24903925889741288,
+      0.020269111730203807,
+      -0.09589608711658845,
+      -0.07265281278653556
+    ],
+    [
+      0.11991263474550724,
+      0.031632347645034045,
+      0.37496671778277285,
+      -0.24659073778098964,
+      0.026901754028001063,
+      -0.19139377714041447,
+      -0.11542893927991117
+    ],
+    [
+      0.2054270041144587,
+      -0.3391352281093175,
+      0.1967454369603248,
+      0.37454126513065344,
+      -0.3498971989541542,
+      -0.15700601036840983,
+      0.06932473122644464
+    ],
+    [
+      -0.5411855582789746,
+      -0.34939927856514724,
+      0.5697561503283599,
+      0.2846871877153845,
+      0.14720586101351896,
+      0.03858887111348624,
+      -0.14965323332662767
+    ],
+    [
+      -0.5142061206777885,
+      -0.20137577738617918,
+      0.5686227509485409,
+      0.24278608196493426,
+      -0.05189450038297403,
+      0.1136803570526418,
+      -0.15761279151917512
+    ],
+    [
+      -0.4352590564698861,
+      -0.03165720681892079,
+      0.4826936409565673,
+      0.16694110493544612,
+      -0.2532105595188761,
+      0.17744604269607328,
+      -0.10695396578040374
+    ],
+    [
+      -0.21955802929343804,
+      0.10734527925335555,
+      0.21323306142791715,
+      0.009900408315021444,
+      -0.3439880337306216,
+      0.18957558515611408,
+      0.04349172887165142
+    ],
+    [
+      0.18378119379070804,
+      0.1707899434656952,
+      -0.22191946375916302,
+      -0.14400467799847283,
+      -0.1798429497389087,
+      0.051985657572112494,
+      0.1392102966680288
+    ],
+    [
+      0.5958388034346996,
+      0.16517385132771706,
+      -0.6369553296771562,
+      -0.24482300173669938,
+      0.16956920289250693,
+      -0.17864879287283683,
+      0.12984526663176885
+    ],
+    [
+      0.9305887674946807,
+      0.1391231887234777,
+      -0.9754308102250615,
+      -0.3154871031956155,
+      0.5121609794653543,
+      -0.39262772071759094,
+      0.1016726984547553
+    ],
+    [
+      0.30664749708683764,
+      0.0481565728179754,
+      -0.0025786086179773134,
+      -0.006140874204664068,
+      -0.11015518175677423,
+      -0.021778854438781015,
+      -0.21415055088661636
+    ],
+    [
+      0.13441469815837828,
+      0.3310949223269064,
+      -0.422506281471839,
+      -0.16836955624974048,
+      -0.31994623802796707,
+      0.05548273712465021,
+      0.38982971813961165
+    ],
+    [
+      0.15172753351202906,
+      0.29194466994594764,
+      -0.49199373838982874,
+      -0.12893465233674808,
+      -0.2336574151377563,
+      0.15198903716495477,
+      0.2589245652414016
+    ],
+    [
+      0.15287488006479683,
+      0.21463600016820678,
+      -0.5191416809817903,
+      -0.07270364325807858,
+      -0.11614967452676003,
+      0.23934332114388057,
+      0.10114079738974474
+    ],
+    [
+      0.0737969203722102,
+      0.04441492494202144,
+      -0.40093190104538323,
+      0.026796973466953016,
+      0.06514055263019738,
+      0.2422451206706673,
+      -0.05146259103666609
+    ],
+    [
+      -0.07142975049121474,
+      -0.16689440966220878,
+      0.07075544593235054,
+      0.12342844379837123,
+      0.18538459068646218,
+      0.0041464528581557835,
+      -0.1453907731219162
+    ],
+    [
+      -0.17844223228022663,
+      -0.30664130555901525,
+      0.6334888252234337,
+      0.12153008758775707,
+      0.2101464203478464,
+      -0.24070595104729353,
+      -0.23937584427250186
+    ],
+    [
+      -0.2629420493359754,
+      -0.4085548021618579,
+      1.1303293307330604,
+      0.09825234699148645,
+      0.20908176402797732,
+      -0.4525007179150166,
+      -0.31366587233967425
+    ],
+    [
+      -0.04885285792954427,
+      -0.01767306449902031,
+      0.18730687079926636,
+      0.03085509405063312,
+      -0.35882601741899556,
+      0.0697620997631398,
+      0.13742787523452082
+    ],
+    [
+      -0.08504106191827478,
+      -0.16913580323648492,
+      0.13561626553230857,
+      0.8925101341684863,
+      0.2131857440301214,
+      -0.6452920345190518,
+      -0.34184324405710487
+    ],
+    [
+      0.007263810208360627,
+      -0.11996401187835622,
+      -0.09105917142853522,
+      0.47218113830676794,
+      0.15868145812908419,
+      -0.3342577833589341,
+      -0.09284543997838725
+    ],
+    [
+      0.10581257210875077,
+      -0.06082061533786145,
+      -0.3254266271770219,
+      0.031651954957909754,
+      0.07343702620752911,
+      0.018543670411729166,
+      0.15680201882896458
+    ],
+    [
+      0.17615045539705815,
+      -0.011232090012868864,
+      -0.40959221531880746,
+      -0.24412559583670893,
+      -0.03459256411399664,
+      0.2804413727005968,
+      0.24295063718472695
+    ],
+    [
+      0.1187183722035608,
+      0.04055820379698236,
+      -0.21542222991485782,
+      -0.3666131799193682,
+      -0.09912287581406377,
+      0.3486828531348011,
+      0.17319885651294556
+    ],
+    [
+      -0.06863103119790485,
+      0.1259382010937037,
+      0.2132281899565758,
+      -0.39677459067960524,
+      -0.13009404921170745,
+      0.2422237491050145,
+      0.014109530933923631
+    ],
+    [
+      -0.25427311680155146,
+      0.1946561155748841,
+      0.6926557883503395,
+      -0.38882986099748224,
+      -0.1814947392269666,
+      0.08965817252584309,
+      -0.15237235942506633
+    ],
+    [
+      -0.18953406711192736,
+      -0.033398397036809066,
+      -0.10058788131160719,
+      0.5530843585935196,
+      -0.27179643300679435,
+      0.022812954494311363,
+      0.01941946537930707
+    ],
+    [
+      -0.04706083417552045,
+      1.4809948194533382,
+      -1.030809819394015,
+      -0.9447483487895328,
+      -0.19656999367453543,
+      0.6876114430399441,
+      0.05058273354032115
+    ],
+    [
+      0.04706083417552091,
+      -1.4809948194533373,
+      1.0308098193940132,
+      0.9447483487895331,
+      0.19656999367453573,
+      -0.6876114430399447,
+      -0.05058273354032096
+    ],
+    [
+      -0.4062406110978152,
+      0.18915991636866517,
+      0.13309091376884508,
+      0.6351603338921543,
+      -0.4522354232926482,
+      0.2077231224339975,
+      -0.30665825207319863
+    ]
+  ],
+  "fit_diagnostics": {
+    "iterations": 69,
+    "stationarity_residual_inf": 1.7140675152567901e-06,
+    "converged": true,
+    "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "objective": 0.8586362674079027,
+    "fit_seconds": 0.22844633100612555,
+    "n_training_rows": 1552,
+    "basis_columns": 195,
+    "max_training_block_mean": 4.0815003152714515e-15,
+    "max_class_gauge_residual": 4.440892098500626e-16
+  },
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  }
+}

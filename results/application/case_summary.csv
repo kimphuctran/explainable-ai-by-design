@@ -1,0 +1,3 @@
+dataset,source_row,recorded_class,contrast_class,contrast_reference,intercept,value_term_sum,missingness_term_sum,score_contrast,missing_features
+steel,10,0,2,6,-2.259223728582525,-1.8925315293374674,1.2397604745078543,-2.911994783412138,11
+coimbra,2,0,2,1,0.5913755112252366,-2.0080950639026556,-1.8386792784314723,-3.255398831108891,3

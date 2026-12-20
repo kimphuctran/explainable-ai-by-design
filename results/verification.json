@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "versions": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "hardware": {
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "logical_cpus_reported": 9,
+      "memory_gib_reported": 9.733623504638672,
+      "container_memory_limit_gib": null,
+      "timing_note": "Shared execution environment; single-thread numerical runs are wall-clock measurements, not isolated hardware benchmarks."
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "pandas": "2.2.3",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "multinomial_objective_gradient_max_error": 1.462045085692809e-10,
+  "pairwise_objective_gradient_max_error": 2.7029785701349063e-10,
+  "binary_shape_objective_gradient_max_error": 9.104782086686442e-11,
+  "nearest_projection_jacobian_max_error": 1.5164311820137222e-10,
+  "truth_gradient_max_error": 2.6798696595164984e-10,
+  "real": {
+    "passed": true,
+    "selection_and_final_fits": 1150,
+    "native_selection_and_final_fits": 760,
+    "bootstrap_fits": 1500,
+    "raw_bootstrap_component_values_recomputed": 764100,
+    "local_audit_records": 44800,
+    "clipping_audit_records": 25600,
+    "saved_prediction_log_loss_max_discrepancy": 1.887379141862766e-15,
+    "saved_refit_dispersion_max_discrepancy": 4.440892098500626e-16,
+    "coimbra_original_class_counts": {
+      "healthy_control": 52,
+      "patient": 64
+    },
+    "coimbra_homa_arithmetic_check": {
+      "rows": 116,
+      "formula_checked": "Glucose*Insulin/405",
+      "max_absolute_error_over_405": 0.025075413950617284,
+      "over_405_rows_agreeing_at_recorded_precision": 2,
+      "observed_alternative": "Glucose*Insulin*0.0555/22.5 = 0.999*Glucose*Insulin/405",
+      "max_absolute_error_scaled_product": 0.0044568,
+      "scaled_product_rows_agreeing_at_recorded_precision": 116,
+      "rounding_rule": "At most half one unit in the last decimal place present in each original CSV HOMA cell.",
+      "scope": "Observed arithmetic dependence in the released file; no causal or clinical identity is assumed."
+    }
+  },
+  "application": {
+    "passed": true,
+    "application_fits": 20,
+    "condition_records": 180,
+    "exported_contrast_max_residual": 3.552713678800501e-15,
+    "json_scores_vs_exported_csv_max_difference": 6.661338147750939e-15,
+    "csv_workflow_tests_run": 4
+  },
+  "scope": "Numerical identities, saved-record consistency, declared split exclusions, and CSV interface behavior; no manuscript files required."
+}

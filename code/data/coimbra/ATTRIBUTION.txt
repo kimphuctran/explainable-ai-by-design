@@ -1,0 +1,37 @@
+Breast Cancer Coimbra, UCI dataset 451
+
+Patricio, M., Pereira, J., Crisostomo, J., Matafome, P., Seica, R., and Caramelo, F. (2018).
+Breast Cancer Coimbra [Dataset]. UCI Machine Learning Repository.
+https://doi.org/10.24432/C52P59
+Official page: https://archive.ics.uci.edu/dataset/451/breast+cancer+coimbra
+Official download: https://archive.ics.uci.edu/static/public/451/breast+cancer+coimbra.zip
+
+The original CSV dataR2.csv was downloaded directly from that official archive.
+It is redistributed without changing any recorded value. UCI states the license
+as Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Released file: 116 rows, 9 quantitative predictor columns, 1 target column.
+Target coding: Classification=1 healthy control (52); Classification=2 patient (64).
+Analysis coding: Y=1 for patient; Y=0 for healthy control.
+The endpoint is selected case-control status, not prospective population risk.
+
+Primary paper:
+Patricio, M., Pereira, J., Crisostomo, J., Matafome, P., Gomes, M., Seica, R.,
+and Caramelo, F. (2018). Using Resistin, glucose, age and BMI to predict the
+presence of breast cancer. BMC Cancer 18, 29.
+https://doi.org/10.1186/s12885-017-3877-1
+
+The UCI prose mentions ten predictors, but the variable table and released CSV
+contain nine predictors plus the target. The paper abstract mentions 166; its
+participant section and the released file instead give 64 patients and 52 controls.
+This companion analyzes only the 116 released records and makes no reconstruction
+of unprovided observations.
+
+dataR2.csv SHA256:
+68c56c7e7a38dfff1046a8b35e5b3afc17229eff7fb9d8dca7053442b1c37e7e
+
+The HOMA arithmetic audit retains all original values. It compares HOMA with
+Glucose*Insulin/405 and with the observed scaled product 0.0555*Glucose*Insulin/22.5.
+Agreement is evaluated against each original HOMA cell's displayed decimal precision.
+This records a numerical dependence in the released file, not a clinical mechanism.

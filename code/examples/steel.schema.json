@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "name": "steel_fault_type",
+  "description": "Seven recorded fault types. The two complementary material indicators are represented by one categorical column. No fault-free class.",
+  "row_id": "record_id",
+  "target": {
+    "name": "fault_type",
+    "labels": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "class_names": {
+      "0": "Pastry",
+      "1": "Z_Scratch",
+      "2": "K_Scatch",
+      "3": "Stains",
+      "4": "Dirtiness",
+      "5": "Bumps",
+      "6": "Other_Faults"
+    }
+  },
+  "features": [
+    {
+      "name": "X_Minimum",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "X_Maximum",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Y_Minimum",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Y_Maximum",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Pixels_Areas",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "X_Perimeter",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Y_Perimeter",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Sum_of_Luminosity",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Minimum_of_Luminosity",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Maximum_of_Luminosity",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Length_of_Conveyer",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Steel_Plate_Thickness",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Edges_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Empty_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Square_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Outside_X_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Edges_X_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Edges_Y_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Outside_Global_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "LogOfAreas",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Log_X_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Log_Y_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Orientation_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "Luminosity_Index",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "SigmoidOfAreas",
+      "type": "numeric",
+      "unit": "recorded UCI units; physical unit not specified"
+    },
+    {
+      "name": "steel_grade",
+      "type": "categorical",
+      "unit": "category"
+    }
+  ],
+  "split": {
+    "strategy": "stratified",
+    "test_fraction": 0.2,
+    "seed": 42
+  },
+  "model": {
+    "basis": "spline",
+    "ridge": 0.001,
+    "smooth": 0.01,
+    "group": 0.0
+  },
+  "explanation": {
+    "class": "2",
+    "reference": "6"
+  }
+}
