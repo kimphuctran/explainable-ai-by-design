@@ -171,5 +171,577 @@
     <noscript><p class="input-error">JavaScript is required for the interactive calculations. The model specification above remains available to read.</p></noscript>
   </main>
   <footer class="page-width site-footer"><span>Kim Phuc Tran · Explainable AI by Design</span><a href="https://github.com/kimphuctran/explainable-ai-by-design">Computational companion</a></footer>
+
+<script>
+/* Embedded language pack. Keep experiment state, references and exported data intact. */
+(() => {
+  'use strict';
+  const entries = {
+  "An interactive teaching companion to Explainable AI by Design by Kim Phuc Tran: native score components, missing measurements, signed remainders and deterministic measurement bounds.": [
+    "Complément pédagogique interactif à Explainable AI by Design de Kim Phuc Tran. Composantes du score, mesures manquantes, restes signés et bornes de mesure déterministes.",
+    "Học liệu tương tác cho Explainable AI by Design của Kim Phuc Tran. Các thành phần gốc của điểm số, số đo bị thiếu, phần dư có dấu và cận đo lường tất định.",
+    "Interactieve lesmodule bij Explainable AI by Design van Kim Phuc Tran over oorspronkelijke scoretermen, ontbrekende metingen, resttermen met teken en deterministische meetgrenzen."
+  ],
+  "Native Score Explorer · Explainable AI by Design": [
+    "Exploration du score · Explainable AI by Design",
+    "Khám phá điểm số gốc · Explainable AI by Design",
+    "Scoreverkenner · Explainable AI by Design"
+  ],
+  "Skip to the explorer": [
+    "Aller à l’explorateur",
+    "Đến phần khám phá",
+    "Naar de verkenner"
+  ],
+  "Statistical and Geometric Foundations": [
+    "Fondements statistiques et géométriques",
+    "Nền tảng thống kê và hình học",
+    "Statistische en meetkundige grondslagen"
+  ],
+  "Code & examples": [
+    "Code et exemples",
+    "Mã nguồn và ví dụ",
+    "Code en voorbeelden"
+  ],
+  "Interactive teaching companion · Kim Phuc Tran": [
+    "Complément pédagogique interactif · Kim Phuc Tran",
+    "Học liệu tương tác · Kim Phuc Tran",
+    "Interactieve lesmodule · Kim Phuc Tran"
+  ],
+  "Trace a score to its native terms.": [
+    "Retrouvez les termes d’origine du score.",
+    "Truy nguyên điểm số về từng thành phần gốc.",
+    "Herleid de score tot de oorspronkelijke termen."
+  ],
+  "Change measured inputs and inspect the complete calculation: an additive score, its logistic output, a selective display, and a measurement-error bound.": [
+    "Modifiez les mesures et explorez le calcul complet du score additif, de sa sortie logistique, de l’affichage sélectif et de la borne d’erreur de mesure.",
+    "Thay đổi số đo đầu vào và xem toàn bộ cách tính điểm cộng, đầu ra logistic, phần hiển thị chọn lọc và cận sai số đo.",
+    "Wijzig meetwaarden en bekijk de volledige berekening van de additieve score, de logistische uitkomst, de selectieve weergave en de meetfoutgrens."
+  ],
+  "Constructed industrial example. The coefficients are specified for teaching, not fitted to a benchmark or validated for operational use.": [
+    "Exemple industriel fictif. Les coefficients sont pédagogiques. Ils ne sont ni ajustés sur un jeu de référence ni validés en exploitation.",
+    "Ví dụ công nghiệp giả định. Các hệ số dùng để giảng dạy, chưa được khớp trên dữ liệu chuẩn hay kiểm định trong vận hành.",
+    "Fictief industrieel voorbeeld. De coëfficiënten dienen voor onderwijs. Ze zijn niet op referentiedata geschat of voor gebruik in de praktijk gevalideerd."
+  ],
+  "Current model output": [
+    "Sortie actuelle du modèle",
+    "Đầu ra hiện tại của mô hình",
+    "Huidige modeluitkomst"
+  ],
+  "Additive score": [
+    "Score additif",
+    "Điểm cộng",
+    "Additieve score"
+  ],
+  "Dimensionless score units": [
+    "Unités de score sans dimension",
+    "Điểm không thứ nguyên",
+    "Dimensieloze score-eenheden"
+  ],
+  "Logistic output": [
+    "Sortie logistique",
+    "Đầu ra logistic",
+    "Logistische uitkomst"
+  ],
+  "Measurement bound": [
+    "Borne de mesure",
+    "Cận đo lường",
+    "Meetgrens"
+  ],
+  "Deterministic, at fixed missingness": [
+    "Déterministe, à données manquantes fixes",
+    "Tất định, giữ nguyên mẫu thiếu dữ liệu",
+    "Deterministisch bij vast ontbrekend patroon"
+  ],
+  "Measured inputs": [
+    "Mesures d’entrée",
+    "Số đo đầu vào",
+    "Gemeten invoer"
+  ],
+  "Example records": [
+    "Exemples",
+    "Bản ghi mẫu",
+    "Voorbeelden"
+  ],
+  "Reference": [
+    "Référence",
+    "Tham chiếu",
+    "Referentie"
+  ],
+  "Measured": [
+    "Mesures",
+    "Đã đo",
+    "Gemeten"
+  ],
+  "Missing sensor": [
+    "Capteur absent",
+    "Thiếu cảm biến",
+    "Sensor ontbreekt"
+  ],
+  "Temperature": [
+    "Température",
+    "Nhiệt độ",
+    "Temperatuur"
+  ],
+  "Temperature in degrees Celsius": [
+    "Température en degrés Celsius",
+    "Nhiệt độ tính bằng độ C",
+    "Temperatuur in graden Celsius"
+  ],
+  "Vibration": [
+    "Vibration",
+    "Độ rung",
+    "Trilling"
+  ],
+  "Vibration in millimetres per second RMS": [
+    "Vibration efficace en millimètres par seconde",
+    "Độ rung hiệu dụng theo milimét trên giây",
+    "Effectieve trilling in millimeter per seconde"
+  ],
+  "Vibration is unavailable": [
+    "Vibration indisponible",
+    "Thiếu số đo độ rung",
+    "Trilling ontbreekt"
+  ],
+  "An observed vibration enters the value component. The missingness term is zero.": [
+    "La vibration observée entre dans le terme de valeur. Le terme d’absence est nul.",
+    "Độ rung đo được đi vào thành phần giá trị. Thành phần thiếu dữ liệu bằng 0.",
+    "De gemeten trilling telt mee in de waardeterm. De term voor ontbrekende gegevens is nul."
+  ],
+  "Load": [
+    "Charge",
+    "Tải",
+    "Belasting"
+  ],
+  "Load in percent": [
+    "Charge en pourcentage",
+    "Tải theo phần trăm",
+    "Belasting in procent"
+  ],
+  "Reset inputs and tolerances": [
+    "Réinitialiser mesures et tolérances",
+    "Đặt lại đầu vào và dung sai",
+    "Invoer en toleranties herstellen"
+  ],
+  "Native score components": [
+    "Composantes d’origine du score",
+    "Thành phần gốc của điểm số",
+    "Oorspronkelijke scoretermen"
+  ],
+  "Display": [
+    "Affichage",
+    "Hiển thị",
+    "Weergave"
+  ],
+  "Largest term": [
+    "Plus grand terme",
+    "Số hạng lớn nhất",
+    "Grootste term"
+  ],
+  "Largest two terms": [
+    "Deux plus grands termes",
+    "Hai số hạng lớn nhất",
+    "Twee grootste termen"
+  ],
+  "All four terms": [
+    "Les quatre termes",
+    "Cả bốn số hạng",
+    "Alle vier termen"
+  ],
+  "Select by absolute size; preserve the sign of every omitted term in the remainder.": [
+    "Sélection selon la valeur absolue. Le reste conserve le signe de chaque terme omis.",
+    "Chọn theo trị tuyệt đối và giữ dấu của từng số hạng bị lược trong phần dư.",
+    "Selecteer op absolute grootte en behoud het teken van elke weggelaten term in de rest."
+  ],
+  "Intercept, displayed native contributions and the signed remainder, in dimensionless score units.": [
+    "Constante, contributions affichées et reste signé, en unités de score sans dimension.",
+    "Hệ số chặn, các đóng góp gốc hiển thị và phần dư có dấu theo đơn vị điểm không thứ nguyên.",
+    "Constante, getoonde oorspronkelijke bijdragen en rest met teken in dimensieloze score-eenheden."
+  ],
+  "Component": [
+    "Composante",
+    "Thành phần",
+    "Onderdeel"
+  ],
+  "Negative": [
+    "Négatif",
+    "Âm",
+    "Negatief"
+  ],
+  "Positive": [
+    "Positif",
+    "Dương",
+    "Positief"
+  ],
+  "Value": [
+    "Valeur",
+    "Giá trị",
+    "Waarde"
+  ],
+  "Exact accounting": [
+    "Décomposition exacte",
+    "Phân rã chính xác",
+    "Exacte uitsplitsing"
+  ],
+  "Inspect all four native terms": [
+    "Examiner les quatre termes d’origine",
+    "Xem cả bốn số hạng gốc",
+    "Bekijk alle vier oorspronkelijke termen"
+  ],
+  "Measurement tolerance": [
+    "Tolérance de mesure",
+    "Dung sai đo",
+    "Meettolerantie"
+  ],
+  "Specify absolute measurement errors. Derivative bounds enclose the score while the missingness pattern stays fixed.": [
+    "Indiquez les erreurs absolues de mesure. Les bornes des dérivées encadrent le score à structure de données manquantes fixe.",
+    "Đặt sai số đo tuyệt đối. Cận đạo hàm giới hạn điểm số khi mẫu thiếu dữ liệu không đổi.",
+    "Geef absolute meetfouten op. Grenzen voor de afgeleiden begrenzen de score bij een vast patroon van ontbrekende metingen."
+  ],
+  "Temperature ±": [
+    "Température ±",
+    "Nhiệt độ ±",
+    "Temperatuur ±"
+  ],
+  "Vibration ±": [
+    "Vibration ±",
+    "Độ rung ±",
+    "Trilling ±"
+  ],
+  "Load ±": [
+    "Charge ±",
+    "Tải ±",
+    "Belasting ±"
+  ],
+  "Logistic output enclosure": [
+    "Encadrement de la sortie logistique",
+    "Khoảng chặn đầu ra logistic",
+    "Grenzen van de logistische uitkomst"
+  ],
+  "The enclosure is a deterministic calculation, not a statistical confidence interval. It does not account for coefficient estimation or model misspecification.": [
+    "Cet encadrement déterministe ne constitue pas un intervalle de confiance statistique. Il ignore l’estimation des coefficients et les erreurs de spécification du modèle.",
+    "Đây là khoảng chặn tất định, không phải khoảng tin cậy thống kê. Phép tính không xét ước lượng hệ số hay sai sót đặc tả mô hình.",
+    "Deze deterministische grenzen vormen geen statistisch betrouwbaarheidsinterval. Ze houden geen rekening met coëfficiëntschatting of een onjuiste modelspecificatie."
+  ],
+  "Model specification and derivative bounds": [
+    "Spécification du modèle et bornes des dérivées",
+    "Đặc tả mô hình và cận đạo hàm",
+    "Modelspecificatie en grenzen voor afgeleiden"
+  ],
+  "A complete additive computation": [
+    "Calcul additif complet",
+    "Phép tính cộng đầy đủ",
+    "Volledige additieve berekening"
+  ],
+  "Let": [
+    "Soit",
+    "Gọi",
+    "Neem"
+  ],
+  "be temperature in °C,": [
+    "la température en °C,",
+    "là nhiệt độ theo °C,",
+    "als temperatuur in °C,"
+  ],
+  "vibration in mm/s RMS, and": [
+    "la vibration efficace en mm/s et",
+    "là độ rung hiệu dụng theo mm/s và",
+    "als effectieve trilling in mm/s en"
+  ],
+  "load in percent. Let": [
+    "la charge en pourcentage. Soit",
+    "là tải theo phần trăm. Đặt",
+    "als belasting in procent. Stel"
+  ],
+  "equal 1 when vibration is missing and 0 otherwise. The effective vibration": [
+    "égal à 1 si la vibration manque et à 0 sinon. La vibration retenue",
+    "bằng 1 khi thiếu độ rung và 0 nếu có. Độ rung dùng để tính",
+    "gelijk aan 1 bij ontbrekende trilling en anders aan 0. De gebruikte trilling"
+  ],
+  "is 2 mm/s when missing and the observed value otherwise.": [
+    "vaut 2 mm/s si elle manque et la valeur observée sinon.",
+    "là 2 mm/s khi thiếu và bằng giá trị quan sát nếu có.",
+    "is bij ontbrekende gegevens 2 mm/s en anders de gemeten waarde."
+  ],
+  "These three normalized coordinates are dimensionless. The score is": [
+    "Ces trois coordonnées normalisées sont sans dimension. Le score vaut",
+    "Ba tọa độ chuẩn hóa này không có thứ nguyên. Điểm số là",
+    "Deze drie genormaliseerde coördinaten zijn dimensieloos. De score is"
+  ],
+  "The reference record is 50 °C, 2 mm/s and 60% load with vibration observed. Every non-intercept term is then zero. Missingness changes the specified computation; its coefficient is not a measured physical effect.": [
+    "La référence est de 50 °C, 2 mm/s et 60 % de charge avec vibration observée. Tous les termes sauf la constante sont alors nuls. Une donnée absente modifie le calcul. Son coefficient ne mesure pas un effet physique.",
+    "Bản ghi tham chiếu có nhiệt độ 50 °C, độ rung đo được 2 mm/s và tải 60%. Khi đó mọi số hạng trừ hệ số chặn đều bằng 0. Thiếu dữ liệu làm đổi phép tính. Hệ số tương ứng không đo tác động vật lý.",
+    "De referentie is 50 °C, 2 mm/s en 60% belasting met gemeten trilling. Alle termen behalve de constante zijn dan nul. Ontbrekende gegevens veranderen de berekening. De coëfficiënt meet geen fysisch effect."
+  ],
+  "Why the tolerance bound holds": [
+    "Justification de la borne de tolérance",
+    "Vì sao cận dung sai đúng",
+    "Waarom de tolerantiegrens geldt"
+  ],
+  "On the declared domains, the absolute score derivatives are bounded by 0.07 per °C, 0.625 per mm/s, and 0.00875 per load percentage point. For example, ∂z/∂T = (0.8 + 0.3t)/20 and −1 ≤ t ≤ 2.": [
+    "Sur les domaines indiqués, les dérivées absolues du score sont bornées par 0,07 par °C, 0,625 par mm/s et 0,00875 par point de charge. Par exemple, ∂z/∂T = (0.8 + 0.3t)/20 et −1 ≤ t ≤ 2.",
+    "Trên các miền đã nêu, trị tuyệt đối đạo hàm của điểm bị chặn bởi 0,07 mỗi °C, 0,625 mỗi mm/s và 0,00875 mỗi điểm phần trăm tải. Ví dụ ∂z/∂T = (0.8 + 0.3t)/20 và −1 ≤ t ≤ 2.",
+    "Binnen de aangegeven domeinen zijn de absolute scoreafgeleiden hoogstens 0,07 per °C, 0,625 per mm/s en 0,00875 per procentpunt belasting. Bijvoorbeeld ∂z/∂T = (0.8 + 0.3t)/20 en −1 ≤ t ≤ 2."
+  ],
+  "For absolute error limits ΔT, ΔV and ΔL, the mean-value bound is": [
+    "Pour les erreurs absolues maximales ΔT, ΔV et ΔL, le théorème des accroissements finis donne",
+    "Với các giới hạn sai số tuyệt đối ΔT, ΔV và ΔL, định lý giá trị trung bình cho cận",
+    "Voor absolute foutgrenzen ΔT, ΔV en ΔL geeft de middelwaardestelling"
+  ],
+  "Both the displayed and perturbed measurements must remain in their stated domains. The missingness flag and the imputation reference remain fixed. The score lies in [z − B, z + B]; the increasing logistic function maps these endpoints to the displayed output enclosure.": [
+    "Les mesures affichées et perturbées doivent rester dans leur domaine. L’indicateur d’absence et la référence d’imputation sont fixes. Le score appartient à [z − B, z + B]. La fonction logistique croissante transforme ces extrémités en bornes de sortie affichées.",
+    "Cả số đo hiển thị và số đo sau nhiễu đều phải nằm trong miền đã nêu. Cờ thiếu dữ liệu và giá trị điền thay thế giữ nguyên. Điểm thuộc [z − B, z + B]. Hàm logistic đồng biến ánh xạ hai đầu mút thành cận đầu ra hiển thị.",
+    "Zowel getoonde als verstoorde metingen moeten binnen hun domein blijven. De ontbrekendheidsindicator en imputatiewaarde blijven vast. De score ligt in [z − B, z + B]. De stijgende logistische functie zet de eindpunten om in de getoonde uitkomstgrenzen."
+  ],
+  "Load error is expressed in percentage points (pp), not as a relative percentage. Values on screen are rounded; reconstruction uses full numerical precision.": [
+    "L’erreur de charge est en points de pourcentage (pp), et non en pourcentage relatif. L’affichage est arrondi. La reconstruction utilise la pleine précision numérique.",
+    "Sai số tải tính bằng điểm phần trăm (pp), không phải tỷ lệ phần trăm tương đối. Giá trị hiển thị được làm tròn, phép tái tạo dùng đầy đủ độ chính xác số.",
+    "De belastingsfout staat in procentpunten (pp), niet in relatieve procenten. De weergave is afgerond. De reconstructie gebruikt de volledige numerieke precisie."
+  ],
+  "From a teaching example to your data": [
+    "De l’exemple pédagogique à vos données",
+    "Từ ví dụ giảng dạy đến dữ liệu của bạn",
+    "Van lesvoorbeeld naar eigen gegevens"
+  ],
+  "Keep the specification with the model.": [
+    "Gardez les spécifications avec le modèle.",
+    "Lưu đặc tả cùng mô hình.",
+    "Bewaar de specificatie bij het model."
+  ],
+  "Declare measurements, units, missing-value treatment and the evaluation split before fitting a model to an application.": [
+    "Définissez les mesures, les unités, le traitement des valeurs manquantes et la partition d’évaluation avant d’ajuster le modèle.",
+    "Xác định phép đo, đơn vị, cách xử lý giá trị thiếu và cách chia tập đánh giá trước khi khớp mô hình cho ứng dụng.",
+    "Leg metingen, eenheden, verwerking van ontbrekende waarden en evaluatiesplitsing vast voordat u het model aanpast aan de toepassing."
+  ],
+  "Read the application guide": [
+    "Lire le guide d’application",
+    "Đọc hướng dẫn áp dụng",
+    "Lees de toepassingsgids"
+  ],
+  "Explore CSV schemas and examples": [
+    "Explorer les schémas et exemples CSV",
+    "Xem cấu trúc và ví dụ CSV",
+    "Bekijk CSV-schema’s en voorbeelden"
+  ],
+  "Inspect this score's implementation": [
+    "Examiner le code du score",
+    "Xem mã tính điểm",
+    "Bekijk de implementatie van de score"
+  ],
+  "JavaScript is required for the interactive calculations. The model specification above remains available to read.": [
+    "Les calculs interactifs nécessitent JavaScript. Les spécifications ci-dessus restent accessibles.",
+    "Phép tính tương tác cần JavaScript. Bạn vẫn có thể đọc đặc tả mô hình ở trên.",
+    "Voor interactieve berekeningen is JavaScript nodig. De modelspecificatie hierboven blijft leesbaar."
+  ],
+  "Computational companion": [
+    "Complément de calcul",
+    "Công cụ tính toán",
+    "Rekenmodule"
+  ],
+  "The model uses its 2 mm/s reference, making the vibration value term zero, and adds the specified missingness term +0.45.": [
+    "Avec la référence de 2 mm/s, le terme de vibration vaut zéro. Le modèle ajoute +0,45 pour la mesure absente.",
+    "Mô hình dùng giá trị tham chiếu 2 mm/s, cho thành phần độ rung bằng 0 và cộng +0,45 cho dữ liệu bị thiếu.",
+    "Het model gebruikt de referentie van 2 mm/s. De trillingsterm is dan nul en voor de ontbrekende meting komt er +0,45 bij."
+  ],
+  "Score {0}, logistic output {1}, measurement bound plus or minus {2}.": [
+    "Score {0}, sortie logistique {1}, borne de mesure plus ou moins {2}.",
+    "Điểm {0}, đầu ra logistic {1}, cận đo cộng trừ {2}.",
+    "Score {0}, logistische uitkomst {1}, meetgrens plus of min {2}."
+  ],
+  "Intercept": [
+    "Constante",
+    "Hệ số chặn",
+    "Constante"
+  ],
+  "Signed remainder": [
+    "Reste signé",
+    "Phần dư có dấu",
+    "Rest met teken"
+  ],
+  "Vibration missingness": [
+    "Absence de vibration mesurée",
+    "Thiếu số đo độ rung",
+    "Ontbrekende trilling"
+  ],
+  "temperature": [
+    "température",
+    "nhiệt độ",
+    "temperatuur"
+  ],
+  "vibration": [
+    "vibration",
+    "độ rung",
+    "trilling"
+  ],
+  "load": [
+    "charge",
+    "tải",
+    "belasting"
+  ],
+  "vibration missingness": [
+    "absence de vibration mesurée",
+    "thiếu số đo độ rung",
+    "ontbrekende trilling"
+  ],
+  "Reference input: 2 mm/s RMS": [
+    "Référence de 2 mm/s RMS",
+    "Đầu vào tham chiếu 2 mm/s RMS",
+    "Referentie van 2 mm/s RMS"
+  ],
+  "Remainder = the signed sum of {0}.": [
+    "Reste = somme algébrique des termes {0}.",
+    "Phần dư = tổng có dấu của các thành phần {0}.",
+    "Rest = som met teken van {0}."
+  ],
+  "Every native term is displayed; the remainder is zero.": [
+    "Tous les termes sont affichés. Le reste est nul.",
+    "Mọi số hạng đều hiển thị. Phần dư bằng 0.",
+    "Alle termen zijn zichtbaar. De rest is nul."
+  ],
+  "Reconstruction residual: {0} score units · shown values rounded.": [
+    "Résidu de reconstruction de {0} unités · affichage arrondi.",
+    "Sai số tái tạo {0} điểm · số hiển thị đã làm tròn.",
+    "Reconstructieresidu van {0} score-eenheden · weergave afgerond."
+  ],
+  "{0} score units.": [
+    "{0} unités de score.",
+    "{0} điểm.",
+    "{0} score-eenheden."
+  ],
+  "The bound covers recorded temperature and load within their domains. The missingness flag and imputed vibration remain fixed; the unknown vibration value is not bounded.": [
+    "La borne couvre température et charge dans leurs domaines. L’indicateur d’absence et la vibration imputée restent fixes. La vibration inconnue n’est pas bornée.",
+    "Cận bao quát nhiệt độ và tải ghi nhận trong miền. Cờ thiếu và độ rung điền thay giữ nguyên. Giá trị độ rung chưa biết không bị chặn.",
+    "De grens geldt voor temperatuur en belasting binnen hun domeinen. De indicator en ingevulde trilling blijven vast. De onbekende trilling is niet begrensd."
+  ],
+  "The bound covers measurement changes within the stated domains at fixed missingness. pp means percentage points.": [
+    "La borne couvre les variations dans les domaines déclarés à données manquantes fixes. pp signifie points de pourcentage.",
+    "Cận bao quát thay đổi số đo trong miền khi mẫu thiếu dữ liệu cố định. pp là điểm phần trăm.",
+    "De grens geldt voor meetvariaties binnen de domeinen bij gelijkblijvende ontbrekende gegevens. pp betekent procentpunten."
+  ],
+  "{0} The displayed result still uses the last valid record.": [
+    "{0} Le résultat conserve la dernière saisie valide.",
+    "{0} Kết quả vẫn dùng bản ghi hợp lệ gần nhất.",
+    "{0} De uitkomst gebruikt nog de laatste geldige invoer."
+  ],
+  "Enter a {0} tolerance between 0 and {1}.": [
+    "Choisissez une tolérance de {0} entre 0 et {1}.",
+    "Nhập dung sai {0} từ 0 đến {1}.",
+    "Kies voor {0} een tolerantie tussen 0 en {1}."
+  ],
+  "Enter {0} between {1} and {2}.": [
+    "Saisissez la valeur de {0} entre {1} et {2}.",
+    "Nhập {0} từ {1} đến {2}.",
+    "Voer voor {0} een waarde in tussen {1} en {2}."
+  ],
+  "{0} and {1}": [
+    "{0} et {1}",
+    "{0} và {1}",
+    "{0} en {1}"
+  ],
+  "{0} · {1}": [
+    "{0} · {1}",
+    "{0} · {1}",
+    "{0} · {1}"
+  ]
+};
+  const languages = ['en','fr','vi','nl'];
+  const storageKey = 'kpt-lab-language';
+  const requested = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(storageKey); } catch {}
+  let language = [requested, saved, 'en'].find(key => languages.includes(key));
+  const style = document.createElement('style');
+  style.textContent = `
+  #lab-languages {display:flex;align-items:center;justify-content:flex-end;gap:8px;
+    color:#14354a;background:#edf5f5;padding:6px clamp(12px,4vw,70px);border-bottom:1px solid #d5e6e6;
+    font:600 14px/1.45 system-ui,sans-serif;letter-spacing:normal;text-transform:none}
+  #lab-languages select {box-sizing:border-box;appearance:auto;width:auto;height:auto;min-width:0;
+    max-width:57vw;min-height:34px;font:inherit;color:#12344a;background:white;
+    margin:0;padding:4px 10px;border:1px solid #88abab;border-radius:6px;cursor:pointer}
+  #lab-languages select:focus-visible {outline:3px solid #008579;outline-offset:1px}
+  html:where(:not(:lang(en))) :is(h1,h2,h3,p,label,button,summary,th,td,a,span) {overflow-wrap:anywhere}
+  html:where(:not(:lang(en))) select {max-width:100%}
+  `;
+  document.head.append(style);
+  const bar = document.createElement('div');
+  bar.id = 'lab-languages';
+  bar.innerHTML = '<label for="lab-lang"></label><select id="lab-lang"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="nl" value="nl">Nederlands</option></select>';
+  const picker = bar.lastElementChild;
+  document.body.prepend(bar);
+
+  // Numbered slots hold changing measurements and nested labels in live output.
+  const patterns = Object.keys(entries).filter(k=>k.includes('{0}')).map(k=>{
+    const re = k.split(/\{\d+\}/).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('(.+?)');
+    return [new RegExp('^'+re+'$'), entries[k]];
+  });
+  function translate(s) {
+    if (language === 'en' || !/[a-zA-Z]/.test(s)) return s;
+    const i = languages.indexOf(language)-1;
+    if (Object.hasOwn(entries,s)) return entries[s][i];
+    for (const [pattern, values] of patterns) {
+      const match = pattern.exec(s);
+      if (match) return values[i].replace(/\{(\d+)\}/g, (_,n)=>translate(match[1+Number(n)]));
+    }
+    return s;
+  }
+  const sources = new WeakMap();
+  function update(node,attr) {
+    const value = attr ? node.getAttribute(attr) : node.data;
+    if (!value || !/[a-zA-Z]/.test(value)) return;
+    if (!sources.has(node)) sources.set(node,{});
+    const memory = sources.get(node);
+    const original = memory[attr]?.last === value ? memory[attr].source : value;
+    const s = original.trim().replace(/\s+/g,' ');
+    const t = translate(s);
+    const last = t===s ? original : original.replace(/\S[\s\S]*\S|\S/,()=>t);
+    memory[attr] = {last,source:original};
+    if (value !== last) {
+      if (attr) node.setAttribute(attr,last);
+      else {
+        const owner = node.parentElement;
+        if (owner?.tagName==='OPTION' && !owner.hasAttribute('value')) owner.value=owner.value;
+        node.data=last;
+      }
+    }
+  }
+  const attrs = ['title','alt','placeholder','aria-label','aria-valuetext','content'];
+  function localize(node) {
+    if (node===bar || /^(SCRIPT|STYLE|NOSCRIPT|CODE|PRE)$/.test(node.tagName)) return;
+    if (node.nodeType===3) update(node,'');
+    if (node.nodeType!==1) return;
+    for (const attr of attrs) if (node.hasAttribute(attr)) update(node,attr);
+    for (const child of node.childNodes) localize(child);
+  }
+  const observer = new MutationObserver(records=>{
+    observer.disconnect();
+    for (const change of records) {
+      if (change.type==='childList') for (const child of change.addedNodes) localize(child);
+      else localize(change.target);
+    }
+    observe();
+  });
+  function observe() {
+    observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributeFilter:attrs});
+  }
+  function apply() {
+    observer.disconnect();
+    document.documentElement.lang = picker.value = language;
+    bar.firstChild.textContent = ['Language','Langue','Ngôn ngữ','Taal'][languages.indexOf(language)];
+    localize(document.documentElement);
+    observe();
+    window.dispatchEvent(new Event('resize'));
+  }
+  picker.addEventListener('change',()=>{
+    language = picker.value;
+    try { localStorage.setItem(storageKey,language); } catch {}
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',language);
+      history.replaceState(history.state,'',url);
+    } catch {}
+    apply();
+  });
+  apply();
+})();
+</script>
 </body>
 </html>
