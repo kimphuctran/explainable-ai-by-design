@@ -1,5 +1,7 @@
 # Explainable AI by Design
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 ## Statistical and Geometric Foundations
 
 Computational companion by **Kim Phuc Tran**, ENSAIT–Université de Lille, GEMTEX.
